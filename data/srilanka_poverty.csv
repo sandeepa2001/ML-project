@@ -1,0 +1,3001 @@
+district,household_size,monthly_income,education_level,employment_status,housing_type,has_electricity,has_safe_water,has_internet,poverty_status
+Galle,2,6318,A/L,Unemployed,Permanent,1,1,0,0
+Anuradhapura,6,16235,Secondary,Self-Employed,Permanent,1,1,1,1
+Batticaloa,2,38319,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,3,29499,Secondary,Employed,Permanent,1,1,0,0
+Matara,7,39069,Degree+,Employed,Permanent,1,1,1,0
+Polonnaruwa,4,40794,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Galle,4,23125,Secondary,Employed,Permanent,1,0,1,0
+Puttalam,3,33114,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,1,17483,Primary,Self-Employed,Permanent,1,1,0,0
+Kilinochchi,7,163078,Degree+,Employed,Permanent,1,1,1,0
+Kilinochchi,6,13801,Degree+,Self-Employed,Permanent,1,1,0,0
+Ratnapura,3,25606,Secondary,Self-Employed,Permanent,1,1,1,0
+Polonnaruwa,6,16828,A/L,Not in Labour Force,Temporary,1,1,1,1
+Kandy,8,73566,A/L,Self-Employed,Semi-Permanent,0,1,1,0
+Matara,5,43134,Secondary,Employed,Permanent,1,1,1,1
+Ratnapura,4,26082,Primary,Self-Employed,Permanent,1,1,1,1
+Kalutara,6,19207,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Badulla,2,9881,A/L,Not in Labour Force,Permanent,1,1,0,0
+Polonnaruwa,6,100952,A/L,Employed,Permanent,1,0,0,0
+Gampaha,5,63326,Secondary,Employed,Permanent,1,1,1,0
+Ratnapura,7,45288,Degree+,Not in Labour Force,Semi-Permanent,1,1,0,0
+Mannar,4,41680,Primary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,8,26128,Secondary,Self-Employed,Permanent,1,0,1,1
+Gampaha,3,133522,A/L,Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,8,61220,A/L,Employed,Semi-Permanent,1,1,1,0
+Colombo,5,35154,Secondary,Employed,Permanent,1,1,1,0
+Mannar,4,27780,Secondary,Employed,Semi-Permanent,1,1,1,0
+Badulla,6,17040,Primary,Self-Employed,Permanent,1,1,0,0
+Mannar,7,8509,Secondary,Not in Labour Force,Semi-Permanent,0,1,0,1
+Kegalle,1,92810,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,7,6741,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Jaffna,1,55537,A/L,Employed,Temporary,1,1,0,0
+Ampara,2,33006,Secondary,Self-Employed,Temporary,1,0,0,0
+Batticaloa,7,240672,A/L,Employed,Temporary,1,1,1,0
+Batticaloa,4,8508,A/L,Not in Labour Force,Permanent,1,1,1,0
+Puttalam,1,3582,Primary,Unemployed,Permanent,1,1,1,1
+Mannar,3,5075,None,Self-Employed,Permanent,1,1,1,0
+Monaragala,4,8224,A/L,Unemployed,Semi-Permanent,1,1,0,1
+Anuradhapura,3,31980,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kegalle,7,15382,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kalutara,3,31628,A/L,Self-Employed,Temporary,1,1,0,0
+Matale,1,20489,A/L,Not in Labour Force,Semi-Permanent,1,1,0,0
+Puttalam,4,41915,Degree+,Self-Employed,Temporary,1,1,0,0
+Galle,6,44093,Secondary,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,5,56692,Secondary,Self-Employed,Permanent,1,0,0,0
+Hambantota,1,49717,Secondary,Employed,Permanent,1,1,0,0
+Galle,1,36227,Primary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,6,57130,Secondary,Self-Employed,Permanent,1,1,0,0
+Kandy,4,35286,Secondary,Self-Employed,Permanent,1,1,0,0
+Kegalle,4,63395,Degree+,Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,8,15354,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kurunegala,7,23549,Secondary,Self-Employed,Permanent,1,1,1,1
+Hambantota,3,10078,Secondary,Not in Labour Force,Permanent,1,0,1,0
+Polonnaruwa,7,37854,Primary,Employed,Permanent,1,1,1,1
+Gampaha,6,24146,None,Employed,Permanent,1,1,0,1
+Anuradhapura,7,41924,Secondary,Self-Employed,Permanent,1,1,1,1
+Batticaloa,6,8363,Primary,Self-Employed,Permanent,1,1,0,0
+Galle,4,86423,Secondary,Employed,Permanent,1,1,1,0
+Mannar,3,30221,A/L,Employed,Permanent,1,1,1,0
+Matara,7,25226,A/L,Employed,Permanent,1,1,0,0
+Batticaloa,1,12890,A/L,Not in Labour Force,Permanent,1,1,1,1
+Kalutara,2,116434,Primary,Employed,Permanent,0,1,0,0
+Mullaitivu,8,27074,A/L,Employed,Permanent,1,1,0,0
+Trincomalee,5,37146,A/L,Employed,Permanent,1,1,1,0
+Kandy,1,22290,Primary,Employed,Temporary,1,1,1,0
+Kurunegala,4,11440,A/L,Unemployed,Permanent,1,0,1,1
+Matara,5,21813,Secondary,Employed,Permanent,1,0,0,0
+Kandy,2,54517,A/L,Employed,Semi-Permanent,1,1,1,0
+Gampaha,2,124634,Degree+,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,3,14734,None,Employed,Temporary,1,0,1,0
+Badulla,5,21299,A/L,Employed,Permanent,1,1,0,0
+Jaffna,3,7620,Secondary,Unemployed,Permanent,0,1,0,0
+Kandy,1,12833,Degree+,Unemployed,Permanent,1,1,1,0
+Badulla,6,12745,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Kurunegala,6,46311,A/L,Not in Labour Force,Permanent,1,1,1,0
+Mannar,6,14879,Primary,Self-Employed,Permanent,1,1,1,1
+Gampaha,5,37200,Secondary,Employed,Permanent,1,1,1,0
+Jaffna,6,19055,Primary,Unemployed,Permanent,0,1,1,0
+Kandy,1,50376,Degree+,Not in Labour Force,Permanent,1,0,0,0
+Mullaitivu,3,12053,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Ampara,5,118521,A/L,Self-Employed,Permanent,1,1,0,0
+Batticaloa,3,77175,Degree+,Employed,Permanent,1,1,1,0
+Matara,5,3087,Primary,Not in Labour Force,Permanent,1,1,0,0
+Mullaitivu,3,33516,Secondary,Self-Employed,Semi-Permanent,0,1,1,0
+Monaragala,2,3031,Primary,Not in Labour Force,Permanent,1,1,1,0
+Kegalle,3,32006,Primary,Employed,Permanent,1,1,1,0
+Matara,6,8727,Primary,Employed,Permanent,1,1,1,1
+Polonnaruwa,2,26345,Secondary,Employed,Permanent,1,0,1,0
+Ampara,3,6305,Secondary,Unemployed,Temporary,1,1,1,1
+Vavuniya,5,13452,Primary,Employed,Semi-Permanent,1,1,0,0
+Kurunegala,5,20290,Primary,Employed,Permanent,1,1,1,1
+Batticaloa,8,15587,Primary,Not in Labour Force,Permanent,1,1,0,1
+Polonnaruwa,5,45431,Degree+,Employed,Semi-Permanent,1,1,1,0
+Ratnapura,4,25384,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kegalle,1,39063,Degree+,Employed,Temporary,1,1,1,0
+Vavuniya,5,11344,Secondary,Not in Labour Force,Temporary,1,1,0,0
+Hambantota,2,33518,Secondary,Self-Employed,Permanent,1,1,1,1
+Batticaloa,8,9227,A/L,Not in Labour Force,Temporary,1,1,1,1
+Vavuniya,5,5785,Secondary,Not in Labour Force,Permanent,1,0,1,1
+Colombo,4,53855,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kegalle,6,47875,Primary,Employed,Permanent,1,1,0,1
+Galle,2,24437,Primary,Employed,Permanent,1,0,1,0
+Hambantota,4,20976,Secondary,Self-Employed,Permanent,1,1,1,1
+Ratnapura,6,14353,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Colombo,7,48357,A/L,Self-Employed,Permanent,1,1,1,0
+Mannar,7,18821,Primary,Self-Employed,Permanent,1,1,0,1
+Matara,2,5353,Primary,Employed,Permanent,1,1,0,0
+Ratnapura,3,5782,A/L,Unemployed,Permanent,1,1,0,0
+Kilinochchi,1,4592,Primary,Not in Labour Force,Permanent,1,1,1,0
+Puttalam,8,37211,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,1,42061,A/L,Self-Employed,Permanent,1,1,1,0
+Matara,4,35746,Primary,Employed,Permanent,1,1,0,0
+Kalutara,6,25515,Primary,Self-Employed,Permanent,1,1,1,0
+Kalutara,1,14310,Secondary,Self-Employed,Permanent,1,1,1,0
+Colombo,6,95524,Secondary,Employed,Permanent,1,1,0,0
+Matale,6,69173,Secondary,Employed,Temporary,1,1,1,0
+Jaffna,4,24662,A/L,Employed,Permanent,1,1,0,0
+Galle,4,26071,Primary,Self-Employed,Temporary,1,1,0,1
+Hambantota,4,19308,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Galle,1,39786,Secondary,Employed,Permanent,1,1,1,0
+Hambantota,7,10904,Primary,Unemployed,Permanent,1,1,1,0
+Matara,4,104288,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Mannar,8,43774,Secondary,Employed,Permanent,1,0,1,0
+Gampaha,1,46813,Secondary,Employed,Permanent,1,0,0,0
+Colombo,4,5722,Primary,Unemployed,Semi-Permanent,1,0,0,0
+Ampara,5,14583,Secondary,Not in Labour Force,Permanent,1,0,0,1
+Monaragala,6,61092,Secondary,Employed,Semi-Permanent,1,1,0,1
+Monaragala,8,36825,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,4,12906,Primary,Employed,Semi-Permanent,1,1,1,1
+Matale,2,10168,Secondary,Self-Employed,Permanent,1,1,1,1
+Kalutara,6,50987,Secondary,Employed,Permanent,1,1,1,0
+Mannar,6,45291,A/L,Employed,Permanent,1,1,0,0
+Matara,4,19718,Secondary,Self-Employed,Permanent,1,1,0,0
+Badulla,7,63985,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kalutara,3,40737,A/L,Employed,Permanent,1,1,0,0
+Colombo,7,51773,A/L,Employed,Semi-Permanent,1,1,1,0
+Kalutara,4,30920,Secondary,Self-Employed,Permanent,1,0,1,0
+Matale,6,26124,Secondary,Employed,Permanent,1,1,1,1
+Batticaloa,8,46388,A/L,Employed,Permanent,1,0,1,0
+Mullaitivu,2,40582,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Kalutara,8,26435,A/L,Employed,Permanent,1,1,1,0
+Colombo,8,44789,Secondary,Self-Employed,Permanent,1,1,0,0
+Matale,6,10429,Primary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Monaragala,7,29630,Secondary,Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,2,57646,A/L,Employed,Permanent,1,1,1,1
+Galle,1,31420,Secondary,Self-Employed,Permanent,1,1,1,0
+Hambantota,5,18408,Secondary,Not in Labour Force,Permanent,1,0,1,0
+Batticaloa,6,25779,A/L,Not in Labour Force,Permanent,1,1,0,0
+Batticaloa,4,17709,Secondary,Self-Employed,Permanent,1,1,1,0
+Jaffna,1,62785,A/L,Employed,Permanent,1,1,0,0
+Vavuniya,5,21869,Secondary,Self-Employed,Temporary,1,1,0,1
+Puttalam,4,31390,Secondary,Employed,Semi-Permanent,1,1,1,0
+Galle,8,25144,Secondary,Self-Employed,Permanent,1,1,0,1
+Trincomalee,3,59894,A/L,Employed,Permanent,1,1,0,0
+Anuradhapura,4,24347,Primary,Employed,Permanent,1,1,0,0
+Kandy,2,7923,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Matale,2,53184,Degree+,Self-Employed,Permanent,1,1,1,0
+Monaragala,3,7223,Primary,Employed,Permanent,1,1,1,1
+Galle,1,37301,Secondary,Employed,Semi-Permanent,1,1,1,0
+Vavuniya,5,13204,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Batticaloa,4,27723,Secondary,Self-Employed,Permanent,1,1,0,1
+Kilinochchi,2,18311,Secondary,Employed,Permanent,1,1,0,0
+Kandy,1,12208,Primary,Employed,Permanent,1,1,1,0
+Vavuniya,3,44374,Secondary,Employed,Permanent,1,1,1,0
+Galle,7,12943,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Puttalam,6,43947,A/L,Self-Employed,Permanent,1,1,1,0
+Badulla,7,14600,Primary,Self-Employed,Permanent,1,1,1,0
+Gampaha,7,32565,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Jaffna,2,20035,Primary,Employed,Permanent,1,1,1,0
+Vavuniya,8,4266,Secondary,Unemployed,Permanent,1,1,0,0
+Kegalle,8,27022,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,3,16994,Primary,Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,4,37697,A/L,Employed,Semi-Permanent,1,1,0,1
+Mannar,8,29732,Secondary,Self-Employed,Permanent,1,1,1,0
+Mannar,7,16344,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Anuradhapura,8,32167,Degree+,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,7,46708,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Monaragala,5,3444,Primary,Unemployed,Permanent,1,1,1,0
+Kegalle,2,50677,Secondary,Employed,Temporary,1,1,0,0
+Galle,2,164081,A/L,Employed,Permanent,1,1,1,0
+Colombo,4,64401,Secondary,Employed,Temporary,1,0,0,0
+Colombo,8,19529,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Kegalle,8,33486,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kegalle,6,29616,A/L,Employed,Temporary,1,1,0,0
+Anuradhapura,1,65581,A/L,Self-Employed,Semi-Permanent,1,0,1,0
+Vavuniya,5,24994,Primary,Self-Employed,Permanent,1,1,1,1
+Hambantota,2,34053,A/L,Employed,Permanent,1,1,0,0
+Kalutara,5,14037,Primary,Employed,Permanent,1,1,0,0
+Galle,2,9664,Primary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,5,51460,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,3,6557,Primary,Unemployed,Permanent,1,1,0,0
+Hambantota,7,37679,Secondary,Employed,Permanent,1,1,0,0
+Matale,2,3000,None,Unemployed,Permanent,1,1,1,0
+Colombo,5,19438,A/L,Self-Employed,Semi-Permanent,1,0,1,1
+Puttalam,8,70656,A/L,Self-Employed,Permanent,1,0,0,0
+Jaffna,1,32029,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,3,67295,A/L,Employed,Permanent,1,1,0,1
+Ratnapura,3,17423,Primary,Employed,Semi-Permanent,1,1,1,1
+Batticaloa,1,20793,Secondary,Self-Employed,Permanent,1,0,0,0
+Badulla,5,37885,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Ratnapura,8,28402,Primary,Self-Employed,Permanent,1,1,1,1
+Hambantota,4,53445,Secondary,Employed,Permanent,1,1,0,1
+Anuradhapura,1,23119,Degree+,Not in Labour Force,Temporary,1,1,0,0
+Trincomalee,5,19428,None,Self-Employed,Permanent,1,1,1,0
+Trincomalee,1,62735,Secondary,Employed,Permanent,1,1,0,0
+Anuradhapura,1,21771,Primary,Employed,Permanent,1,1,0,0
+Mannar,2,3586,Primary,Unemployed,Permanent,1,1,0,1
+Galle,5,40964,Degree+,Unemployed,Permanent,1,1,0,0
+Gampaha,4,22069,Secondary,Self-Employed,Permanent,1,0,1,0
+Kalutara,7,22781,Secondary,Not in Labour Force,Permanent,0,1,1,0
+Trincomalee,2,43592,A/L,Employed,Permanent,1,1,0,0
+Matale,1,7477,Primary,Employed,Semi-Permanent,1,0,1,0
+Trincomalee,7,26447,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Ratnapura,6,3000,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Trincomalee,7,8171,Secondary,Self-Employed,Permanent,1,1,1,0
+Trincomalee,1,36875,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Gampaha,1,75333,A/L,Employed,Permanent,1,1,1,0
+Gampaha,8,11147,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Badulla,5,45334,A/L,Employed,Permanent,1,1,0,1
+Monaragala,5,4141,Primary,Employed,Permanent,1,1,0,0
+Matale,2,24643,None,Employed,Permanent,1,1,0,0
+Colombo,4,32601,Primary,Employed,Permanent,1,1,0,0
+Colombo,2,39009,Secondary,Employed,Temporary,1,1,0,0
+Puttalam,3,34419,Secondary,Employed,Permanent,1,0,0,0
+Gampaha,1,52728,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,7,68527,Degree+,Employed,Semi-Permanent,1,1,0,1
+Mannar,6,7549,Secondary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,1,91153,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,1,38874,Primary,Employed,Permanent,1,1,1,0
+Kandy,2,6887,None,Self-Employed,Permanent,1,1,1,0
+Monaragala,6,9152,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kilinochchi,6,5673,Secondary,Unemployed,Semi-Permanent,1,1,1,1
+Ratnapura,6,83918,A/L,Employed,Permanent,1,1,0,0
+Trincomalee,2,5149,Primary,Self-Employed,Permanent,1,1,0,1
+Nuwara Eliya,1,9044,None,Employed,Semi-Permanent,1,1,0,0
+Ratnapura,2,10910,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matale,5,19024,Primary,Employed,Permanent,1,1,1,1
+Anuradhapura,5,3117,None,Unemployed,Semi-Permanent,1,1,0,0
+Gampaha,2,57598,A/L,Employed,Permanent,1,1,1,0
+Nuwara Eliya,6,11883,Primary,Employed,Permanent,1,1,0,0
+Badulla,8,18883,Secondary,Employed,Permanent,1,0,1,1
+Kilinochchi,1,15800,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Ampara,2,24043,Primary,Self-Employed,Temporary,1,1,0,0
+Ampara,2,43680,Secondary,Employed,Permanent,1,1,0,0
+Colombo,2,42064,A/L,Self-Employed,Permanent,1,0,0,0
+Hambantota,8,19585,Secondary,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,8,26511,A/L,Self-Employed,Permanent,1,1,1,1
+Ampara,3,29668,Primary,Employed,Permanent,1,1,0,0
+Kalutara,5,5922,A/L,Not in Labour Force,Permanent,1,1,0,1
+Anuradhapura,7,29368,Primary,Employed,Semi-Permanent,1,1,1,1
+Kandy,6,50186,A/L,Self-Employed,Permanent,1,1,1,0
+Puttalam,4,35282,Secondary,Employed,Permanent,1,1,1,1
+Kalutara,8,68532,Degree+,Employed,Permanent,1,0,0,1
+Puttalam,7,7289,Secondary,Employed,Permanent,1,1,1,0
+Anuradhapura,8,14838,Primary,Self-Employed,Permanent,1,1,1,1
+Galle,6,53556,None,Employed,Semi-Permanent,1,0,1,0
+Anuradhapura,4,11681,A/L,Unemployed,Temporary,1,1,0,0
+Hambantota,3,27543,Secondary,Employed,Permanent,1,1,0,0
+Colombo,2,47251,A/L,Self-Employed,Permanent,1,1,0,0
+Matara,3,7548,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Galle,8,45294,Secondary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,3,12978,None,Self-Employed,Permanent,1,1,1,1
+Matara,7,74978,Degree+,Self-Employed,Permanent,1,0,0,0
+Colombo,1,153491,A/L,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,8,23911,Degree+,Unemployed,Permanent,1,1,1,1
+Kegalle,8,141968,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kegalle,7,19590,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kurunegala,5,113975,A/L,Self-Employed,Permanent,1,1,0,0
+Monaragala,4,16812,Secondary,Employed,Semi-Permanent,1,1,1,0
+Jaffna,2,64868,A/L,Employed,Semi-Permanent,1,1,0,0
+Kalutara,7,96936,Degree+,Self-Employed,Permanent,1,1,1,0
+Galle,4,9430,A/L,Unemployed,Permanent,1,1,1,1
+Ampara,6,19294,A/L,Not in Labour Force,Permanent,1,1,1,0
+Ampara,4,45151,Secondary,Self-Employed,Permanent,1,1,0,0
+Kegalle,6,18971,Secondary,Self-Employed,Permanent,1,1,0,0
+Anuradhapura,7,75146,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Trincomalee,8,7025,None,Employed,Permanent,1,1,0,0
+Gampaha,8,175825,A/L,Employed,Semi-Permanent,1,0,0,0
+Colombo,5,85296,A/L,Self-Employed,Permanent,1,1,0,0
+Ampara,7,7433,Secondary,Unemployed,Permanent,1,0,0,0
+Mannar,6,18253,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Matale,4,23789,Secondary,Employed,Permanent,1,0,0,0
+Matale,4,29724,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,6,18370,Primary,Employed,Permanent,1,1,1,0
+Hambantota,3,70334,Secondary,Employed,Permanent,1,1,1,0
+Hambantota,5,107912,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kalutara,1,10560,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Puttalam,8,28651,A/L,Employed,Permanent,1,1,0,0
+Ampara,2,11307,Degree+,Unemployed,Semi-Permanent,1,1,0,0
+Ampara,4,19678,Primary,Employed,Semi-Permanent,1,1,0,0
+Kalutara,2,16833,Secondary,Self-Employed,Permanent,1,0,1,0
+Anuradhapura,1,32652,Degree+,Employed,Temporary,1,1,1,0
+Ratnapura,7,77297,Primary,Employed,Semi-Permanent,1,1,1,0
+Badulla,2,24873,Primary,Employed,Permanent,1,1,1,0
+Ratnapura,1,5551,Primary,Not in Labour Force,Permanent,1,1,1,0
+Colombo,8,16360,Secondary,Unemployed,Permanent,1,1,1,1
+Ratnapura,6,9025,Primary,Self-Employed,Permanent,1,1,0,1
+Anuradhapura,3,34317,Degree+,Employed,Semi-Permanent,1,1,0,0
+Kilinochchi,8,6729,Secondary,Not in Labour Force,Permanent,1,0,0,1
+Trincomalee,4,87022,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matara,1,20968,Primary,Employed,Semi-Permanent,1,1,1,0
+Kandy,2,6881,Secondary,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,4,29423,A/L,Not in Labour Force,Semi-Permanent,1,1,1,0
+Matara,3,40612,A/L,Employed,Permanent,1,1,1,0
+Anuradhapura,6,15286,A/L,Employed,Permanent,1,1,0,0
+Kalutara,7,12913,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Ampara,4,85782,Degree+,Employed,Permanent,1,1,1,0
+Kegalle,7,62198,A/L,Employed,Permanent,1,1,1,0
+Kalutara,1,128630,A/L,Self-Employed,Semi-Permanent,1,0,0,0
+Kegalle,3,6095,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kurunegala,2,15312,None,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,3,4677,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kurunegala,3,16526,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Gampaha,5,66721,Secondary,Employed,Permanent,1,1,1,0
+Badulla,3,16303,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Kalutara,3,62204,A/L,Employed,Temporary,1,1,0,0
+Ampara,8,56747,A/L,Employed,Permanent,1,1,1,1
+Hambantota,4,36586,Degree+,Self-Employed,Permanent,1,1,0,0
+Kandy,2,19544,Secondary,Employed,Permanent,1,1,1,0
+Colombo,8,57411,A/L,Employed,Semi-Permanent,1,1,1,0
+Kandy,8,71725,Secondary,Employed,Permanent,1,0,0,0
+Colombo,4,73652,Primary,Employed,Permanent,1,1,1,0
+Mullaitivu,4,11471,Primary,Not in Labour Force,Permanent,1,1,1,0
+Polonnaruwa,1,29565,Secondary,Self-Employed,Temporary,1,1,1,0
+Ampara,4,15370,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Anuradhapura,5,46691,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,5,11867,Primary,Employed,Temporary,1,1,1,1
+Matara,8,49535,A/L,Employed,Permanent,1,1,1,0
+Galle,7,16433,Secondary,Employed,Temporary,1,1,1,0
+Kalutara,1,34788,Secondary,Employed,Temporary,1,1,1,0
+Trincomalee,7,21516,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Colombo,7,27369,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Ampara,8,7513,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Mannar,6,26704,Secondary,Employed,Semi-Permanent,1,1,1,1
+Puttalam,8,6009,Primary,Not in Labour Force,Temporary,1,1,0,1
+Badulla,2,19979,Primary,Employed,Permanent,1,1,0,0
+Monaragala,2,50460,Secondary,Employed,Semi-Permanent,1,1,0,0
+Badulla,4,36539,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Mullaitivu,4,90279,Secondary,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,6,69874,A/L,Employed,Permanent,1,0,0,0
+Nuwara Eliya,4,38614,A/L,Employed,Semi-Permanent,1,0,1,0
+Vavuniya,2,91590,Degree+,Employed,Permanent,1,1,0,0
+Puttalam,7,35120,A/L,Self-Employed,Permanent,1,0,1,1
+Badulla,8,12554,Secondary,Self-Employed,Temporary,1,1,0,1
+Matara,3,44517,A/L,Not in Labour Force,Permanent,1,1,0,1
+Gampaha,5,100592,A/L,Employed,Permanent,1,0,0,0
+Polonnaruwa,3,30168,Secondary,Employed,Permanent,1,1,1,0
+Colombo,3,39378,Secondary,Self-Employed,Permanent,1,1,1,0
+Batticaloa,2,25232,None,Self-Employed,Semi-Permanent,1,1,1,0
+Colombo,3,93267,A/L,Employed,Temporary,1,1,0,0
+Matale,8,15638,A/L,Self-Employed,Permanent,1,1,0,1
+Ampara,6,10591,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Puttalam,1,12807,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kandy,4,17420,Secondary,Unemployed,Permanent,0,1,0,0
+Kalutara,1,20291,Primary,Not in Labour Force,Permanent,1,1,0,0
+Trincomalee,7,118563,Degree+,Self-Employed,Permanent,1,0,1,0
+Trincomalee,8,3000,Primary,Unemployed,Permanent,1,1,0,1
+Mannar,8,12196,Primary,Employed,Permanent,1,1,0,1
+Mullaitivu,5,47617,Secondary,Employed,Permanent,1,1,0,1
+Polonnaruwa,8,34223,A/L,Employed,Permanent,1,1,0,0
+Nuwara Eliya,4,4081,None,Self-Employed,Permanent,1,1,1,0
+Kalutara,8,72224,A/L,Employed,Permanent,1,1,0,0
+Hambantota,3,9937,Secondary,Not in Labour Force,Temporary,1,1,0,0
+Matale,5,66066,Primary,Employed,Permanent,1,0,0,0
+Ratnapura,4,26235,Primary,Employed,Permanent,1,1,0,0
+Trincomalee,6,29585,Secondary,Self-Employed,Temporary,1,1,0,0
+Mullaitivu,6,19554,Secondary,Employed,Semi-Permanent,1,1,1,1
+Polonnaruwa,6,181103,Degree+,Employed,Permanent,1,1,0,0
+Kalutara,6,65062,A/L,Employed,Permanent,1,1,1,0
+Colombo,3,52295,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,8,20566,Secondary,Employed,Permanent,1,1,1,1
+Polonnaruwa,1,16679,Degree+,Unemployed,Semi-Permanent,1,1,0,0
+Monaragala,4,12523,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Colombo,3,74329,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,6,8864,Primary,Employed,Temporary,1,0,1,0
+Kurunegala,7,23005,Primary,Employed,Permanent,1,1,0,0
+Kegalle,8,17596,A/L,Unemployed,Permanent,1,1,0,0
+Jaffna,1,46017,Secondary,Employed,Semi-Permanent,1,1,0,0
+Badulla,7,13488,Primary,Employed,Permanent,1,1,1,0
+Kalutara,5,13923,Secondary,Unemployed,Semi-Permanent,1,1,1,0
+Matara,7,17072,Secondary,Self-Employed,Temporary,1,1,1,1
+Mullaitivu,5,24078,Secondary,Employed,Semi-Permanent,1,1,1,1
+Ratnapura,5,46393,Secondary,Employed,Permanent,1,1,1,0
+Kurunegala,6,27518,A/L,Not in Labour Force,Permanent,1,0,1,1
+Batticaloa,5,11190,A/L,Not in Labour Force,Permanent,1,1,1,1
+Badulla,2,50657,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,4,23717,Secondary,Self-Employed,Permanent,1,1,0,1
+Gampaha,4,51043,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Jaffna,6,54718,A/L,Not in Labour Force,Semi-Permanent,1,1,1,0
+Gampaha,2,31952,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Trincomalee,7,44206,Primary,Employed,Permanent,1,1,0,0
+Matara,3,6848,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Colombo,7,64556,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,8,37648,Secondary,Employed,Permanent,1,1,0,0
+Kilinochchi,3,14765,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Badulla,5,24875,Primary,Employed,Semi-Permanent,1,1,0,1
+Ampara,1,15247,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Galle,3,72742,A/L,Employed,Semi-Permanent,1,1,1,0
+Jaffna,1,40491,A/L,Self-Employed,Permanent,1,1,1,0
+Monaragala,4,7129,Secondary,Not in Labour Force,Temporary,1,1,0,0
+Kalutara,1,23154,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,4,16250,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,2,167312,Degree+,Employed,Semi-Permanent,1,0,1,0
+Ratnapura,2,15930,Primary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,6,70693,Degree+,Employed,Semi-Permanent,1,0,0,0
+Galle,6,29854,A/L,Not in Labour Force,Semi-Permanent,1,0,1,0
+Kegalle,5,20704,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kandy,3,7672,None,Employed,Temporary,1,0,0,0
+Vavuniya,5,50016,Secondary,Employed,Permanent,1,1,0,1
+Anuradhapura,4,39726,Secondary,Employed,Semi-Permanent,1,1,0,1
+Colombo,5,7987,Primary,Not in Labour Force,Permanent,1,1,0,1
+Matara,1,31127,A/L,Employed,Permanent,1,1,0,0
+Mullaitivu,4,39943,Degree+,Employed,Semi-Permanent,1,1,0,0
+Ampara,6,14394,Secondary,Employed,Permanent,1,1,0,0
+Mullaitivu,2,80018,A/L,Self-Employed,Permanent,1,1,0,0
+Mannar,6,47622,Primary,Employed,Permanent,1,1,0,0
+Puttalam,3,44572,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,4,6891,Primary,Not in Labour Force,Temporary,1,1,1,1
+Batticaloa,4,10647,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,1,30904,Degree+,Unemployed,Permanent,1,0,1,0
+Gampaha,3,157649,A/L,Employed,Semi-Permanent,1,1,1,0
+Monaragala,2,13431,Primary,Employed,Permanent,1,1,0,0
+Badulla,7,12629,Secondary,Self-Employed,Permanent,1,0,1,1
+Puttalam,4,86029,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,4,4971,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Badulla,1,18876,A/L,Self-Employed,Permanent,1,1,1,0
+Badulla,5,35775,A/L,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,8,5268,Secondary,Not in Labour Force,Permanent,1,0,0,1
+Anuradhapura,2,26895,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Jaffna,6,62670,Secondary,Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,3,10083,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Batticaloa,4,61980,Secondary,Employed,Permanent,1,1,1,0
+Badulla,4,70702,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,6,34202,A/L,Employed,Permanent,1,0,0,1
+Matale,2,28709,A/L,Self-Employed,Temporary,1,0,1,0
+Colombo,8,45367,Primary,Not in Labour Force,Permanent,1,1,1,0
+Matara,5,44781,Secondary,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,4,28461,Primary,Employed,Permanent,1,1,1,0
+Mannar,8,36870,Primary,Self-Employed,Permanent,1,1,0,0
+Mannar,2,46801,A/L,Employed,Permanent,1,1,1,0
+Matale,6,4960,None,Not in Labour Force,Permanent,1,1,0,0
+Galle,1,38409,Secondary,Employed,Permanent,1,0,0,1
+Kandy,5,46648,Primary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,3,10338,A/L,Employed,Permanent,1,1,0,0
+Vavuniya,4,6415,Secondary,Unemployed,Semi-Permanent,1,1,1,0
+Anuradhapura,2,53159,Primary,Employed,Permanent,1,1,1,0
+Batticaloa,1,5289,Secondary,Unemployed,Permanent,1,1,1,1
+Kalutara,3,132672,A/L,Employed,Permanent,1,1,1,0
+Monaragala,7,126282,Degree+,Employed,Permanent,1,1,0,0
+Matara,2,19552,Primary,Self-Employed,Temporary,1,1,1,0
+Anuradhapura,2,13735,A/L,Not in Labour Force,Permanent,1,1,0,0
+Ampara,3,22006,Degree+,Not in Labour Force,Semi-Permanent,1,1,0,1
+Vavuniya,1,301812,Degree+,Employed,Semi-Permanent,1,1,1,0
+Kurunegala,7,110031,Secondary,Employed,Semi-Permanent,1,1,0,0
+Jaffna,8,40405,Secondary,Employed,Permanent,1,1,0,1
+Puttalam,8,19665,Secondary,Self-Employed,Permanent,1,0,1,1
+Trincomalee,6,40359,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,1,15133,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Puttalam,5,9403,A/L,Not in Labour Force,Semi-Permanent,1,0,1,1
+Monaragala,4,28347,Secondary,Employed,Semi-Permanent,0,1,1,0
+Matale,3,83183,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,6,6908,A/L,Not in Labour Force,Permanent,1,1,0,1
+Monaragala,7,7764,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Hambantota,3,105792,A/L,Employed,Semi-Permanent,1,0,0,0
+Mannar,3,19924,Secondary,Employed,Semi-Permanent,1,1,1,1
+Polonnaruwa,1,134882,A/L,Employed,Permanent,1,1,1,0
+Colombo,4,26495,Secondary,Employed,Permanent,1,1,1,0
+Colombo,5,52239,Secondary,Employed,Permanent,1,1,1,0
+Batticaloa,8,47853,Degree+,Employed,Permanent,1,1,0,0
+Gampaha,2,27185,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,2,28645,A/L,Employed,Temporary,1,1,1,0
+Ampara,3,47713,Secondary,Employed,Permanent,1,1,1,1
+Kegalle,8,58015,Secondary,Employed,Semi-Permanent,1,0,0,0
+Matara,8,8385,Secondary,Unemployed,Permanent,1,1,0,0
+Vavuniya,4,5620,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Polonnaruwa,7,37003,Secondary,Self-Employed,Permanent,1,1,1,0
+Colombo,7,25822,None,Employed,Permanent,1,0,1,0
+Ampara,6,11479,Secondary,Not in Labour Force,Temporary,1,1,0,1
+Galle,1,56115,None,Employed,Permanent,0,1,0,0
+Matale,4,25235,Degree+,Employed,Permanent,1,1,0,0
+Badulla,4,15668,Degree+,Employed,Permanent,1,1,0,1
+Monaragala,1,17427,Secondary,Employed,Temporary,1,1,1,1
+Kalutara,8,80356,A/L,Employed,Permanent,1,1,1,0
+Mannar,7,6167,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Ampara,7,20320,A/L,Self-Employed,Permanent,1,1,1,1
+Puttalam,8,84199,A/L,Employed,Permanent,1,1,0,0
+Matale,7,35469,Degree+,Not in Labour Force,Permanent,1,0,1,1
+Badulla,3,37156,Secondary,Employed,Semi-Permanent,1,0,1,0
+Kegalle,4,78003,A/L,Employed,Permanent,1,1,0,0
+Mullaitivu,2,15757,Secondary,Self-Employed,Permanent,1,1,1,0
+Matale,1,42815,Degree+,Self-Employed,Permanent,1,1,1,1
+Batticaloa,7,23377,None,Employed,Permanent,1,0,1,1
+Trincomalee,6,14389,Secondary,Employed,Permanent,1,1,0,1
+Mullaitivu,7,7871,A/L,Self-Employed,Temporary,1,0,1,0
+Anuradhapura,7,29794,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Matale,5,32884,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Mannar,3,65024,Degree+,Employed,Semi-Permanent,1,1,1,0
+Ampara,1,36736,Primary,Employed,Permanent,1,1,0,0
+Ampara,5,9358,Secondary,Employed,Permanent,1,0,1,1
+Polonnaruwa,5,29489,Primary,Employed,Permanent,1,1,0,0
+Galle,6,22579,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kandy,4,13240,Secondary,Self-Employed,Permanent,1,1,0,0
+Colombo,6,67250,Secondary,Employed,Permanent,1,1,0,0
+Matale,4,5278,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Monaragala,4,99517,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Jaffna,1,10149,Secondary,Employed,Semi-Permanent,1,0,1,0
+Badulla,7,23583,A/L,Unemployed,Temporary,1,1,0,0
+Matale,1,14849,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kandy,3,7899,Primary,Self-Employed,Permanent,1,1,1,0
+Gampaha,4,28589,Secondary,Employed,Semi-Permanent,1,1,0,0
+Anuradhapura,5,22819,Primary,Self-Employed,Permanent,1,1,1,1
+Jaffna,7,8730,None,Unemployed,Permanent,1,1,0,0
+Puttalam,2,133721,A/L,Employed,Permanent,1,1,1,0
+Colombo,3,94096,Secondary,Employed,Permanent,1,1,0,0
+Ratnapura,1,5127,Primary,Not in Labour Force,Permanent,1,1,0,0
+Matale,6,44473,Primary,Employed,Permanent,1,1,1,0
+Vavuniya,3,4822,None,Unemployed,Permanent,1,0,0,1
+Kandy,3,28148,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Ampara,7,55260,Degree+,Employed,Permanent,1,1,0,0
+Ratnapura,3,14346,Primary,Employed,Permanent,1,1,0,1
+Ampara,3,5614,Primary,Unemployed,Permanent,1,1,1,0
+Monaragala,2,24415,A/L,Employed,Permanent,1,1,0,0
+Gampaha,8,35277,Degree+,Self-Employed,Semi-Permanent,0,1,1,0
+Trincomalee,6,35823,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Anuradhapura,6,28173,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,6,5840,None,Not in Labour Force,Permanent,0,1,0,1
+Mannar,4,52801,Secondary,Self-Employed,Permanent,1,1,0,0
+Kurunegala,5,30565,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,8,6510,None,Not in Labour Force,Permanent,1,1,0,1
+Colombo,6,49657,Secondary,Self-Employed,Permanent,1,1,1,0
+Colombo,3,18515,None,Employed,Permanent,1,1,1,0
+Puttalam,3,50071,A/L,Employed,Permanent,1,1,1,0
+Kilinochchi,6,3000,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Matale,7,16286,None,Employed,Permanent,1,1,1,1
+Mannar,6,7765,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,3,15012,Secondary,Self-Employed,Permanent,1,1,1,0
+Colombo,4,35986,Degree+,Employed,Permanent,1,0,1,1
+Colombo,1,17873,Secondary,Self-Employed,Temporary,1,1,1,0
+Matara,1,25080,Secondary,Employed,Temporary,1,0,0,0
+Jaffna,8,39186,A/L,Employed,Permanent,1,1,0,0
+Kilinochchi,8,32459,Secondary,Self-Employed,Permanent,0,1,1,1
+Mannar,6,63742,Degree+,Employed,Permanent,1,0,0,0
+Vavuniya,2,8124,Secondary,Self-Employed,Permanent,1,1,0,1
+Mannar,6,7329,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Mullaitivu,7,5169,Primary,Unemployed,Temporary,1,1,1,0
+Gampaha,6,32203,Secondary,Employed,Permanent,1,1,1,1
+Puttalam,8,45880,A/L,Employed,Permanent,1,1,0,0
+Kurunegala,1,46733,A/L,Self-Employed,Permanent,1,0,0,0
+Kalutara,3,17293,Primary,Not in Labour Force,Permanent,1,0,1,0
+Monaragala,6,3063,Primary,Not in Labour Force,Temporary,1,1,1,1
+Trincomalee,3,16246,A/L,Not in Labour Force,Semi-Permanent,1,1,0,0
+Matara,3,172357,Degree+,Employed,Permanent,1,1,0,0
+Jaffna,2,61378,Primary,Employed,Permanent,1,0,0,1
+Gampaha,3,54458,Secondary,Self-Employed,Permanent,1,1,1,0
+Puttalam,1,46908,Secondary,Employed,Permanent,1,1,1,1
+Hambantota,4,125133,A/L,Employed,Semi-Permanent,1,1,1,0
+Galle,4,33743,Primary,Not in Labour Force,Permanent,1,1,1,1
+Kandy,5,23149,Primary,Employed,Permanent,1,1,1,0
+Polonnaruwa,7,27282,A/L,Employed,Permanent,1,0,0,0
+Kurunegala,6,21269,Primary,Employed,Semi-Permanent,1,1,1,1
+Vavuniya,7,81486,Secondary,Not in Labour Force,Permanent,1,0,0,0
+Kilinochchi,1,8497,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,3,19715,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kandy,4,6379,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Kegalle,7,37572,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,1,9882,Primary,Self-Employed,Permanent,1,0,0,0
+Kegalle,4,32660,Secondary,Employed,Permanent,0,1,1,0
+Kandy,3,15526,A/L,Employed,Permanent,1,1,1,1
+Jaffna,7,31668,A/L,Not in Labour Force,Permanent,1,1,1,1
+Matale,4,11750,Primary,Unemployed,Permanent,1,1,1,0
+Hambantota,6,18413,Primary,Employed,Permanent,1,0,0,0
+Ratnapura,8,28933,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kalutara,6,28314,Secondary,Self-Employed,Permanent,0,1,0,0
+Trincomalee,5,35945,Secondary,Employed,Permanent,1,1,0,0
+Kalutara,5,51280,A/L,Employed,Semi-Permanent,1,1,1,0
+Ampara,4,34822,Primary,Employed,Semi-Permanent,1,1,1,0
+Kandy,8,37441,None,Employed,Semi-Permanent,1,1,0,0
+Kurunegala,1,5481,Secondary,Unemployed,Semi-Permanent,1,1,0,1
+Trincomalee,6,37499,A/L,Employed,Temporary,1,1,1,0
+Galle,1,44014,Primary,Employed,Permanent,1,0,1,0
+Ratnapura,8,11142,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,1,3450,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Matale,8,51713,A/L,Employed,Permanent,1,0,1,0
+Mannar,4,52591,A/L,Employed,Permanent,1,1,1,0
+Trincomalee,1,20906,Secondary,Employed,Permanent,1,0,1,0
+Monaragala,6,11137,Primary,Self-Employed,Permanent,0,0,1,1
+Vavuniya,3,16110,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,5,3000,Primary,Unemployed,Permanent,1,1,0,1
+Kegalle,3,30831,A/L,Not in Labour Force,Temporary,1,1,0,0
+Kalutara,1,6459,A/L,Unemployed,Permanent,1,1,0,0
+Hambantota,3,32949,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,6,21854,A/L,Self-Employed,Permanent,1,1,0,0
+Trincomalee,6,13467,Secondary,Employed,Temporary,1,1,1,0
+Anuradhapura,1,16282,Primary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Ampara,4,32157,A/L,Employed,Semi-Permanent,1,1,1,0
+Kegalle,3,39036,Secondary,Employed,Semi-Permanent,1,0,1,0
+Badulla,4,13988,A/L,Self-Employed,Permanent,1,1,0,1
+Vavuniya,4,19545,Secondary,Employed,Temporary,1,1,0,0
+Puttalam,8,31210,Primary,Self-Employed,Semi-Permanent,1,0,0,1
+Trincomalee,2,253826,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kandy,1,7642,Primary,Employed,Semi-Permanent,1,1,1,0
+Mannar,5,20600,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Hambantota,6,84829,Degree+,Employed,Semi-Permanent,1,1,0,0
+Puttalam,6,32881,A/L,Employed,Permanent,1,1,0,1
+Mannar,1,54170,A/L,Self-Employed,Permanent,1,1,0,0
+Hambantota,8,16407,Secondary,Self-Employed,Permanent,1,1,1,1
+Galle,7,14051,A/L,Unemployed,Temporary,1,1,0,0
+Mullaitivu,7,17841,Secondary,Employed,Permanent,1,0,1,1
+Anuradhapura,7,57366,Secondary,Self-Employed,Permanent,1,1,1,0
+Puttalam,8,22652,Secondary,Employed,Permanent,1,0,1,1
+Batticaloa,5,9703,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Ampara,6,55338,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,1,15678,Secondary,Self-Employed,Permanent,1,0,1,0
+Matale,8,33606,Secondary,Employed,Permanent,1,1,1,1
+Kalutara,6,17578,A/L,Employed,Semi-Permanent,0,1,1,0
+Mannar,4,8469,Primary,Self-Employed,Temporary,1,1,1,0
+Kegalle,3,36538,Degree+,Not in Labour Force,Semi-Permanent,1,1,1,0
+Anuradhapura,3,21324,A/L,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,8,14668,A/L,Not in Labour Force,Temporary,0,1,0,0
+Kandy,6,40030,Secondary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,2,28733,A/L,Self-Employed,Permanent,1,1,1,0
+Monaragala,5,22133,None,Employed,Permanent,1,1,0,0
+Ampara,7,12498,A/L,Unemployed,Permanent,1,1,0,0
+Kegalle,5,22639,None,Employed,Semi-Permanent,1,0,1,0
+Galle,5,44961,A/L,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,8,30798,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Polonnaruwa,4,36571,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Jaffna,5,37769,Primary,Self-Employed,Permanent,1,1,0,0
+Galle,3,31196,A/L,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,4,13254,Secondary,Unemployed,Permanent,0,1,1,0
+Matale,1,52892,A/L,Employed,Permanent,1,1,1,0
+Kalutara,5,17252,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Monaragala,5,22351,Primary,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,1,84941,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,5,48097,A/L,Employed,Permanent,1,1,1,0
+Kurunegala,1,149309,A/L,Employed,Semi-Permanent,1,1,1,0
+Batticaloa,4,55200,Secondary,Employed,Temporary,1,1,1,0
+Mannar,3,53444,A/L,Employed,Semi-Permanent,1,1,1,0
+Hambantota,1,14912,Secondary,Self-Employed,Permanent,1,0,1,0
+Jaffna,2,33646,Secondary,Employed,Permanent,1,0,1,0
+Mannar,8,33968,A/L,Self-Employed,Temporary,1,0,1,1
+Trincomalee,8,48981,Secondary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,1,29809,Secondary,Self-Employed,Permanent,1,1,0,0
+Galle,8,33771,Secondary,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,5,30603,A/L,Self-Employed,Permanent,1,1,1,0
+Vavuniya,7,27417,Primary,Self-Employed,Temporary,1,1,0,1
+Matara,7,29158,A/L,Employed,Permanent,1,1,1,0
+Jaffna,8,18139,Primary,Unemployed,Permanent,1,1,0,1
+Hambantota,4,9697,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kurunegala,6,99834,A/L,Self-Employed,Permanent,1,0,0,0
+Gampaha,4,22266,Primary,Self-Employed,Permanent,1,1,0,0
+Matale,6,41195,Primary,Employed,Permanent,1,1,0,0
+Matale,7,23400,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,7,25029,Secondary,Self-Employed,Permanent,1,0,0,1
+Puttalam,1,66362,A/L,Employed,Semi-Permanent,1,1,0,0
+Matara,3,28323,None,Employed,Permanent,1,0,0,0
+Ampara,2,36061,A/L,Employed,Permanent,1,1,1,0
+Vavuniya,4,23648,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Colombo,5,17429,Secondary,Self-Employed,Permanent,1,1,1,1
+Badulla,6,59077,Degree+,Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,8,54691,Secondary,Employed,Semi-Permanent,1,0,0,0
+Trincomalee,5,48820,Secondary,Self-Employed,Permanent,0,0,1,0
+Galle,3,10055,None,Not in Labour Force,Permanent,1,1,0,0
+Kegalle,6,19273,Primary,Employed,Semi-Permanent,1,1,0,0
+Vavuniya,4,52243,Secondary,Employed,Permanent,1,1,1,1
+Kandy,1,4982,None,Not in Labour Force,Permanent,1,0,0,0
+Kandy,5,102202,Secondary,Employed,Temporary,1,1,0,0
+Nuwara Eliya,3,23195,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,4,5622,Secondary,Not in Labour Force,Temporary,1,1,0,1
+Mannar,7,7944,Primary,Self-Employed,Permanent,1,1,1,1
+Badulla,7,30419,Secondary,Employed,Semi-Permanent,1,1,1,1
+Galle,4,55733,A/L,Employed,Permanent,1,1,1,0
+Jaffna,4,244370,Degree+,Employed,Permanent,1,1,1,0
+Puttalam,4,12760,Primary,Employed,Permanent,1,1,1,1
+Galle,6,21865,A/L,Not in Labour Force,Permanent,1,1,0,0
+Kalutara,4,19847,Secondary,Employed,Permanent,1,1,0,1
+Vavuniya,5,18915,Secondary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,3,34911,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,6,12649,Primary,Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,4,32972,Primary,Employed,Permanent,1,0,1,1
+Matara,2,36776,Secondary,Self-Employed,Permanent,1,1,1,0
+Hambantota,8,13601,Secondary,Not in Labour Force,Permanent,1,0,1,1
+Galle,2,24996,Degree+,Unemployed,Permanent,1,0,1,0
+Colombo,3,19988,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,7,59059,Primary,Self-Employed,Permanent,1,1,0,0
+Vavuniya,1,112950,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kegalle,1,14942,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Trincomalee,8,138009,Secondary,Employed,Permanent,1,1,1,0
+Kegalle,7,32013,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,6,33248,Degree+,Not in Labour Force,Semi-Permanent,1,1,0,0
+Colombo,6,132527,A/L,Employed,Permanent,1,1,0,0
+Nuwara Eliya,6,21617,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,1,21305,A/L,Employed,Permanent,1,0,0,0
+Nuwara Eliya,2,18557,Degree+,Employed,Semi-Permanent,1,1,1,1
+Mannar,1,96040,Secondary,Employed,Permanent,1,0,0,0
+Vavuniya,5,4626,None,Not in Labour Force,Semi-Permanent,1,1,1,1
+Vavuniya,4,27288,Secondary,Employed,Temporary,1,1,1,0
+Batticaloa,6,8605,Primary,Self-Employed,Permanent,1,0,0,1
+Polonnaruwa,2,71849,A/L,Self-Employed,Permanent,1,0,1,0
+Ampara,3,19631,Secondary,Employed,Permanent,1,1,0,0
+Badulla,8,18390,Secondary,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,3,17386,None,Self-Employed,Permanent,0,1,0,0
+Kilinochchi,4,8055,A/L,Not in Labour Force,Permanent,1,1,1,1
+Matale,2,24142,Secondary,Self-Employed,Permanent,1,1,1,0
+Kandy,1,96697,A/L,Self-Employed,Permanent,1,0,0,0
+Kalutara,1,48457,Secondary,Employed,Permanent,1,1,0,0
+Puttalam,5,15316,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Anuradhapura,5,26373,Primary,Employed,Permanent,1,1,0,0
+Kegalle,1,4830,Primary,Unemployed,Temporary,1,0,0,0
+Kurunegala,3,165716,A/L,Employed,Permanent,1,0,0,0
+Batticaloa,8,14723,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Hambantota,6,31323,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,3,6046,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Mullaitivu,8,44701,Secondary,Employed,Permanent,1,1,0,0
+Batticaloa,5,78056,A/L,Employed,Semi-Permanent,1,1,1,0
+Colombo,4,45884,A/L,Self-Employed,Permanent,1,0,0,0
+Polonnaruwa,8,7263,Primary,Unemployed,Semi-Permanent,1,0,1,0
+Badulla,1,18045,None,Employed,Permanent,1,1,0,0
+Badulla,5,4422,A/L,Not in Labour Force,Permanent,1,1,1,1
+Kalutara,5,6018,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Ampara,6,21824,Secondary,Employed,Semi-Permanent,1,1,0,0
+Monaragala,1,3000,None,Unemployed,Permanent,1,1,1,0
+Kegalle,6,14147,Secondary,Self-Employed,Permanent,1,1,1,1
+Kilinochchi,1,47829,A/L,Self-Employed,Permanent,1,1,1,0
+Mannar,6,55851,Degree+,Employed,Temporary,1,1,1,0
+Jaffna,8,27456,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Ampara,3,12305,Secondary,Self-Employed,Permanent,1,1,0,1
+Matara,4,23760,Primary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,4,4205,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,1,21077,Secondary,Self-Employed,Permanent,1,1,1,0
+Ratnapura,2,27157,Secondary,Self-Employed,Temporary,1,1,0,0
+Polonnaruwa,7,40308,Secondary,Employed,Permanent,1,1,0,0
+Matara,5,3978,Primary,Not in Labour Force,Permanent,1,1,1,1
+Kandy,5,23855,Primary,Self-Employed,Permanent,1,0,1,1
+Matara,1,18663,Secondary,Employed,Permanent,1,1,1,1
+Kurunegala,8,15362,Primary,Employed,Permanent,1,1,0,0
+Matale,6,28939,Primary,Self-Employed,Permanent,1,1,0,1
+Hambantota,2,92413,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Kandy,3,36852,Secondary,Employed,Permanent,1,0,1,0
+Badulla,6,15124,Secondary,Self-Employed,Permanent,1,0,1,0
+Trincomalee,6,50558,A/L,Employed,Permanent,1,0,1,0
+Hambantota,1,96967,Degree+,Self-Employed,Permanent,1,1,1,0
+Colombo,1,24247,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Polonnaruwa,8,63273,A/L,Unemployed,Permanent,1,1,1,0
+Anuradhapura,5,21561,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,1,29574,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Ampara,1,79472,Secondary,Employed,Semi-Permanent,1,0,0,0
+Vavuniya,1,104173,A/L,Employed,Permanent,1,0,1,0
+Mullaitivu,8,3000,A/L,Unemployed,Permanent,1,1,0,0
+Kalutara,5,9350,Secondary,Unemployed,Permanent,1,1,0,0
+Nuwara Eliya,3,41628,Primary,Employed,Permanent,1,1,0,0
+Kurunegala,3,84354,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Puttalam,7,30246,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Matale,7,25861,Secondary,Employed,Semi-Permanent,1,0,0,0
+Batticaloa,1,18314,A/L,Self-Employed,Permanent,1,1,1,0
+Kegalle,7,153979,A/L,Self-Employed,Permanent,1,1,0,0
+Gampaha,5,70852,A/L,Self-Employed,Permanent,1,1,0,0
+Jaffna,8,26286,A/L,Self-Employed,Permanent,1,1,0,1
+Ratnapura,3,23146,Secondary,Self-Employed,Permanent,1,0,1,0
+Kurunegala,6,60261,A/L,Employed,Semi-Permanent,1,1,1,1
+Vavuniya,3,10568,Secondary,Unemployed,Permanent,1,0,0,0
+Matale,3,10964,Primary,Self-Employed,Temporary,1,1,0,1
+Monaragala,5,9345,None,Employed,Semi-Permanent,0,1,1,1
+Ratnapura,7,3000,Secondary,Unemployed,Semi-Permanent,1,1,1,0
+Colombo,6,31173,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Badulla,5,10058,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Colombo,1,74250,A/L,Employed,Permanent,1,1,1,0
+Kurunegala,8,58720,Primary,Employed,Permanent,1,1,1,0
+Batticaloa,4,19143,Primary,Self-Employed,Permanent,1,1,0,0
+Trincomalee,3,60269,Degree+,Employed,Permanent,1,0,1,0
+Kilinochchi,4,8567,Primary,Not in Labour Force,Permanent,1,0,1,1
+Polonnaruwa,8,36210,Secondary,Employed,Permanent,1,1,0,1
+Kegalle,8,73635,Secondary,Employed,Semi-Permanent,1,0,0,0
+Badulla,5,35709,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,5,16283,Primary,Employed,Permanent,1,1,1,1
+Vavuniya,5,10010,Primary,Unemployed,Permanent,1,1,0,0
+Colombo,4,48934,Primary,Self-Employed,Temporary,1,0,1,1
+Gampaha,5,17570,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,8,83079,Secondary,Employed,Permanent,1,1,0,1
+Kalutara,1,27209,Primary,Self-Employed,Permanent,1,1,1,0
+Colombo,5,47519,Secondary,Employed,Temporary,1,1,1,0
+Polonnaruwa,2,74406,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Ampara,7,9303,None,Self-Employed,Permanent,1,1,0,1
+Monaragala,4,39913,Secondary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,2,11355,A/L,Not in Labour Force,Permanent,1,0,0,0
+Trincomalee,5,5545,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Matale,8,7384,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,1
+Matale,1,45316,Secondary,Employed,Semi-Permanent,0,1,0,0
+Nuwara Eliya,3,19374,A/L,Employed,Temporary,1,1,0,0
+Kalutara,6,137863,A/L,Employed,Permanent,1,1,0,0
+Polonnaruwa,7,29651,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Monaragala,6,35078,A/L,Not in Labour Force,Permanent,1,0,1,0
+Matale,5,14481,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Polonnaruwa,7,40696,Secondary,Employed,Semi-Permanent,1,0,1,1
+Matale,7,6565,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Jaffna,1,47681,Primary,Employed,Permanent,1,1,0,0
+Jaffna,7,65898,A/L,Employed,Permanent,1,1,1,0
+Puttalam,4,47774,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,2,88805,Secondary,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,2,40393,Degree+,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,2,11312,None,Employed,Semi-Permanent,1,1,0,0
+Hambantota,4,33575,Secondary,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,6,8121,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Colombo,1,20897,A/L,Not in Labour Force,Permanent,1,0,1,0
+Puttalam,7,53304,A/L,Self-Employed,Semi-Permanent,0,1,0,0
+Vavuniya,4,25094,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,2,23417,A/L,Unemployed,Permanent,1,1,0,0
+Kandy,5,6014,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Colombo,3,110092,A/L,Employed,Permanent,1,1,1,0
+Trincomalee,7,39958,Secondary,Self-Employed,Permanent,1,1,0,0
+Matara,4,24782,Secondary,Employed,Permanent,1,1,0,0
+Gampaha,8,45047,Degree+,Employed,Temporary,1,1,0,1
+Matara,4,8338,Secondary,Self-Employed,Permanent,1,1,0,1
+Galle,1,6625,Primary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Gampaha,1,73516,Secondary,Employed,Temporary,1,1,0,0
+Badulla,4,14326,Degree+,Unemployed,Permanent,1,1,0,0
+Badulla,2,24809,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kalutara,3,7535,Primary,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,7,54618,Secondary,Employed,Permanent,1,1,1,0
+Mannar,1,7555,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Colombo,7,15723,Primary,Employed,Temporary,1,1,1,1
+Badulla,2,32420,A/L,Self-Employed,Permanent,1,0,1,0
+Mannar,7,37429,Degree+,Employed,Permanent,1,1,0,0
+Matale,5,12778,Secondary,Employed,Permanent,1,1,1,1
+Kegalle,1,26042,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,2,34374,Secondary,Employed,Permanent,1,1,1,0
+Ampara,2,47011,Primary,Employed,Semi-Permanent,1,1,1,1
+Batticaloa,3,70640,A/L,Employed,Semi-Permanent,1,1,0,0
+Monaragala,3,46813,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Batticaloa,5,44312,Secondary,Employed,Temporary,1,1,1,0
+Matale,2,13779,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Polonnaruwa,6,16677,Secondary,Employed,Permanent,1,1,0,0
+Mullaitivu,2,26700,Secondary,Employed,Permanent,1,0,1,0
+Gampaha,3,39275,Primary,Employed,Permanent,1,1,0,0
+Kilinochchi,6,73138,A/L,Self-Employed,Permanent,1,1,0,0
+Puttalam,1,102619,Degree+,Employed,Permanent,1,1,0,0
+Galle,1,77049,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,7,10948,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Gampaha,4,18809,Primary,Self-Employed,Temporary,1,0,1,0
+Nuwara Eliya,3,31574,Secondary,Employed,Permanent,1,1,1,0
+Kurunegala,4,71714,Secondary,Employed,Temporary,1,1,1,0
+Gampaha,6,14978,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,3,34009,Secondary,Employed,Permanent,1,1,0,0
+Batticaloa,5,43438,Secondary,Employed,Semi-Permanent,1,1,0,0
+Puttalam,2,3027,Primary,Unemployed,Permanent,1,1,1,0
+Gampaha,5,85740,Secondary,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,6,11400,Primary,Self-Employed,Permanent,1,1,1,0
+Kegalle,3,15436,A/L,Employed,Permanent,1,1,0,1
+Nuwara Eliya,8,17186,Primary,Employed,Temporary,1,1,0,0
+Colombo,6,64797,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Ratnapura,8,44608,Secondary,Employed,Permanent,1,1,0,0
+Batticaloa,2,37614,Secondary,Self-Employed,Permanent,1,1,0,1
+Monaragala,1,32314,A/L,Self-Employed,Permanent,1,0,0,1
+Jaffna,1,34203,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,6,5605,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Trincomalee,4,4849,A/L,Not in Labour Force,Permanent,1,1,0,1
+Matale,3,30232,Secondary,Self-Employed,Permanent,1,1,0,1
+Kandy,3,54980,Primary,Employed,Permanent,1,1,0,0
+Jaffna,1,46072,Secondary,Employed,Permanent,1,1,0,0
+Ratnapura,7,76023,Degree+,Self-Employed,Semi-Permanent,1,1,0,1
+Trincomalee,5,83403,Secondary,Employed,Permanent,1,1,0,0
+Jaffna,7,19020,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Trincomalee,2,20972,Primary,Employed,Semi-Permanent,0,1,1,0
+Anuradhapura,5,11822,Primary,Self-Employed,Permanent,1,0,0,0
+Ratnapura,5,105571,Secondary,Employed,Permanent,1,1,1,0
+Matale,6,36857,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Gampaha,1,15585,Primary,Employed,Temporary,1,1,0,0
+Nuwara Eliya,7,24171,Degree+,Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,7,103516,A/L,Employed,Permanent,1,1,0,0
+Gampaha,1,8769,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Vavuniya,7,129886,A/L,Employed,Permanent,1,1,0,0
+Kilinochchi,8,3000,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kilinochchi,1,25580,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Ampara,6,42022,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,4,9826,A/L,Unemployed,Temporary,1,1,0,0
+Puttalam,5,42832,A/L,Employed,Permanent,1,1,0,1
+Batticaloa,6,37263,Secondary,Not in Labour Force,Temporary,1,1,0,1
+Kegalle,3,88808,Degree+,Self-Employed,Permanent,1,0,1,0
+Monaragala,2,11000,Primary,Employed,Temporary,1,1,1,0
+Monaragala,4,13486,A/L,Employed,Permanent,1,1,1,0
+Ampara,3,69796,Degree+,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,5,7621,Primary,Not in Labour Force,Permanent,1,1,0,0
+Badulla,7,16667,A/L,Employed,Permanent,1,1,1,1
+Ampara,1,12646,None,Self-Employed,Permanent,1,1,0,0
+Matara,5,24706,Secondary,Employed,Semi-Permanent,1,1,0,1
+Kandy,6,14972,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Matara,2,53891,Secondary,Employed,Permanent,1,0,1,0
+Kandy,6,145839,Degree+,Self-Employed,Permanent,1,0,0,0
+Ratnapura,4,63152,A/L,Self-Employed,Temporary,1,0,1,0
+Kegalle,4,18844,Secondary,Self-Employed,Permanent,1,1,1,1
+Kalutara,2,65468,A/L,Employed,Permanent,1,0,1,0
+Kalutara,8,77847,Degree+,Employed,Permanent,1,1,0,0
+Kurunegala,3,8034,None,Employed,Permanent,1,1,1,0
+Puttalam,3,71942,Degree+,Self-Employed,Permanent,1,1,1,0
+Puttalam,4,72488,Primary,Employed,Permanent,1,1,1,0
+Polonnaruwa,4,41472,A/L,Self-Employed,Semi-Permanent,1,0,1,1
+Matale,7,12390,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kurunegala,1,10613,Primary,Not in Labour Force,Permanent,1,1,0,1
+Jaffna,7,7538,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Badulla,7,41460,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Polonnaruwa,8,47767,Secondary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,3,15417,Primary,Employed,Semi-Permanent,1,0,0,1
+Colombo,8,32867,Secondary,Employed,Permanent,1,1,1,0
+Matale,8,56784,Degree+,Employed,Permanent,1,1,0,1
+Hambantota,2,27737,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,3,10236,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,1,4422,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Gampaha,6,38833,None,Employed,Permanent,1,1,0,0
+Trincomalee,4,29855,A/L,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,4,31472,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Vavuniya,1,30166,Secondary,Self-Employed,Temporary,1,1,1,0
+Hambantota,8,40178,Secondary,Employed,Permanent,1,1,0,1
+Kegalle,7,20111,A/L,Self-Employed,Permanent,1,1,1,0
+Batticaloa,2,8769,Secondary,Self-Employed,Temporary,1,1,0,0
+Kegalle,8,28570,A/L,Self-Employed,Permanent,1,1,0,1
+Badulla,4,15656,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,5,26017,A/L,Employed,Permanent,1,1,1,1
+Ratnapura,7,25358,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,4,78084,Secondary,Self-Employed,Permanent,1,1,1,0
+Ampara,5,17281,Degree+,Self-Employed,Semi-Permanent,1,0,1,0
+Trincomalee,8,20500,Secondary,Employed,Permanent,1,1,0,0
+Kandy,1,27876,Secondary,Unemployed,Permanent,1,0,0,0
+Colombo,1,11384,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Matara,7,9510,Secondary,Not in Labour Force,Permanent,0,1,0,1
+Trincomalee,4,65021,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,3,11299,Primary,Not in Labour Force,Permanent,1,1,1,1
+Anuradhapura,5,15676,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Batticaloa,2,26900,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Batticaloa,4,22608,A/L,Self-Employed,Temporary,1,0,0,0
+Ratnapura,2,7100,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Badulla,4,16147,Primary,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,3,18627,A/L,Employed,Permanent,1,1,1,1
+Monaragala,3,15862,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,7,25155,Secondary,Self-Employed,Permanent,1,1,1,0
+Ratnapura,7,36643,Primary,Employed,Permanent,1,1,0,1
+Gampaha,3,22506,Primary,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,6,13949,Primary,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,3,27442,Secondary,Self-Employed,Temporary,1,1,0,0
+Ratnapura,1,29515,Primary,Employed,Permanent,1,1,1,0
+Puttalam,1,34483,Secondary,Self-Employed,Permanent,1,1,0,0
+Galle,6,27454,Secondary,Employed,Temporary,1,1,0,1
+Kalutara,8,20224,Secondary,Employed,Permanent,1,1,1,1
+Batticaloa,5,32392,Secondary,Self-Employed,Permanent,1,1,0,1
+Monaragala,8,13583,A/L,Employed,Permanent,1,1,0,0
+Mullaitivu,2,12122,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,8,5649,Secondary,Employed,Semi-Permanent,1,0,0,0
+Batticaloa,4,9029,Primary,Employed,Semi-Permanent,1,1,0,0
+Vavuniya,8,12615,Primary,Employed,Semi-Permanent,1,1,1,1
+Kurunegala,4,28751,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Nuwara Eliya,6,30731,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,1,31360,A/L,Self-Employed,Semi-Permanent,1,0,0,0
+Puttalam,7,52653,Secondary,Employed,Permanent,1,1,0,0
+Batticaloa,4,97980,Degree+,Employed,Permanent,1,1,1,0
+Kegalle,1,6595,None,Not in Labour Force,Temporary,1,1,1,1
+Monaragala,5,8241,Primary,Employed,Semi-Permanent,1,1,1,0
+Matale,2,14233,None,Employed,Semi-Permanent,1,1,1,1
+Jaffna,5,20614,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Galle,6,17474,Secondary,Employed,Permanent,1,1,0,1
+Kegalle,8,10862,Secondary,Unemployed,Permanent,1,1,1,0
+Trincomalee,8,15893,None,Self-Employed,Permanent,1,1,0,1
+Galle,3,95620,Degree+,Employed,Permanent,1,1,0,0
+Badulla,3,49044,A/L,Employed,Semi-Permanent,1,1,0,0
+Mannar,3,43214,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,5,9131,Primary,Not in Labour Force,Permanent,1,0,0,0
+Trincomalee,4,21232,Primary,Self-Employed,Permanent,1,1,1,1
+Vavuniya,2,16820,Primary,Employed,Permanent,1,0,1,0
+Anuradhapura,3,16325,Primary,Employed,Permanent,0,1,0,0
+Kegalle,6,64848,Secondary,Self-Employed,Permanent,1,1,1,0
+Kandy,6,6115,Primary,Self-Employed,Permanent,1,1,0,0
+Jaffna,3,63421,Secondary,Employed,Permanent,1,1,0,0
+Kalutara,8,51653,Degree+,Employed,Temporary,1,0,0,1
+Hambantota,3,29564,A/L,Employed,Permanent,1,0,1,0
+Vavuniya,2,59481,Degree+,Self-Employed,Permanent,1,1,1,0
+Kurunegala,3,4263,Primary,Not in Labour Force,Permanent,1,1,1,1
+Batticaloa,2,17627,Secondary,Employed,Permanent,1,1,1,0
+Kandy,6,17891,Secondary,Self-Employed,Permanent,1,0,1,0
+Batticaloa,3,17628,Primary,Employed,Semi-Permanent,1,1,0,0
+Badulla,5,9145,None,Employed,Semi-Permanent,1,1,1,0
+Gampaha,7,143502,A/L,Employed,Permanent,1,1,1,0
+Batticaloa,5,21135,Secondary,Unemployed,Permanent,1,1,1,0
+Matara,6,8635,Secondary,Self-Employed,Temporary,1,1,1,0
+Matara,2,40273,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,5,53982,Secondary,Employed,Semi-Permanent,1,0,1,0
+Mannar,2,19315,None,Employed,Permanent,1,1,0,1
+Puttalam,5,22902,Secondary,Employed,Permanent,1,1,1,0
+Jaffna,5,18883,Primary,Self-Employed,Permanent,1,1,0,1
+Hambantota,2,14797,Primary,Employed,Permanent,1,1,0,0
+Matale,4,41767,Degree+,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,5,11807,Secondary,Employed,Permanent,1,1,0,1
+Anuradhapura,3,43281,A/L,Employed,Permanent,1,1,1,0
+Gampaha,7,13265,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,6,27826,Secondary,Employed,Semi-Permanent,1,1,1,0
+Vavuniya,4,10095,Primary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,2,19339,Primary,Employed,Semi-Permanent,1,1,1,0
+Matale,4,12513,Primary,Self-Employed,Permanent,1,1,1,1
+Kegalle,1,48420,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Colombo,1,107404,A/L,Employed,Permanent,1,1,0,0
+Polonnaruwa,5,75397,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,5,6501,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,3,42268,Degree+,Employed,Permanent,1,1,1,1
+Nuwara Eliya,7,14242,Primary,Employed,Temporary,1,1,1,0
+Nuwara Eliya,6,13402,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Monaragala,4,10037,Secondary,Employed,Permanent,1,1,1,0
+Ampara,1,24368,A/L,Employed,Permanent,1,1,1,0
+Kandy,5,77283,Degree+,Employed,Permanent,1,1,0,0
+Kilinochchi,8,19259,Primary,Employed,Permanent,1,1,0,0
+Ratnapura,8,45914,A/L,Self-Employed,Semi-Permanent,1,1,1,1
+Monaragala,6,49363,A/L,Employed,Semi-Permanent,1,1,0,0
+Hambantota,4,28406,Primary,Employed,Semi-Permanent,1,1,1,1
+Monaragala,5,25289,Secondary,Self-Employed,Temporary,1,1,1,0
+Kalutara,5,38752,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,1,84418,Degree+,Self-Employed,Semi-Permanent,1,0,1,0
+Matara,1,5305,Primary,Self-Employed,Permanent,1,1,0,1
+Matale,5,114038,A/L,Employed,Semi-Permanent,1,0,1,0
+Kandy,2,7933,Secondary,Self-Employed,Permanent,1,0,1,1
+Ratnapura,5,22989,A/L,Employed,Temporary,1,1,1,0
+Nuwara Eliya,6,17749,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Gampaha,5,58719,Secondary,Employed,Temporary,1,1,0,0
+Anuradhapura,3,7686,A/L,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,7,29994,A/L,Self-Employed,Temporary,1,1,1,1
+Kandy,3,33533,A/L,Not in Labour Force,Semi-Permanent,1,1,0,1
+Batticaloa,3,15235,Primary,Not in Labour Force,Permanent,1,0,1,0
+Nuwara Eliya,2,18737,A/L,Self-Employed,Permanent,1,1,1,0
+Badulla,2,17317,Primary,Employed,Permanent,1,1,1,0
+Trincomalee,8,22281,Secondary,Employed,Permanent,0,1,1,1
+Ratnapura,5,24790,Secondary,Employed,Permanent,1,1,1,1
+Nuwara Eliya,3,10949,Secondary,Self-Employed,Permanent,0,1,1,0
+Puttalam,2,19936,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,1,37702,Degree+,Not in Labour Force,Temporary,1,1,0,0
+Gampaha,5,29710,Primary,Employed,Temporary,1,1,0,0
+Batticaloa,6,54080,A/L,Employed,Permanent,1,1,0,0
+Kilinochchi,7,29729,Secondary,Employed,Permanent,1,1,1,0
+Matara,4,15516,Primary,Not in Labour Force,Permanent,1,1,0,1
+Puttalam,5,33583,Primary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,4,17880,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Mannar,3,23386,A/L,Employed,Permanent,1,1,1,0
+Matale,7,14034,Degree+,Unemployed,Permanent,1,1,1,1
+Nuwara Eliya,4,48148,Degree+,Employed,Semi-Permanent,1,1,0,0
+Badulla,3,5781,Primary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Kandy,1,51470,Secondary,Self-Employed,Permanent,1,1,1,0
+Puttalam,4,156107,A/L,Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,7,30861,Secondary,Self-Employed,Permanent,1,1,1,1
+Colombo,8,35144,Secondary,Self-Employed,Permanent,1,1,1,1
+Anuradhapura,5,55136,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,3,4386,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Mannar,5,28370,Secondary,Employed,Permanent,1,1,0,0
+Batticaloa,7,36226,Primary,Employed,Permanent,1,1,1,0
+Colombo,2,27256,Secondary,Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,3,11690,Secondary,Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,4,18191,Secondary,Self-Employed,Permanent,1,1,0,1
+Matale,3,21766,Primary,Employed,Permanent,1,1,1,0
+Kilinochchi,5,17684,A/L,Self-Employed,Semi-Permanent,0,1,1,1
+Kandy,1,62844,None,Employed,Permanent,1,0,0,0
+Vavuniya,3,9537,Secondary,Not in Labour Force,Temporary,1,1,1,1
+Kilinochchi,4,15267,A/L,Self-Employed,Permanent,1,0,1,1
+Kalutara,2,8857,Secondary,Unemployed,Permanent,1,1,1,0
+Colombo,8,69123,Secondary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,6,34524,A/L,Employed,Permanent,1,1,0,0
+Kurunegala,1,47821,Secondary,Employed,Permanent,1,1,0,0
+Ratnapura,8,21699,A/L,Self-Employed,Permanent,1,1,1,0
+Jaffna,2,53375,A/L,Not in Labour Force,Permanent,1,1,1,0
+Matale,3,45172,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,5,50660,Secondary,Employed,Permanent,1,1,0,0
+Jaffna,7,13608,Primary,Not in Labour Force,Permanent,1,1,0,0
+Mannar,5,45750,Secondary,Employed,Permanent,1,1,1,0
+Gampaha,8,19356,Secondary,Self-Employed,Permanent,1,0,0,0
+Vavuniya,4,18929,Secondary,Self-Employed,Permanent,1,1,1,0
+Matara,5,32584,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Gampaha,1,99988,Secondary,Employed,Semi-Permanent,1,1,0,0
+Anuradhapura,5,8320,None,Employed,Permanent,1,1,1,1
+Colombo,4,38811,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Matale,6,10375,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Hambantota,3,30520,A/L,Employed,Permanent,1,1,0,1
+Trincomalee,7,19129,None,Employed,Permanent,1,1,0,1
+Hambantota,8,54728,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Kilinochchi,3,28571,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,5,6925,Primary,Not in Labour Force,Permanent,1,0,1,1
+Ratnapura,2,17805,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Nuwara Eliya,3,13764,Primary,Employed,Permanent,1,1,0,1
+Monaragala,6,34598,Secondary,Employed,Permanent,1,1,0,0
+Kalutara,5,72189,Secondary,Self-Employed,Permanent,1,0,0,0
+Trincomalee,7,3000,Secondary,Unemployed,Permanent,1,1,0,0
+Matale,4,52029,Secondary,Employed,Permanent,1,1,0,0
+Mannar,6,15507,A/L,Employed,Permanent,1,0,1,1
+Kurunegala,5,13067,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Mullaitivu,6,8326,None,Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,3,23506,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,7,39682,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Kilinochchi,4,37954,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Hambantota,5,15154,Secondary,Self-Employed,Permanent,1,1,1,0
+Gampaha,1,25890,A/L,Employed,Permanent,1,1,0,0
+Mannar,8,20769,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Kalutara,4,21230,A/L,Self-Employed,Permanent,1,1,0,1
+Kalutara,1,33038,Degree+,Self-Employed,Permanent,1,1,1,0
+Colombo,6,35810,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Matara,2,13670,Primary,Employed,Permanent,1,0,0,0
+Badulla,4,38276,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matara,6,59670,Primary,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,1,16742,Primary,Employed,Temporary,1,1,1,0
+Hambantota,3,29841,Secondary,Self-Employed,Permanent,1,1,0,0
+Matale,3,45098,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Mullaitivu,2,9972,Secondary,Self-Employed,Permanent,1,1,1,0
+Kalutara,8,19147,Secondary,Unemployed,Permanent,1,1,1,1
+Polonnaruwa,4,66283,Secondary,Employed,Permanent,1,1,0,1
+Matale,4,37689,Primary,Employed,Permanent,1,1,1,0
+Matale,4,49000,Primary,Employed,Permanent,1,1,1,0
+Puttalam,8,28156,Primary,Employed,Permanent,1,1,0,0
+Mullaitivu,6,17201,Secondary,Employed,Permanent,1,1,0,1
+Kandy,7,40199,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kegalle,7,28664,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Vavuniya,2,59209,Secondary,Employed,Temporary,1,1,0,0
+Jaffna,4,53888,A/L,Employed,Permanent,1,1,1,0
+Kegalle,6,3000,None,Unemployed,Temporary,1,0,0,0
+Kurunegala,3,40082,Secondary,Employed,Semi-Permanent,1,1,1,0
+Matara,1,21476,A/L,Unemployed,Permanent,1,1,0,0
+Matara,6,75202,A/L,Self-Employed,Permanent,1,1,0,0
+Galle,8,23572,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Matara,7,21062,None,Employed,Permanent,1,1,1,0
+Mullaitivu,7,6491,Primary,Self-Employed,Permanent,1,1,0,0
+Puttalam,3,71609,A/L,Self-Employed,Permanent,1,0,1,1
+Nuwara Eliya,3,12710,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Colombo,8,64221,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,1,18980,A/L,Employed,Permanent,1,1,0,0
+Batticaloa,3,62305,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Colombo,2,81053,Degree+,Self-Employed,Permanent,1,1,0,0
+Kegalle,1,10907,Degree+,Unemployed,Temporary,1,1,1,0
+Trincomalee,3,56964,A/L,Self-Employed,Permanent,1,1,1,0
+Colombo,5,23444,Secondary,Self-Employed,Temporary,1,1,1,1
+Batticaloa,6,63133,A/L,Employed,Permanent,1,1,1,0
+Monaragala,3,9550,None,Self-Employed,Permanent,1,1,1,1
+Gampaha,2,8146,Primary,Self-Employed,Permanent,1,0,1,0
+Mullaitivu,4,7895,A/L,Not in Labour Force,Semi-Permanent,1,0,0,1
+Polonnaruwa,3,11220,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Matara,7,55459,Primary,Employed,Permanent,1,1,0,0
+Matara,7,10476,Primary,Unemployed,Temporary,1,0,1,1
+Puttalam,7,126077,A/L,Employed,Permanent,1,1,0,0
+Galle,4,98730,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,7,28772,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Nuwara Eliya,5,15256,Primary,Employed,Permanent,1,0,0,1
+Nuwara Eliya,3,22245,A/L,Self-Employed,Permanent,1,1,1,0
+Kalutara,8,35068,A/L,Employed,Temporary,1,1,0,1
+Galle,7,12125,Secondary,Employed,Temporary,1,0,1,1
+Puttalam,1,28076,Secondary,Self-Employed,Temporary,1,1,0,0
+Matara,8,9403,Primary,Self-Employed,Temporary,1,0,1,1
+Jaffna,4,30597,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Anuradhapura,5,98225,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Batticaloa,1,35313,Degree+,Self-Employed,Permanent,1,1,0,0
+Batticaloa,1,32327,Secondary,Employed,Temporary,1,1,1,0
+Colombo,1,96703,A/L,Employed,Permanent,1,1,0,0
+Anuradhapura,1,54859,A/L,Employed,Permanent,1,1,1,0
+Galle,8,50899,A/L,Self-Employed,Permanent,1,1,1,1
+Kandy,8,47918,Degree+,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,3,21234,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,7,11432,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Colombo,6,77708,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Matale,3,15879,A/L,Employed,Permanent,1,1,0,1
+Monaragala,3,48384,Secondary,Employed,Semi-Permanent,1,1,0,0
+Colombo,5,5037,Primary,Not in Labour Force,Permanent,1,1,1,1
+Kandy,5,53056,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,7,9985,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Gampaha,6,18729,Secondary,Employed,Semi-Permanent,1,1,1,0
+Jaffna,5,22106,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Matale,7,78822,A/L,Employed,Permanent,1,1,0,0
+Jaffna,7,20170,Primary,Employed,Permanent,1,1,1,0
+Colombo,8,25740,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Badulla,2,7522,Secondary,Employed,Permanent,1,1,0,1
+Nuwara Eliya,8,6445,Primary,Self-Employed,Permanent,1,1,1,1
+Vavuniya,6,92740,A/L,Employed,Permanent,1,1,1,0
+Batticaloa,5,41916,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kandy,6,4871,Secondary,Not in Labour Force,Temporary,1,0,0,0
+Vavuniya,3,28079,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,3,21034,A/L,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,6,41972,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,2,14652,Primary,Self-Employed,Semi-Permanent,1,0,1,0
+Batticaloa,2,64043,Degree+,Employed,Semi-Permanent,1,1,0,0
+Matara,8,33439,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matale,6,72915,Secondary,Employed,Permanent,1,1,1,0
+Batticaloa,5,25974,Primary,Employed,Semi-Permanent,1,1,1,0
+Kandy,8,19594,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Mannar,4,39279,Primary,Employed,Permanent,1,1,1,0
+Vavuniya,2,16910,Primary,Employed,Permanent,1,1,0,0
+Gampaha,1,18395,Secondary,Employed,Permanent,1,1,1,1
+Puttalam,8,98175,A/L,Employed,Temporary,1,1,0,0
+Puttalam,3,43024,A/L,Self-Employed,Semi-Permanent,1,1,1,1
+Kandy,8,16187,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Kandy,6,34212,A/L,Employed,Permanent,1,0,0,1
+Kilinochchi,1,10534,A/L,Not in Labour Force,Permanent,1,1,0,1
+Matale,6,62529,A/L,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,7,41856,Primary,Employed,Permanent,1,1,1,0
+Kilinochchi,3,48822,A/L,Self-Employed,Temporary,1,0,0,0
+Jaffna,3,100518,Degree+,Self-Employed,Temporary,1,1,1,0
+Matara,2,57225,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,8,11003,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Nuwara Eliya,2,21966,Secondary,Employed,Permanent,1,1,0,0
+Matara,1,30028,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Monaragala,8,5397,Secondary,Unemployed,Permanent,0,1,0,1
+Batticaloa,7,20947,Primary,Self-Employed,Permanent,1,1,1,1
+Mullaitivu,6,12553,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,7,24646,A/L,Employed,Permanent,1,1,0,1
+Mannar,3,14119,A/L,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,1,10985,Primary,Self-Employed,Permanent,1,1,1,0
+Matara,4,112536,Degree+,Employed,Temporary,1,1,0,0
+Kurunegala,1,15915,Secondary,Employed,Permanent,1,1,1,0
+Kegalle,5,43168,A/L,Self-Employed,Semi-Permanent,1,1,1,1
+Colombo,1,60773,A/L,Employed,Semi-Permanent,1,1,1,0
+Batticaloa,7,13586,A/L,Employed,Permanent,1,1,1,0
+Matara,5,44595,Degree+,Self-Employed,Permanent,1,1,1,0
+Kilinochchi,5,30482,Secondary,Employed,Semi-Permanent,1,1,0,0
+Mannar,8,50500,A/L,Employed,Permanent,1,1,1,0
+Mannar,8,17270,Primary,Employed,Temporary,1,1,1,0
+Kandy,5,75092,A/L,Employed,Permanent,1,1,0,0
+Ampara,4,34282,A/L,Self-Employed,Permanent,1,0,0,1
+Kandy,8,42033,A/L,Self-Employed,Semi-Permanent,1,0,1,1
+Matale,1,37504,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ratnapura,7,76610,A/L,Employed,Temporary,1,1,0,0
+Matale,1,12541,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,4,18222,Primary,Employed,Temporary,1,1,1,0
+Jaffna,3,35123,A/L,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,2,26420,Secondary,Employed,Semi-Permanent,1,1,0,0
+Hambantota,7,27277,A/L,Unemployed,Permanent,1,0,1,0
+Badulla,8,10446,Secondary,Unemployed,Permanent,1,0,1,1
+Puttalam,7,3017,Primary,Unemployed,Temporary,0,1,0,1
+Mullaitivu,1,19858,A/L,Self-Employed,Permanent,1,1,1,0
+Matara,2,36334,Secondary,Self-Employed,Permanent,1,1,0,0
+Hambantota,6,11214,Primary,Self-Employed,Permanent,1,1,0,0
+Badulla,6,22372,A/L,Self-Employed,Permanent,1,1,1,0
+Kilinochchi,8,58598,Secondary,Employed,Permanent,1,1,0,1
+Monaragala,4,15583,Secondary,Self-Employed,Permanent,1,1,1,1
+Colombo,6,17773,Secondary,Unemployed,Semi-Permanent,1,0,1,1
+Mullaitivu,7,60466,A/L,Self-Employed,Permanent,1,1,1,0
+Matale,6,29074,A/L,Employed,Permanent,1,1,0,0
+Polonnaruwa,3,28614,A/L,Employed,Permanent,1,1,0,1
+Mullaitivu,3,12062,Primary,Self-Employed,Permanent,1,1,1,0
+Kandy,8,21695,A/L,Self-Employed,Permanent,1,0,1,1
+Badulla,3,18588,A/L,Not in Labour Force,Semi-Permanent,1,1,1,1
+Monaragala,6,33435,A/L,Employed,Permanent,1,1,0,1
+Kegalle,4,10820,Secondary,Unemployed,Temporary,1,1,0,1
+Colombo,5,108148,A/L,Self-Employed,Permanent,1,1,0,0
+Badulla,5,28230,A/L,Not in Labour Force,Permanent,1,0,0,1
+Monaragala,8,21138,Primary,Self-Employed,Permanent,1,1,0,1
+Puttalam,2,8707,Secondary,Self-Employed,Permanent,0,1,1,0
+Matara,5,53069,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Batticaloa,5,33688,None,Self-Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,3,4772,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Batticaloa,3,60895,A/L,Employed,Permanent,1,1,1,0
+Hambantota,6,30099,Secondary,Employed,Permanent,1,1,0,1
+Polonnaruwa,8,8723,Secondary,Not in Labour Force,Permanent,1,0,0,0
+Hambantota,2,31243,Primary,Self-Employed,Temporary,1,1,1,0
+Jaffna,8,174232,Degree+,Self-Employed,Permanent,1,1,0,0
+Anuradhapura,1,43945,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Kegalle,7,39063,A/L,Employed,Permanent,1,1,1,0
+Polonnaruwa,2,4948,Secondary,Unemployed,Permanent,1,1,1,0
+Hambantota,2,21071,Primary,Self-Employed,Permanent,1,1,1,1
+Kalutara,4,31642,None,Employed,Permanent,0,1,1,0
+Anuradhapura,8,26256,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kegalle,6,24407,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Kilinochchi,4,142158,Secondary,Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,2,19423,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,2,78201,Secondary,Employed,Temporary,1,1,1,0
+Galle,2,12701,Secondary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,5,9740,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Gampaha,8,47854,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,7,17686,Secondary,Employed,Temporary,1,1,0,1
+Kilinochchi,7,56920,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,4,45503,Primary,Employed,Semi-Permanent,1,1,1,0
+Puttalam,2,49359,Degree+,Employed,Permanent,1,1,0,0
+Badulla,7,25206,Primary,Not in Labour Force,Permanent,1,0,0,1
+Ratnapura,3,5476,Primary,Unemployed,Permanent,1,1,1,1
+Kegalle,8,192328,A/L,Self-Employed,Permanent,1,1,1,0
+Galle,7,39925,Secondary,Employed,Temporary,1,1,0,0
+Anuradhapura,6,46798,Secondary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,8,56525,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,6,87545,A/L,Self-Employed,Permanent,1,0,1,0
+Ratnapura,7,7459,Primary,Unemployed,Permanent,1,0,1,1
+Colombo,3,42976,A/L,Self-Employed,Semi-Permanent,0,1,1,0
+Trincomalee,6,18292,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Kilinochchi,5,16023,Secondary,Employed,Permanent,1,1,1,0
+Badulla,7,32465,Secondary,Employed,Permanent,1,1,1,1
+Kurunegala,5,18366,Secondary,Employed,Temporary,1,1,1,1
+Polonnaruwa,7,16766,A/L,Employed,Semi-Permanent,1,0,1,0
+Trincomalee,1,33238,Secondary,Employed,Temporary,1,0,1,1
+Galle,1,32528,Secondary,Not in Labour Force,Permanent,1,0,1,0
+Trincomalee,1,56201,Secondary,Employed,Permanent,1,1,1,0
+Anuradhapura,6,26276,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Hambantota,5,94473,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,5,19100,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Anuradhapura,5,8732,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Badulla,3,3000,Primary,Not in Labour Force,Permanent,1,1,1,0
+Badulla,5,10211,Primary,Employed,Permanent,1,1,1,0
+Matara,3,47421,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,1,6426,Primary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Galle,1,24134,None,Employed,Permanent,1,1,0,0
+Colombo,6,215314,Degree+,Employed,Permanent,0,1,1,0
+Vavuniya,7,22071,A/L,Employed,Permanent,1,1,1,1
+Monaragala,1,21002,A/L,Not in Labour Force,Permanent,1,1,0,0
+Puttalam,7,27398,Primary,Self-Employed,Permanent,1,1,0,0
+Ratnapura,7,10920,Primary,Self-Employed,Permanent,1,1,1,0
+Puttalam,8,53621,Primary,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,6,37989,A/L,Employed,Semi-Permanent,1,1,1,1
+Vavuniya,2,12115,Degree+,Unemployed,Permanent,1,1,1,0
+Ampara,2,111389,Secondary,Employed,Permanent,1,0,1,1
+Matara,4,27829,Primary,Self-Employed,Permanent,1,0,1,0
+Puttalam,8,24675,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Kurunegala,6,80563,Secondary,Employed,Permanent,1,1,0,0
+Colombo,4,22614,Secondary,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,4,51657,Secondary,Employed,Permanent,1,1,1,1
+Puttalam,8,29344,A/L,Self-Employed,Permanent,1,1,1,1
+Batticaloa,2,14521,Primary,Employed,Semi-Permanent,1,0,1,0
+Kurunegala,6,12647,None,Self-Employed,Permanent,1,1,1,1
+Gampaha,2,54007,Degree+,Employed,Permanent,1,0,1,0
+Badulla,4,28309,Primary,Self-Employed,Permanent,1,1,0,0
+Trincomalee,6,22082,Primary,Self-Employed,Permanent,1,1,0,0
+Kurunegala,4,18628,Primary,Employed,Semi-Permanent,0,1,0,0
+Nuwara Eliya,5,15240,None,Self-Employed,Semi-Permanent,1,1,0,1
+Puttalam,8,28817,Secondary,Employed,Permanent,1,1,0,0
+Kandy,7,34241,A/L,Self-Employed,Permanent,1,1,0,0
+Colombo,6,41280,Secondary,Employed,Permanent,1,1,0,0
+Matara,6,38366,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,7,47794,A/L,Employed,Permanent,1,1,1,0
+Galle,4,29437,Secondary,Employed,Semi-Permanent,1,1,0,1
+Kalutara,5,87224,A/L,Employed,Permanent,1,1,0,0
+Jaffna,3,38262,A/L,Self-Employed,Permanent,1,1,1,0
+Jaffna,7,12649,None,Employed,Permanent,1,1,1,1
+Puttalam,8,8217,A/L,Not in Labour Force,Semi-Permanent,1,0,1,1
+Mullaitivu,2,18341,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Gampaha,4,79026,Degree+,Employed,Semi-Permanent,1,1,1,0
+Colombo,7,37916,Secondary,Self-Employed,Permanent,1,1,0,0
+Monaragala,7,101206,Degree+,Employed,Permanent,1,0,0,0
+Monaragala,6,28404,A/L,Employed,Semi-Permanent,1,1,0,1
+Kurunegala,2,9138,Primary,Self-Employed,Permanent,0,1,1,0
+Galle,2,31809,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,8,69897,Degree+,Self-Employed,Permanent,1,1,1,0
+Colombo,2,47939,A/L,Employed,Permanent,1,1,1,0
+Kegalle,7,59085,Primary,Employed,Permanent,1,1,1,0
+Monaragala,3,8510,A/L,Employed,Permanent,1,1,0,1
+Kalutara,1,61157,Secondary,Self-Employed,Permanent,1,1,1,0
+Ratnapura,4,21016,None,Self-Employed,Permanent,1,0,0,0
+Monaragala,1,29614,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Matara,7,3297,Primary,Employed,Permanent,1,1,1,1
+Badulla,1,89631,A/L,Employed,Permanent,1,1,0,0
+Kegalle,7,18832,Secondary,Employed,Permanent,1,1,0,1
+Batticaloa,1,29692,A/L,Employed,Permanent,1,1,1,0
+Matale,2,14555,None,Employed,Permanent,1,1,1,0
+Kalutara,5,11963,Secondary,Unemployed,Semi-Permanent,1,0,1,1
+Puttalam,2,14550,Primary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Colombo,2,39960,Primary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,8,27373,Primary,Self-Employed,Temporary,0,1,1,0
+Matara,6,28403,Primary,Employed,Permanent,1,1,0,1
+Gampaha,6,20974,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Kalutara,1,19478,Secondary,Employed,Semi-Permanent,1,1,1,0
+Ratnapura,7,8330,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Mullaitivu,8,34802,Secondary,Self-Employed,Permanent,1,1,0,1
+Ratnapura,2,72592,A/L,Employed,Permanent,1,1,1,0
+Mullaitivu,8,31396,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Kilinochchi,1,19203,Secondary,Employed,Semi-Permanent,1,0,0,0
+Ampara,6,45152,Secondary,Self-Employed,Permanent,1,0,0,0
+Kandy,5,10385,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,4,126430,Degree+,Employed,Permanent,1,1,1,0
+Matale,1,19303,Primary,Employed,Semi-Permanent,1,0,1,0
+Badulla,8,67835,Secondary,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,5,11660,Secondary,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,4,70301,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,3,6343,Primary,Not in Labour Force,Permanent,1,1,0,0
+Ampara,1,34982,A/L,Employed,Permanent,1,1,1,0
+Kurunegala,1,28116,Primary,Employed,Semi-Permanent,1,1,0,1
+Galle,3,24094,Secondary,Employed,Permanent,1,0,1,0
+Jaffna,3,25120,Primary,Employed,Permanent,1,1,0,0
+Galle,1,16460,Primary,Employed,Semi-Permanent,1,1,1,0
+Colombo,3,21938,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Monaragala,2,25329,Primary,Employed,Temporary,1,1,0,0
+Polonnaruwa,4,28416,A/L,Employed,Temporary,1,0,1,0
+Puttalam,4,21438,Secondary,Employed,Permanent,1,0,0,0
+Ampara,4,8031,Primary,Self-Employed,Permanent,1,1,0,0
+Puttalam,2,20935,Degree+,Not in Labour Force,Permanent,1,0,1,0
+Kandy,7,54948,Primary,Employed,Semi-Permanent,1,1,0,0
+Kurunegala,3,30115,A/L,Employed,Permanent,1,1,1,1
+Gampaha,5,17699,Primary,Employed,Permanent,1,1,1,0
+Colombo,3,63055,A/L,Employed,Semi-Permanent,1,1,0,0
+Batticaloa,1,11512,None,Employed,Permanent,1,0,0,0
+Matale,6,122775,Secondary,Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,8,42059,A/L,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,8,53287,Degree+,Self-Employed,Permanent,1,1,1,1
+Jaffna,4,132046,Degree+,Employed,Semi-Permanent,1,1,0,0
+Gampaha,3,39843,A/L,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kalutara,5,25146,A/L,Not in Labour Force,Permanent,1,1,1,1
+Monaragala,1,14308,Primary,Self-Employed,Permanent,1,1,0,0
+Monaragala,2,91008,Secondary,Employed,Permanent,1,1,1,0
+Mannar,7,26269,Secondary,Employed,Permanent,1,1,1,1
+Anuradhapura,2,25409,Secondary,Employed,Temporary,0,1,0,0
+Matale,5,18240,Secondary,Self-Employed,Permanent,1,1,1,0
+Matale,1,9535,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,4,11653,Primary,Not in Labour Force,Permanent,1,1,0,1
+Hambantota,3,4722,A/L,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,1,27360,Primary,Employed,Temporary,1,1,1,0
+Polonnaruwa,8,25692,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Mannar,7,106938,Secondary,Employed,Permanent,1,1,0,0
+Kalutara,2,17482,A/L,Employed,Permanent,1,1,0,0
+Anuradhapura,7,27002,A/L,Employed,Permanent,1,1,1,0
+Badulla,7,27309,Secondary,Employed,Permanent,1,1,1,1
+Mannar,5,7225,Primary,Not in Labour Force,Permanent,0,1,0,1
+Ratnapura,5,22563,Secondary,Employed,Permanent,1,1,1,1
+Trincomalee,3,17919,Primary,Self-Employed,Temporary,1,1,1,1
+Jaffna,5,14668,Secondary,Self-Employed,Permanent,1,1,1,0
+Ratnapura,5,32396,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,1,3030,None,Employed,Semi-Permanent,1,1,1,0
+Monaragala,8,11085,Secondary,Not in Labour Force,Permanent,1,0,0,0
+Trincomalee,4,37489,Degree+,Self-Employed,Semi-Permanent,1,0,0,0
+Kurunegala,3,131503,Degree+,Employed,Permanent,1,0,0,1
+Puttalam,1,97445,Secondary,Employed,Semi-Permanent,1,1,0,0
+Trincomalee,4,11016,None,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,7,9837,Primary,Unemployed,Permanent,1,1,0,1
+Hambantota,1,22831,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,6,16271,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,1,65219,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Vavuniya,5,58371,A/L,Employed,Temporary,1,1,1,0
+Kegalle,4,24469,Primary,Employed,Permanent,1,1,1,1
+Galle,3,110571,Degree+,Employed,Permanent,1,0,1,0
+Hambantota,3,32535,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,4,9949,A/L,Unemployed,Permanent,0,1,1,1
+Badulla,5,13370,Secondary,Employed,Semi-Permanent,1,0,1,0
+Kilinochchi,2,18524,Secondary,Self-Employed,Permanent,1,1,1,0
+Mullaitivu,1,24829,Primary,Employed,Permanent,1,0,0,0
+Kandy,5,23237,Primary,Employed,Semi-Permanent,1,1,1,1
+Vavuniya,6,104839,Degree+,Employed,Permanent,1,1,0,0
+Gampaha,8,98745,Degree+,Employed,Semi-Permanent,1,1,0,0
+Monaragala,7,22334,A/L,Employed,Permanent,1,1,0,1
+Matale,4,14613,Secondary,Employed,Temporary,1,1,0,0
+Kilinochchi,8,33311,A/L,Employed,Permanent,1,1,0,0
+Nuwara Eliya,1,12472,Primary,Employed,Permanent,1,1,1,0
+Kurunegala,3,36437,Secondary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,7,22658,Secondary,Employed,Permanent,1,1,0,0
+Jaffna,8,10794,Secondary,Not in Labour Force,Temporary,1,1,0,1
+Kandy,2,67219,Secondary,Employed,Permanent,1,1,1,0
+Hambantota,8,25339,Primary,Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,6,16008,Secondary,Employed,Permanent,1,1,0,1
+Gampaha,3,55493,A/L,Employed,Permanent,1,1,0,0
+Trincomalee,4,30733,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Matale,1,26925,Primary,Employed,Permanent,1,0,1,0
+Kegalle,4,14513,Primary,Not in Labour Force,Permanent,1,1,1,0
+Nuwara Eliya,7,4532,Primary,Not in Labour Force,Permanent,1,0,1,1
+Mannar,1,43026,Secondary,Self-Employed,Temporary,1,1,1,1
+Monaragala,5,90474,Secondary,Self-Employed,Permanent,1,1,1,0
+Polonnaruwa,2,18069,Secondary,Self-Employed,Permanent,1,1,1,0
+Jaffna,5,25818,A/L,Employed,Permanent,1,1,1,0
+Badulla,5,27437,Secondary,Self-Employed,Permanent,1,1,1,0
+Polonnaruwa,4,82532,A/L,Employed,Temporary,1,1,1,1
+Kegalle,7,23101,Primary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,2,10810,Secondary,Self-Employed,Permanent,1,1,0,1
+Matara,8,38107,A/L,Self-Employed,Permanent,1,1,0,0
+Gampaha,1,16377,Primary,Not in Labour Force,Permanent,1,1,1,0
+Mannar,1,15292,Primary,Employed,Permanent,1,1,0,1
+Vavuniya,6,15370,A/L,Unemployed,Semi-Permanent,1,1,1,0
+Kegalle,3,70122,Secondary,Employed,Permanent,1,0,0,0
+Polonnaruwa,6,56375,A/L,Employed,Permanent,1,1,0,0
+Galle,8,17998,None,Employed,Semi-Permanent,1,1,0,0
+Jaffna,6,86299,A/L,Employed,Permanent,1,1,0,0
+Vavuniya,1,18251,Secondary,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,4,10608,Primary,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,5,7427,Secondary,Unemployed,Semi-Permanent,1,1,0,1
+Mullaitivu,7,12717,Primary,Employed,Permanent,1,1,1,0
+Gampaha,5,20183,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,5,25920,Primary,Not in Labour Force,Permanent,1,1,0,1
+Kilinochchi,2,56145,Primary,Self-Employed,Permanent,1,1,1,0
+Colombo,1,27021,Secondary,Self-Employed,Permanent,1,1,0,0
+Puttalam,8,25140,Primary,Employed,Permanent,1,0,0,1
+Polonnaruwa,8,25955,Degree+,Not in Labour Force,Permanent,1,0,1,1
+Kandy,7,28937,None,Self-Employed,Permanent,1,1,1,1
+Puttalam,4,74402,Secondary,Employed,Permanent,1,1,1,1
+Polonnaruwa,2,8401,Primary,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,3,8697,Secondary,Unemployed,Semi-Permanent,1,1,1,1
+Matara,4,31832,Degree+,Employed,Permanent,1,1,1,0
+Kilinochchi,6,21901,Primary,Not in Labour Force,Permanent,1,0,1,1
+Kandy,4,93075,Degree+,Employed,Permanent,1,1,1,0
+Trincomalee,4,3443,Primary,Unemployed,Permanent,1,1,0,1
+Galle,5,44340,A/L,Employed,Semi-Permanent,1,0,0,1
+Matara,4,24427,Secondary,Self-Employed,Permanent,1,1,0,0
+Kalutara,8,29958,A/L,Not in Labour Force,Permanent,1,0,1,1
+Badulla,6,55370,Secondary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,6,16411,Secondary,Self-Employed,Permanent,1,0,0,0
+Monaragala,1,57003,Primary,Employed,Semi-Permanent,1,1,1,0
+Batticaloa,4,52761,Primary,Employed,Semi-Permanent,1,1,1,0
+Ratnapura,5,37114,Degree+,Employed,Permanent,1,1,0,0
+Badulla,4,25797,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,3,82714,Secondary,Employed,Permanent,1,1,1,0
+Matale,3,94602,A/L,Employed,Permanent,1,0,0,0
+Ratnapura,5,25636,Secondary,Employed,Permanent,1,1,0,0
+Colombo,1,108920,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kandy,1,251787,A/L,Self-Employed,Permanent,1,1,1,0
+Batticaloa,6,30635,Secondary,Employed,Permanent,1,1,0,0
+Anuradhapura,6,31722,A/L,Employed,Permanent,1,1,0,0
+Puttalam,2,7853,None,Not in Labour Force,Semi-Permanent,1,1,1,0
+Kalutara,5,43452,Secondary,Employed,Permanent,1,0,0,0
+Anuradhapura,4,10073,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Kilinochchi,7,9940,Primary,Not in Labour Force,Permanent,1,1,1,1
+Trincomalee,5,5317,A/L,Unemployed,Permanent,1,1,0,0
+Vavuniya,2,40924,Degree+,Employed,Semi-Permanent,1,1,0,0
+Kilinochchi,6,10302,Secondary,Unemployed,Semi-Permanent,1,1,1,1
+Gampaha,5,3421,Secondary,Unemployed,Permanent,1,1,0,0
+Hambantota,5,94903,Degree+,Self-Employed,Permanent,1,1,1,0
+Gampaha,6,11728,Secondary,Employed,Semi-Permanent,0,1,0,0
+Polonnaruwa,8,12337,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,2,24550,Secondary,Employed,Permanent,1,1,1,0
+Hambantota,6,65567,Degree+,Self-Employed,Temporary,1,1,0,0
+Matara,1,64345,Secondary,Self-Employed,Permanent,1,1,0,0
+Trincomalee,4,46735,A/L,Employed,Permanent,1,0,1,0
+Colombo,6,40342,A/L,Self-Employed,Permanent,1,1,1,0
+Kegalle,2,49361,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,3,12921,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Matara,1,22111,A/L,Not in Labour Force,Permanent,1,1,0,0
+Jaffna,3,18248,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,7,51287,A/L,Employed,Permanent,1,1,1,0
+Galle,6,67725,Degree+,Employed,Semi-Permanent,1,1,1,1
+Kalutara,1,19276,Secondary,Self-Employed,Permanent,1,0,1,0
+Kalutara,4,48275,A/L,Self-Employed,Temporary,1,0,1,0
+Kurunegala,6,22925,A/L,Not in Labour Force,Permanent,1,1,1,0
+Matale,4,91396,A/L,Employed,Temporary,1,1,1,0
+Mannar,8,4434,Secondary,Not in Labour Force,Permanent,0,0,1,1
+Mannar,5,18652,Primary,Employed,Semi-Permanent,1,1,0,0
+Puttalam,3,17950,Secondary,Self-Employed,Permanent,0,1,0,1
+Nuwara Eliya,1,57574,A/L,Employed,Permanent,1,0,0,1
+Gampaha,4,25689,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,0
+Mannar,2,44130,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Puttalam,4,18568,Secondary,Self-Employed,Permanent,1,1,0,1
+Matale,2,22857,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Mannar,6,7795,Primary,Employed,Permanent,1,0,1,0
+Trincomalee,1,15938,A/L,Employed,Semi-Permanent,1,0,1,0
+Trincomalee,4,6249,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Jaffna,7,25712,Primary,Employed,Permanent,1,1,1,0
+Kegalle,4,52275,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,8,5285,A/L,Self-Employed,Permanent,1,1,0,1
+Trincomalee,7,59429,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Batticaloa,1,21781,Primary,Employed,Permanent,1,1,1,0
+Mannar,8,21775,Degree+,Employed,Permanent,1,1,0,0
+Ampara,4,46670,A/L,Employed,Permanent,1,1,1,0
+Ratnapura,2,120871,Degree+,Employed,Semi-Permanent,1,1,0,0
+Puttalam,4,20293,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Matara,3,28089,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Polonnaruwa,6,17918,A/L,Self-Employed,Temporary,1,1,0,1
+Trincomalee,5,25155,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,2,9049,A/L,Not in Labour Force,Semi-Permanent,1,0,0,0
+Matale,3,75315,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Badulla,7,43489,Secondary,Employed,Permanent,1,1,0,0
+Ampara,6,50507,Primary,Not in Labour Force,Temporary,1,1,1,0
+Nuwara Eliya,1,3225,Primary,Unemployed,Semi-Permanent,1,0,1,0
+Matara,2,9404,None,Self-Employed,Permanent,1,1,1,1
+Kegalle,5,13333,None,Self-Employed,Permanent,1,1,1,0
+Kurunegala,6,163412,Degree+,Employed,Semi-Permanent,1,1,0,0
+Kegalle,7,19591,Primary,Employed,Permanent,1,1,1,0
+Mannar,8,35061,A/L,Self-Employed,Semi-Permanent,1,0,0,1
+Batticaloa,8,42671,A/L,Employed,Permanent,1,0,1,0
+Hambantota,5,33913,Secondary,Employed,Permanent,1,1,1,0
+Vavuniya,1,3609,Primary,Unemployed,Permanent,1,1,0,0
+Batticaloa,1,9270,A/L,Unemployed,Permanent,1,1,1,0
+Jaffna,7,28032,Secondary,Self-Employed,Permanent,1,1,0,1
+Ampara,2,10932,A/L,Unemployed,Semi-Permanent,1,0,1,0
+Galle,7,37612,A/L,Not in Labour Force,Semi-Permanent,1,0,0,1
+Trincomalee,4,154572,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Monaragala,1,16318,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,6,27556,Secondary,Employed,Semi-Permanent,1,1,1,1
+Badulla,4,18063,Secondary,Employed,Permanent,1,1,1,1
+Galle,8,28668,Primary,Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,8,24734,A/L,Employed,Permanent,1,1,0,0
+Batticaloa,3,23248,Primary,Employed,Temporary,1,1,1,1
+Polonnaruwa,5,56332,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Galle,4,4691,A/L,Not in Labour Force,Permanent,1,1,1,1
+Hambantota,5,44487,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,7,21491,Secondary,Self-Employed,Permanent,1,1,0,0
+Ampara,4,34466,Secondary,Self-Employed,Permanent,1,1,1,1
+Matara,7,28503,A/L,Employed,Permanent,1,0,1,0
+Kurunegala,3,30520,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Monaragala,1,54524,A/L,Self-Employed,Permanent,1,0,1,0
+Kurunegala,8,35179,Primary,Employed,Temporary,1,0,0,0
+Anuradhapura,3,18657,A/L,Unemployed,Permanent,1,1,0,0
+Galle,8,32763,A/L,Employed,Semi-Permanent,1,1,1,0
+Kalutara,1,15074,Primary,Self-Employed,Semi-Permanent,1,0,0,0
+Kurunegala,7,56124,Secondary,Employed,Permanent,0,1,1,0
+Jaffna,1,6896,Primary,Not in Labour Force,Permanent,1,0,1,1
+Galle,8,122005,A/L,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,8,22131,Secondary,Self-Employed,Temporary,1,1,1,1
+Mullaitivu,5,32979,Secondary,Employed,Permanent,1,1,1,0
+Ratnapura,6,64496,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,3,4293,Primary,Unemployed,Temporary,1,0,0,1
+Mannar,4,12110,None,Self-Employed,Semi-Permanent,1,1,0,0
+Vavuniya,8,47850,Secondary,Self-Employed,Temporary,1,1,0,1
+Gampaha,3,57838,Secondary,Self-Employed,Permanent,1,1,0,0
+Kalutara,5,17958,A/L,Not in Labour Force,Temporary,1,1,1,1
+Matale,1,27593,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,5,9472,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Matara,2,41553,Degree+,Unemployed,Temporary,1,1,1,0
+Monaragala,2,31993,A/L,Employed,Permanent,1,1,0,0
+Monaragala,4,56630,Degree+,Employed,Permanent,1,1,1,0
+Mannar,5,21589,Secondary,Employed,Permanent,1,1,1,0
+Galle,7,13974,Secondary,Unemployed,Permanent,1,0,1,0
+Batticaloa,4,22102,Primary,Employed,Permanent,1,1,1,1
+Ratnapura,7,20048,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Trincomalee,4,3155,Primary,Unemployed,Permanent,1,1,1,1
+Kandy,2,10772,Secondary,Employed,Permanent,1,1,0,1
+Badulla,4,14996,Secondary,Self-Employed,Permanent,1,1,1,1
+Kegalle,2,56136,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,8,67501,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kurunegala,1,9435,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Colombo,7,55922,Secondary,Employed,Temporary,1,1,0,0
+Ampara,5,29082,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,8,40468,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Jaffna,8,62301,A/L,Employed,Temporary,1,0,0,0
+Mannar,4,68622,Degree+,Not in Labour Force,Semi-Permanent,1,1,1,0
+Gampaha,2,21566,A/L,Not in Labour Force,Permanent,1,1,1,0
+Monaragala,3,60481,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kalutara,7,44324,Primary,Employed,Temporary,1,1,0,0
+Jaffna,8,67976,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Gampaha,4,9776,Secondary,Self-Employed,Permanent,1,1,1,1
+Monaragala,6,47183,Secondary,Employed,Semi-Permanent,1,1,0,1
+Vavuniya,1,23548,Secondary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,1,23371,Secondary,Employed,Permanent,1,0,1,1
+Kurunegala,3,6115,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kalutara,2,37352,Secondary,Employed,Permanent,1,1,0,0
+Galle,4,26145,Primary,Employed,Permanent,1,1,1,0
+Mullaitivu,7,15633,A/L,Employed,Permanent,1,1,0,0
+Anuradhapura,2,3990,Primary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Trincomalee,1,25189,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Polonnaruwa,2,14704,Secondary,Unemployed,Temporary,1,1,0,0
+Mannar,1,43768,A/L,Employed,Permanent,1,1,0,0
+Kegalle,2,69541,Secondary,Employed,Permanent,1,1,1,0
+Ampara,3,29791,Secondary,Employed,Temporary,1,0,1,0
+Ratnapura,5,25308,Secondary,Self-Employed,Permanent,1,1,0,1
+Mannar,3,13406,Secondary,Self-Employed,Semi-Permanent,0,1,0,1
+Batticaloa,3,18797,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kegalle,5,212165,Degree+,Employed,Permanent,1,1,0,0
+Jaffna,5,30785,Secondary,Not in Labour Force,Semi-Permanent,1,0,0,0
+Kegalle,8,15118,Secondary,Employed,Semi-Permanent,1,1,0,0
+Galle,8,23445,A/L,Not in Labour Force,Permanent,1,1,0,0
+Anuradhapura,4,15595,None,Employed,Permanent,1,1,1,0
+Matale,7,22799,Secondary,Self-Employed,Permanent,1,1,1,1
+Colombo,7,31367,Secondary,Employed,Permanent,1,0,0,1
+Trincomalee,4,81074,Degree+,Employed,Permanent,1,1,1,0
+Kalutara,3,25512,None,Self-Employed,Permanent,1,0,0,0
+Vavuniya,3,38835,Secondary,Employed,Permanent,1,1,1,0
+Mullaitivu,1,31782,A/L,Employed,Temporary,1,1,1,1
+Ratnapura,1,23793,Secondary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,7,36569,Primary,Self-Employed,Permanent,1,1,0,0
+Kandy,4,39325,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Kurunegala,6,37327,Secondary,Employed,Permanent,1,1,1,1
+Matale,8,26300,Secondary,Self-Employed,Permanent,1,1,1,0
+Kegalle,6,25017,Primary,Self-Employed,Permanent,1,1,1,0
+Ampara,4,23689,Secondary,Employed,Permanent,1,1,0,1
+Colombo,1,54695,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Polonnaruwa,7,12797,Primary,Employed,Temporary,1,1,0,0
+Mullaitivu,7,13345,Primary,Employed,Permanent,1,1,1,0
+Batticaloa,1,58101,A/L,Employed,Permanent,0,1,1,0
+Hambantota,6,11748,Primary,Employed,Permanent,1,0,0,0
+Batticaloa,2,6528,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Trincomalee,2,27910,Secondary,Self-Employed,Permanent,1,1,1,0
+Kegalle,1,7348,A/L,Not in Labour Force,Temporary,1,1,1,0
+Ratnapura,2,8396,Primary,Self-Employed,Permanent,1,1,1,1
+Kandy,5,56264,Secondary,Employed,Permanent,1,1,1,0
+Mannar,4,7194,Primary,Not in Labour Force,Permanent,1,0,1,0
+Matale,4,14528,None,Not in Labour Force,Temporary,1,1,0,1
+Matale,1,10956,Primary,Employed,Semi-Permanent,1,1,0,0
+Kilinochchi,3,28832,A/L,Self-Employed,Permanent,1,0,0,0
+Nuwara Eliya,8,9046,Primary,Not in Labour Force,Permanent,1,1,1,1
+Galle,6,7556,None,Self-Employed,Permanent,1,0,0,1
+Ratnapura,1,24279,Secondary,Not in Labour Force,Permanent,1,0,0,0
+Mullaitivu,2,46415,A/L,Employed,Semi-Permanent,1,1,1,0
+Ratnapura,6,11947,Secondary,Employed,Semi-Permanent,0,1,0,0
+Kilinochchi,3,25561,Secondary,Employed,Semi-Permanent,1,1,0,1
+Vavuniya,2,16022,None,Self-Employed,Temporary,1,1,1,1
+Gampaha,7,6881,Secondary,Unemployed,Permanent,1,1,0,1
+Kegalle,8,5977,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Galle,5,43262,Secondary,Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,2,124820,Secondary,Employed,Permanent,1,1,1,0
+Kandy,5,7082,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Matara,6,52142,Primary,Self-Employed,Permanent,1,1,1,1
+Anuradhapura,5,21089,Secondary,Employed,Semi-Permanent,1,1,0,1
+Badulla,6,19672,Primary,Self-Employed,Permanent,1,0,0,1
+Polonnaruwa,6,64617,A/L,Self-Employed,Permanent,1,1,0,0
+Puttalam,6,16910,Degree+,Unemployed,Semi-Permanent,1,1,1,0
+Vavuniya,6,42524,Degree+,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,6,52820,A/L,Employed,Permanent,1,1,0,0
+Jaffna,2,48576,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kilinochchi,6,36534,A/L,Self-Employed,Permanent,1,0,0,0
+Gampaha,2,28776,Secondary,Employed,Permanent,1,1,0,0
+Kegalle,6,31111,Secondary,Employed,Semi-Permanent,1,1,0,0
+Hambantota,5,125164,Secondary,Self-Employed,Temporary,1,1,1,0
+Trincomalee,7,34967,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,6,36729,A/L,Employed,Semi-Permanent,0,1,1,0
+Ratnapura,3,13153,Secondary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,6,8159,Secondary,Employed,Semi-Permanent,1,1,0,1
+Matale,6,66849,Degree+,Self-Employed,Permanent,1,1,0,1
+Matale,5,33433,Primary,Employed,Permanent,1,1,0,0
+Badulla,8,19463,Secondary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,4,57009,Degree+,Employed,Permanent,1,1,0,0
+Monaragala,5,13386,Secondary,Employed,Semi-Permanent,1,1,1,1
+Trincomalee,3,34925,Secondary,Employed,Semi-Permanent,1,1,0,0
+Hambantota,4,12895,Primary,Not in Labour Force,Permanent,1,1,1,1
+Kalutara,1,11326,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Anuradhapura,1,127851,A/L,Employed,Semi-Permanent,1,1,0,0
+Trincomalee,8,4878,Secondary,Unemployed,Semi-Permanent,1,1,1,1
+Jaffna,3,37021,Secondary,Self-Employed,Permanent,1,1,1,0
+Kalutara,5,18184,Primary,Not in Labour Force,Permanent,1,1,0,1
+Kurunegala,2,17057,None,Employed,Semi-Permanent,1,1,1,0
+Kurunegala,3,53189,Degree+,Self-Employed,Permanent,1,0,1,0
+Trincomalee,7,13682,Secondary,Employed,Permanent,1,0,1,1
+Ratnapura,4,70843,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,4,9871,Primary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Kalutara,6,60359,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Nuwara Eliya,1,73077,Degree+,Employed,Temporary,1,1,1,0
+Vavuniya,8,20924,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ratnapura,4,16257,Primary,Self-Employed,Temporary,1,0,1,0
+Batticaloa,3,53379,Secondary,Self-Employed,Permanent,1,1,1,0
+Kegalle,4,24967,A/L,Employed,Semi-Permanent,1,1,0,0
+Hambantota,8,49472,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Kandy,8,31997,A/L,Employed,Semi-Permanent,1,1,0,1
+Mullaitivu,8,12025,Secondary,Employed,Permanent,1,1,0,1
+Matale,3,20365,A/L,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,2,147557,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,6,5815,Primary,Employed,Semi-Permanent,1,1,0,1
+Hambantota,1,25360,Secondary,Self-Employed,Permanent,1,1,1,0
+Ratnapura,4,7307,Primary,Unemployed,Permanent,1,1,1,1
+Kalutara,3,76483,Degree+,Employed,Permanent,1,0,1,1
+Hambantota,5,24295,A/L,Not in Labour Force,Permanent,1,1,0,1
+Kalutara,1,8525,A/L,Unemployed,Semi-Permanent,1,1,1,1
+Kegalle,2,24327,Secondary,Employed,Permanent,1,1,1,0
+Gampaha,3,20929,Primary,Self-Employed,Temporary,1,1,1,0
+Mannar,7,19822,A/L,Employed,Permanent,1,1,0,1
+Jaffna,7,36486,Secondary,Employed,Semi-Permanent,1,1,1,1
+Hambantota,6,4590,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Batticaloa,6,9039,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Matara,2,21127,None,Employed,Permanent,1,1,0,0
+Kegalle,2,11693,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matale,6,23422,Secondary,Self-Employed,Semi-Permanent,1,0,0,1
+Kilinochchi,4,73514,Primary,Employed,Permanent,1,0,1,0
+Gampaha,4,40881,Degree+,Employed,Permanent,1,0,1,0
+Ratnapura,3,47497,Primary,Employed,Permanent,1,1,1,0
+Batticaloa,5,17337,Primary,Self-Employed,Permanent,1,0,0,1
+Nuwara Eliya,3,11897,Primary,Employed,Permanent,1,1,1,1
+Matara,5,22098,A/L,Employed,Permanent,1,1,0,1
+Matale,2,8766,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Ampara,1,18761,Secondary,Unemployed,Semi-Permanent,1,1,1,0
+Kurunegala,3,11788,None,Self-Employed,Temporary,1,1,1,1
+Nuwara Eliya,3,11623,None,Employed,Semi-Permanent,1,1,1,1
+Matale,5,49272,Secondary,Self-Employed,Temporary,1,1,1,0
+Ampara,8,53896,A/L,Employed,Permanent,1,1,1,1
+Vavuniya,2,16626,A/L,Employed,Permanent,1,1,0,0
+Matale,2,19961,Primary,Self-Employed,Temporary,1,1,1,0
+Vavuniya,7,75583,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,8,63082,Degree+,Employed,Permanent,1,1,1,0
+Kurunegala,5,6897,Secondary,Employed,Semi-Permanent,1,0,0,0
+Matara,2,61609,A/L,Employed,Temporary,1,1,0,0
+Vavuniya,8,18956,Primary,Employed,Semi-Permanent,1,1,0,1
+Puttalam,6,9452,Degree+,Not in Labour Force,Permanent,1,1,0,0
+Kalutara,8,19157,A/L,Employed,Semi-Permanent,1,1,1,1
+Ratnapura,4,112648,Degree+,Employed,Temporary,1,1,1,0
+Matara,7,31452,A/L,Employed,Permanent,1,1,1,1
+Gampaha,6,9480,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,0
+Matara,1,56875,Degree+,Self-Employed,Permanent,1,1,0,0
+Vavuniya,3,20725,Secondary,Employed,Permanent,1,1,1,0
+Vavuniya,7,13496,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Colombo,1,49700,A/L,Employed,Permanent,1,1,0,1
+Nuwara Eliya,3,16630,A/L,Employed,Permanent,1,1,0,0
+Ratnapura,4,46177,Degree+,Employed,Permanent,1,1,0,0
+Puttalam,8,31033,Primary,Employed,Permanent,1,1,1,0
+Ampara,2,45046,A/L,Employed,Permanent,1,1,0,1
+Matara,6,38722,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Colombo,5,89742,Primary,Employed,Permanent,1,1,1,0
+Ampara,6,40543,Secondary,Self-Employed,Permanent,1,1,0,0
+Hambantota,4,55234,Secondary,Employed,Temporary,1,1,0,0
+Vavuniya,1,27613,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,5,59678,Degree+,Employed,Permanent,1,1,1,0
+Vavuniya,2,9813,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Kegalle,4,77822,A/L,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,5,54380,Degree+,Self-Employed,Temporary,1,1,0,0
+Jaffna,4,42827,Secondary,Employed,Temporary,1,1,1,1
+Kandy,8,55089,A/L,Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,4,24139,Secondary,Employed,Permanent,1,1,0,1
+Galle,2,298747,A/L,Employed,Permanent,1,1,0,0
+Matale,7,15132,Primary,Employed,Permanent,1,1,1,1
+Kilinochchi,3,34864,Degree+,Employed,Permanent,1,1,1,0
+Vavuniya,5,8096,Primary,Unemployed,Semi-Permanent,1,1,1,0
+Kegalle,8,24393,Secondary,Employed,Semi-Permanent,1,1,1,0
+Puttalam,2,33295,A/L,Self-Employed,Permanent,1,1,1,0
+Monaragala,4,14078,Secondary,Employed,Semi-Permanent,1,1,0,1
+Jaffna,8,41944,Secondary,Self-Employed,Permanent,1,1,1,1
+Jaffna,2,42265,Secondary,Self-Employed,Permanent,1,1,0,0
+Kilinochchi,7,30298,A/L,Employed,Semi-Permanent,1,0,1,0
+Polonnaruwa,8,37473,Primary,Employed,Permanent,1,1,0,0
+Galle,8,7003,Primary,Self-Employed,Permanent,1,1,0,1
+Kurunegala,3,9742,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kandy,6,32269,Secondary,Employed,Permanent,0,1,0,0
+Gampaha,5,13587,Primary,Employed,Semi-Permanent,1,0,0,1
+Mullaitivu,3,3561,Secondary,Not in Labour Force,Temporary,1,1,0,0
+Vavuniya,1,25359,Secondary,Employed,Permanent,1,0,0,0
+Mannar,5,24672,Primary,Self-Employed,Permanent,1,1,1,0
+Galle,3,79002,Secondary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,4,39539,A/L,Employed,Temporary,1,1,1,0
+Vavuniya,5,27627,Primary,Self-Employed,Permanent,1,1,1,1
+Mullaitivu,5,29795,Secondary,Self-Employed,Permanent,1,1,0,0
+Trincomalee,2,93793,A/L,Employed,Semi-Permanent,1,1,0,0
+Hambantota,4,22369,Secondary,Self-Employed,Permanent,1,1,1,1
+Trincomalee,1,3836,A/L,Unemployed,Permanent,1,1,0,0
+Matara,6,30301,Secondary,Self-Employed,Permanent,1,1,0,0
+Gampaha,8,21347,Secondary,Employed,Permanent,1,1,1,0
+Ratnapura,7,8469,None,Self-Employed,Permanent,0,1,1,1
+Vavuniya,3,29704,A/L,Self-Employed,Permanent,1,1,1,0
+Kalutara,2,10703,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Ampara,3,14232,None,Self-Employed,Permanent,1,1,0,1
+Nuwara Eliya,1,37212,Secondary,Employed,Permanent,1,0,1,0
+Puttalam,8,45435,Degree+,Self-Employed,Permanent,1,1,1,0
+Galle,1,38679,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Jaffna,5,37812,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,7,116114,Degree+,Employed,Permanent,1,1,0,0
+Gampaha,1,49034,A/L,Employed,Permanent,1,1,0,0
+Batticaloa,3,22859,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Matale,4,36063,A/L,Employed,Permanent,1,1,1,0
+Badulla,4,31365,A/L,Self-Employed,Permanent,1,1,1,0
+Kandy,5,9305,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Anuradhapura,6,4875,Secondary,Unemployed,Semi-Permanent,0,0,1,0
+Kandy,3,23714,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Kurunegala,3,15547,Degree+,Not in Labour Force,Semi-Permanent,1,1,1,0
+Kandy,1,41310,A/L,Employed,Semi-Permanent,1,1,0,0
+Trincomalee,7,34593,Primary,Self-Employed,Temporary,1,1,1,0
+Mannar,3,31599,A/L,Employed,Permanent,1,1,1,0
+Badulla,2,20301,Secondary,Not in Labour Force,Temporary,1,1,0,1
+Trincomalee,6,15833,Primary,Employed,Permanent,1,1,1,1
+Jaffna,1,8310,Secondary,Not in Labour Force,Permanent,1,0,0,1
+Badulla,2,9484,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Colombo,5,30845,A/L,Unemployed,Permanent,1,1,1,1
+Badulla,4,10486,Primary,Employed,Permanent,1,1,0,1
+Ratnapura,5,68775,A/L,Employed,Permanent,1,1,0,0
+Kurunegala,4,4903,Secondary,Unemployed,Permanent,1,1,1,1
+Kurunegala,5,55139,Primary,Employed,Permanent,1,1,0,0
+Mullaitivu,3,45863,Degree+,Unemployed,Semi-Permanent,1,0,1,0
+Batticaloa,2,10455,Secondary,Employed,Semi-Permanent,1,1,1,0
+Mannar,4,12122,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Kandy,1,56826,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,2,59484,A/L,Self-Employed,Temporary,1,1,1,0
+Anuradhapura,1,43989,Secondary,Self-Employed,Permanent,1,1,1,0
+Mannar,2,13837,Primary,Employed,Permanent,1,1,1,0
+Galle,2,84441,Primary,Employed,Permanent,1,0,0,0
+Kilinochchi,5,28066,Secondary,Employed,Permanent,1,1,0,0
+Colombo,4,22536,A/L,Self-Employed,Permanent,1,1,0,0
+Nuwara Eliya,4,17470,Secondary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,7,8149,Primary,Self-Employed,Permanent,1,1,1,1
+Batticaloa,2,43580,Primary,Self-Employed,Permanent,1,1,1,0
+Puttalam,3,22871,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,3,70272,Degree+,Employed,Semi-Permanent,1,1,0,0
+Monaragala,1,20371,Secondary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,1,54223,Degree+,Employed,Permanent,1,1,1,0
+Mullaitivu,5,3232,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Gampaha,2,16378,Primary,Not in Labour Force,Temporary,1,1,0,0
+Kandy,1,109081,A/L,Employed,Permanent,1,1,1,0
+Trincomalee,1,15511,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,6,8650,A/L,Not in Labour Force,Permanent,1,1,0,0
+Vavuniya,2,98793,Degree+,Employed,Temporary,1,1,0,0
+Hambantota,8,8634,Primary,Employed,Permanent,1,1,1,1
+Galle,5,53263,Primary,Employed,Permanent,1,1,1,1
+Batticaloa,1,19502,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Monaragala,5,5807,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Kilinochchi,4,17704,Primary,Self-Employed,Permanent,1,1,0,1
+Anuradhapura,5,8882,None,Employed,Permanent,1,1,1,1
+Gampaha,8,12830,None,Employed,Semi-Permanent,1,0,0,0
+Batticaloa,3,12448,A/L,Unemployed,Permanent,1,1,1,0
+Mullaitivu,8,3000,Primary,Not in Labour Force,Permanent,1,1,1,0
+Anuradhapura,3,73940,Secondary,Self-Employed,Permanent,1,0,0,0
+Badulla,5,25349,Secondary,Self-Employed,Permanent,1,1,1,0
+Kilinochchi,3,12036,Secondary,Employed,Semi-Permanent,1,1,0,1
+Kalutara,4,3000,None,Unemployed,Permanent,1,1,1,0
+Trincomalee,2,20463,A/L,Unemployed,Permanent,1,1,0,0
+Mannar,3,20000,None,Employed,Permanent,1,1,1,1
+Ratnapura,3,84123,A/L,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,5,32402,A/L,Employed,Permanent,1,1,1,0
+Batticaloa,4,34363,Secondary,Employed,Permanent,1,1,0,1
+Ampara,7,40528,Secondary,Employed,Permanent,1,1,0,1
+Matale,7,48941,Secondary,Employed,Temporary,1,1,1,1
+Anuradhapura,7,65137,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,7,22217,A/L,Employed,Semi-Permanent,1,1,1,0
+Puttalam,2,37030,A/L,Self-Employed,Permanent,1,1,0,0
+Kegalle,8,20146,Secondary,Self-Employed,Permanent,1,1,1,0
+Matale,5,31246,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,5,113971,Degree+,Employed,Permanent,1,1,1,0
+Colombo,6,24768,Degree+,Self-Employed,Temporary,1,1,0,0
+Nuwara Eliya,4,47482,Secondary,Employed,Temporary,1,1,1,0
+Batticaloa,7,14520,Secondary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,2,13589,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Kalutara,4,131753,Degree+,Self-Employed,Permanent,1,1,0,0
+Trincomalee,7,11451,Primary,Not in Labour Force,Permanent,1,0,1,0
+Kegalle,2,35616,Secondary,Self-Employed,Temporary,1,1,0,0
+Ratnapura,4,15451,Secondary,Employed,Permanent,1,1,0,0
+Mannar,5,12422,Secondary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,5,62857,Secondary,Employed,Permanent,1,1,1,0
+Batticaloa,8,40395,Degree+,Employed,Permanent,1,1,0,0
+Mannar,1,14507,Primary,Employed,Temporary,0,1,1,0
+Ampara,8,13987,Secondary,Unemployed,Permanent,1,1,1,1
+Matara,3,12998,Primary,Employed,Permanent,1,1,1,1
+Mullaitivu,8,8365,Primary,Not in Labour Force,Permanent,1,1,0,0
+Kegalle,7,14905,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Trincomalee,6,26830,Secondary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,4,21285,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,6,20515,Secondary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,1,3000,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Mullaitivu,3,32601,Secondary,Employed,Semi-Permanent,1,0,1,0
+Kurunegala,4,11966,Degree+,Unemployed,Permanent,1,1,0,0
+Anuradhapura,2,98711,Degree+,Self-Employed,Permanent,1,0,1,0
+Galle,7,13329,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Kalutara,3,16549,Secondary,Self-Employed,Permanent,0,1,1,1
+Mannar,5,40302,Degree+,Self-Employed,Semi-Permanent,1,1,0,1
+Polonnaruwa,1,3405,None,Unemployed,Permanent,1,1,0,0
+Ratnapura,3,20119,A/L,Unemployed,Permanent,1,1,0,0
+Kalutara,7,50057,Degree+,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,8,19643,Primary,Employed,Permanent,1,1,1,0
+Mullaitivu,3,33204,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Batticaloa,8,32514,Degree+,Not in Labour Force,Permanent,0,1,0,0
+Kegalle,7,23635,Secondary,Unemployed,Temporary,1,1,0,1
+Mullaitivu,5,6493,None,Unemployed,Temporary,1,1,1,1
+Galle,4,21497,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,2,48672,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,5,81256,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,8,48463,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kandy,8,129298,Degree+,Employed,Permanent,1,1,1,0
+Hambantota,2,24659,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Nuwara Eliya,4,16959,Secondary,Self-Employed,Permanent,1,1,0,0
+Ampara,3,18984,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kegalle,2,28221,Secondary,Employed,Permanent,1,1,0,0
+Badulla,1,7639,Primary,Employed,Permanent,0,1,1,1
+Badulla,1,110543,Degree+,Self-Employed,Temporary,1,1,0,0
+Polonnaruwa,7,41178,A/L,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,5,75657,Secondary,Employed,Permanent,1,1,1,0
+Gampaha,8,4683,Secondary,Unemployed,Semi-Permanent,1,1,0,0
+Ratnapura,4,42054,Primary,Employed,Permanent,1,1,1,0
+Matara,7,25906,Secondary,Employed,Semi-Permanent,1,0,1,0
+Kilinochchi,5,14115,A/L,Self-Employed,Permanent,1,1,0,1
+Vavuniya,5,67480,Secondary,Self-Employed,Permanent,1,1,1,0
+Trincomalee,7,31333,Degree+,Unemployed,Semi-Permanent,1,0,0,0
+Matara,6,39586,Secondary,Employed,Permanent,0,1,0,0
+Polonnaruwa,5,8895,Secondary,Unemployed,Temporary,1,0,1,1
+Kurunegala,6,54270,A/L,Self-Employed,Permanent,1,1,1,0
+Kurunegala,1,28112,Primary,Employed,Temporary,1,1,1,0
+Mullaitivu,1,15170,Secondary,Employed,Temporary,1,1,1,0
+Batticaloa,5,22461,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,1,79136,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kilinochchi,4,151590,A/L,Self-Employed,Permanent,1,1,1,0
+Vavuniya,6,64920,Secondary,Self-Employed,Temporary,1,1,1,0
+Kegalle,6,65028,A/L,Employed,Permanent,1,1,0,0
+Colombo,5,32737,Secondary,Employed,Semi-Permanent,1,1,0,1
+Nuwara Eliya,1,15117,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,2,24901,A/L,Self-Employed,Permanent,1,0,1,0
+Matara,8,17510,Primary,Employed,Permanent,1,1,0,0
+Kilinochchi,7,55447,Primary,Self-Employed,Permanent,1,1,0,0
+Badulla,7,87590,Secondary,Employed,Semi-Permanent,1,1,1,0
+Puttalam,6,44325,Secondary,Self-Employed,Permanent,1,1,1,1
+Ratnapura,5,3673,None,Not in Labour Force,Semi-Permanent,1,1,1,0
+Hambantota,5,56597,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,4,23288,Secondary,Self-Employed,Permanent,1,1,1,0
+Mannar,3,3193,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Kegalle,8,82833,Degree+,Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,3,12271,Secondary,Self-Employed,Temporary,1,1,0,1
+Batticaloa,6,24796,A/L,Employed,Permanent,1,1,1,0
+Ampara,7,15749,Primary,Self-Employed,Permanent,1,1,1,1
+Badulla,4,21975,Secondary,Employed,Permanent,1,0,1,0
+Badulla,4,16934,A/L,Not in Labour Force,Semi-Permanent,1,0,1,0
+Anuradhapura,4,26269,Secondary,Self-Employed,Permanent,1,1,0,0
+Colombo,6,4553,A/L,Unemployed,Semi-Permanent,1,1,1,1
+Jaffna,3,77757,Secondary,Self-Employed,Permanent,1,0,1,0
+Matara,7,11272,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kurunegala,4,20179,Secondary,Employed,Semi-Permanent,1,1,1,1
+Colombo,7,13716,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Gampaha,1,21438,A/L,Not in Labour Force,Permanent,1,0,0,0
+Colombo,5,56124,Primary,Self-Employed,Permanent,1,1,0,0
+Colombo,5,39272,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Hambantota,7,77543,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Vavuniya,2,20980,Primary,Self-Employed,Permanent,1,1,0,0
+Colombo,2,38387,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Vavuniya,6,51428,A/L,Employed,Permanent,1,1,1,1
+Anuradhapura,6,20772,Degree+,Employed,Permanent,1,1,0,0
+Badulla,5,25506,Secondary,Employed,Permanent,1,1,0,0
+Galle,1,61267,Secondary,Self-Employed,Permanent,1,1,0,1
+Gampaha,8,417633,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,3,16587,A/L,Employed,Permanent,1,1,1,0
+Galle,3,19660,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Mullaitivu,6,24254,A/L,Employed,Permanent,1,1,0,0
+Kurunegala,1,71215,Primary,Self-Employed,Permanent,1,1,1,0
+Batticaloa,6,6382,None,Employed,Permanent,1,1,0,1
+Gampaha,8,57063,Secondary,Employed,Permanent,1,0,1,1
+Jaffna,3,4027,Secondary,Unemployed,Temporary,1,1,0,1
+Monaragala,7,18598,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,6,6830,Secondary,Unemployed,Semi-Permanent,1,1,0,1
+Trincomalee,4,61269,Secondary,Employed,Permanent,1,1,1,0
+Matara,7,10656,Primary,Self-Employed,Semi-Permanent,1,0,1,0
+Kilinochchi,8,38930,Secondary,Employed,Permanent,1,1,0,1
+Kalutara,8,75804,Degree+,Employed,Temporary,1,1,0,0
+Nuwara Eliya,6,28743,Secondary,Employed,Permanent,1,0,1,0
+Hambantota,5,58858,Secondary,Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,6,11304,Secondary,Employed,Permanent,1,1,1,1
+Hambantota,5,107730,Degree+,Employed,Permanent,1,1,1,0
+Galle,8,7589,Primary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Hambantota,1,89489,A/L,Employed,Permanent,1,0,1,1
+Kurunegala,8,61149,A/L,Employed,Permanent,1,1,1,1
+Mannar,3,24595,Secondary,Employed,Permanent,0,0,0,0
+Matara,7,14273,Primary,Self-Employed,Permanent,1,0,1,1
+Matara,7,79987,A/L,Employed,Temporary,1,1,1,0
+Kurunegala,2,22210,Primary,Not in Labour Force,Permanent,1,1,0,0
+Anuradhapura,2,10023,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Batticaloa,8,20403,A/L,Employed,Permanent,1,1,0,1
+Galle,3,32386,Primary,Self-Employed,Permanent,1,1,1,1
+Kilinochchi,2,15349,A/L,Employed,Temporary,1,1,0,1
+Anuradhapura,7,6305,None,Self-Employed,Semi-Permanent,1,1,1,1
+Ampara,6,23217,A/L,Employed,Semi-Permanent,1,0,1,1
+Kandy,1,27850,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,1,7662,Primary,Employed,Permanent,1,1,1,0
+Badulla,3,5401,Primary,Self-Employed,Permanent,1,0,1,1
+Kalutara,8,37925,Degree+,Employed,Permanent,1,1,0,1
+Hambantota,2,34087,Primary,Employed,Permanent,1,1,1,1
+Jaffna,6,10194,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,1,16581,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,1,35033,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,4,34695,Secondary,Employed,Permanent,1,1,1,1
+Badulla,8,6369,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Mannar,4,13175,Secondary,Self-Employed,Permanent,1,0,0,0
+Monaragala,7,69265,Primary,Employed,Permanent,1,1,0,1
+Mannar,1,11757,Primary,Self-Employed,Permanent,1,1,0,0
+Vavuniya,3,26603,Secondary,Employed,Permanent,0,1,0,0
+Kegalle,5,44820,A/L,Not in Labour Force,Temporary,1,1,0,1
+Vavuniya,5,19147,Primary,Employed,Permanent,1,1,0,0
+Puttalam,6,29151,Secondary,Self-Employed,Permanent,1,0,1,1
+Puttalam,1,28705,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,1,19092,Degree+,Not in Labour Force,Temporary,1,1,1,0
+Mullaitivu,7,60958,Degree+,Employed,Semi-Permanent,1,1,1,0
+Kandy,1,29046,A/L,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,3,6048,Primary,Not in Labour Force,Permanent,1,1,1,1
+Matara,4,15411,Primary,Employed,Permanent,1,1,1,0
+Monaragala,1,4686,Secondary,Unemployed,Permanent,1,1,1,1
+Polonnaruwa,1,6266,Secondary,Not in Labour Force,Semi-Permanent,0,1,0,0
+Monaragala,7,10404,Secondary,Employed,Permanent,1,1,1,1
+Puttalam,8,56876,A/L,Employed,Permanent,1,1,1,0
+Mannar,2,57144,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kurunegala,8,84370,A/L,Employed,Permanent,1,0,1,0
+Nuwara Eliya,7,5844,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kurunegala,8,43187,A/L,Employed,Permanent,1,1,1,0
+Puttalam,7,17546,Secondary,Employed,Permanent,0,1,1,0
+Badulla,3,22611,Primary,Employed,Temporary,1,1,1,0
+Matale,6,35136,A/L,Employed,Permanent,1,1,1,1
+Ratnapura,1,9324,None,Not in Labour Force,Semi-Permanent,1,1,1,0
+Hambantota,7,27284,Secondary,Self-Employed,Permanent,1,1,0,0
+Kalutara,7,12014,Secondary,Employed,Permanent,1,1,0,0
+Jaffna,2,24474,A/L,Self-Employed,Semi-Permanent,0,0,0,1
+Puttalam,7,39794,A/L,Self-Employed,Permanent,1,1,1,1
+Kalutara,5,16483,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Badulla,6,17849,A/L,Employed,Permanent,1,1,0,1
+Batticaloa,1,11440,Secondary,Employed,Permanent,1,0,1,0
+Colombo,1,17278,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Galle,2,9198,A/L,Not in Labour Force,Permanent,1,1,1,1
+Mannar,3,11956,A/L,Self-Employed,Permanent,1,0,0,0
+Trincomalee,1,12344,Degree+,Unemployed,Permanent,1,1,1,0
+Polonnaruwa,5,18204,Primary,Employed,Permanent,1,1,1,0
+Ratnapura,1,21610,A/L,Self-Employed,Permanent,1,1,0,0
+Anuradhapura,5,21712,Secondary,Employed,Semi-Permanent,1,0,0,1
+Matale,6,65033,Degree+,Employed,Permanent,1,0,1,0
+Kandy,6,4059,Primary,Unemployed,Temporary,1,0,0,1
+Mannar,4,40738,A/L,Employed,Permanent,1,1,1,0
+Anuradhapura,4,21966,Secondary,Self-Employed,Permanent,1,0,1,0
+Ratnapura,5,14457,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Kurunegala,3,60523,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,1,22232,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Puttalam,7,30678,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Hambantota,1,63890,A/L,Self-Employed,Permanent,1,1,1,0
+Kandy,4,41233,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,8,26879,Secondary,Employed,Temporary,1,0,1,0
+Gampaha,7,31079,Secondary,Employed,Permanent,1,1,1,0
+Kandy,5,14772,Primary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,7,27529,Primary,Employed,Semi-Permanent,1,0,1,0
+Batticaloa,8,18210,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Gampaha,1,25376,Secondary,Employed,Permanent,1,1,1,0
+Kandy,1,20384,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,3,16253,Secondary,Employed,Semi-Permanent,1,1,0,0
+Galle,2,34587,Secondary,Self-Employed,Permanent,1,1,1,0
+Jaffna,7,11230,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Puttalam,4,21810,Secondary,Employed,Permanent,1,0,1,0
+Puttalam,8,15822,Primary,Employed,Permanent,1,1,1,0
+Badulla,8,66801,Degree+,Self-Employed,Permanent,1,1,0,0
+Mannar,8,30703,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kalutara,4,33812,A/L,Self-Employed,Permanent,1,1,0,0
+Vavuniya,2,24979,Primary,Employed,Semi-Permanent,1,1,0,0
+Kurunegala,1,39012,A/L,Employed,Permanent,1,0,1,1
+Matara,3,39978,A/L,Not in Labour Force,Permanent,1,1,1,0
+Polonnaruwa,3,11337,A/L,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,4,14997,Primary,Self-Employed,Semi-Permanent,1,0,0,1
+Colombo,3,7191,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Kalutara,8,35508,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Matara,6,12725,Secondary,Employed,Permanent,1,1,0,0
+Kandy,2,55919,Secondary,Employed,Permanent,1,1,1,0
+Ampara,1,49697,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,6,36042,Secondary,Self-Employed,Permanent,1,1,0,0
+Jaffna,2,19066,None,Employed,Semi-Permanent,1,1,1,1
+Mannar,5,16450,Secondary,Employed,Permanent,1,1,0,0
+Mullaitivu,7,3000,Primary,Unemployed,Semi-Permanent,1,0,0,1
+Mullaitivu,4,50933,Secondary,Self-Employed,Permanent,1,0,0,0
+Gampaha,8,77346,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Monaragala,3,12116,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Matale,5,16566,Primary,Employed,Permanent,0,1,0,0
+Matale,3,85523,A/L,Self-Employed,Temporary,1,1,1,0
+Nuwara Eliya,6,5630,A/L,Unemployed,Permanent,1,0,1,0
+Vavuniya,1,20413,Primary,Self-Employed,Permanent,1,0,1,1
+Hambantota,1,52176,Primary,Employed,Semi-Permanent,1,0,0,0
+Badulla,1,12558,Primary,Employed,Temporary,1,1,1,0
+Batticaloa,8,27593,A/L,Not in Labour Force,Permanent,1,0,1,0
+Mullaitivu,3,27792,Secondary,Self-Employed,Permanent,1,0,1,1
+Ratnapura,5,12767,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Galle,1,11765,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Kegalle,5,18810,Secondary,Self-Employed,Permanent,1,1,1,1
+Anuradhapura,3,13790,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Gampaha,8,19479,A/L,Self-Employed,Permanent,1,0,1,0
+Galle,6,39593,Secondary,Employed,Permanent,1,1,0,0
+Nuwara Eliya,8,19695,Primary,Self-Employed,Permanent,1,1,0,1
+Trincomalee,5,10192,Primary,Unemployed,Permanent,1,1,0,0
+Kegalle,8,7532,None,Employed,Temporary,1,1,1,0
+Kegalle,8,76797,Secondary,Employed,Permanent,1,0,0,0
+Gampaha,6,75925,Primary,Employed,Temporary,1,1,0,0
+Kalutara,3,19972,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Matale,3,17298,Secondary,Employed,Semi-Permanent,1,1,1,1
+Matale,4,44142,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Colombo,8,38963,Secondary,Employed,Semi-Permanent,1,1,0,0
+Matara,3,57407,A/L,Employed,Permanent,1,0,1,0
+Mannar,3,32970,A/L,Self-Employed,Permanent,1,1,0,0
+Ratnapura,2,25999,Primary,Employed,Semi-Permanent,1,1,1,0
+Kandy,1,39480,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Vavuniya,4,8941,Secondary,Unemployed,Permanent,1,1,1,1
+Monaragala,7,5123,Secondary,Unemployed,Semi-Permanent,1,0,1,0
+Batticaloa,4,23479,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,4,15422,Degree+,Not in Labour Force,Permanent,1,1,1,1
+Jaffna,7,98669,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,2,37585,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Badulla,8,68917,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,6,22521,None,Self-Employed,Permanent,1,1,0,1
+Ampara,3,29551,A/L,Not in Labour Force,Permanent,0,1,0,1
+Jaffna,1,24373,A/L,Not in Labour Force,Permanent,1,0,1,0
+Jaffna,5,21260,A/L,Employed,Permanent,1,1,1,0
+Mannar,8,47661,Degree+,Employed,Semi-Permanent,1,1,1,0
+Hambantota,7,54176,Degree+,Employed,Permanent,1,0,0,0
+Colombo,6,14220,Primary,Employed,Permanent,1,0,1,0
+Matale,8,18508,A/L,Employed,Permanent,1,1,1,0
+Anuradhapura,7,44512,Secondary,Employed,Permanent,1,1,0,0
+Matara,3,17648,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Kilinochchi,2,9085,Primary,Employed,Permanent,1,1,0,0
+Mannar,8,20798,A/L,Self-Employed,Permanent,0,1,0,1
+Colombo,7,160945,Degree+,Employed,Temporary,1,1,0,0
+Kegalle,3,41179,Degree+,Employed,Semi-Permanent,1,1,1,1
+Badulla,3,32831,Secondary,Employed,Semi-Permanent,1,1,0,0
+Anuradhapura,2,14777,None,Employed,Permanent,1,1,0,1
+Kegalle,4,11809,Secondary,Unemployed,Permanent,1,1,1,1
+Kilinochchi,8,9125,A/L,Not in Labour Force,Semi-Permanent,1,1,1,0
+Matale,8,47654,A/L,Employed,Semi-Permanent,1,1,1,0
+Batticaloa,4,26521,Secondary,Self-Employed,Permanent,1,1,1,0
+Matale,1,21597,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Mannar,1,12185,Secondary,Not in Labour Force,Permanent,0,1,1,0
+Matale,4,9913,Secondary,Unemployed,Permanent,1,1,1,1
+Trincomalee,6,200206,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Trincomalee,5,124950,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Ratnapura,3,8909,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Mannar,5,6940,Secondary,Employed,Semi-Permanent,0,1,0,0
+Ratnapura,3,31396,Primary,Employed,Permanent,1,1,1,0
+Batticaloa,4,26802,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,1,45302,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,6,24127,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Mannar,1,24073,Secondary,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,5,91281,A/L,Employed,Permanent,0,1,1,0
+Kurunegala,1,89258,A/L,Self-Employed,Permanent,1,1,0,0
+Mullaitivu,4,12390,A/L,Self-Employed,Semi-Permanent,0,1,0,1
+Gampaha,6,24028,Secondary,Employed,Permanent,1,1,0,1
+Hambantota,5,25905,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Matale,6,9977,Primary,Not in Labour Force,Temporary,1,1,0,1
+Anuradhapura,8,40488,A/L,Employed,Semi-Permanent,1,1,0,0
+Colombo,3,21676,None,Self-Employed,Permanent,1,1,1,0
+Monaragala,1,49116,Secondary,Employed,Semi-Permanent,1,1,0,0
+Kalutara,6,122918,A/L,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,2,48354,A/L,Employed,Permanent,1,1,1,0
+Matale,8,16114,Secondary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,1,13296,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Matale,3,21575,Primary,Employed,Temporary,1,1,1,0
+Colombo,6,31847,A/L,Not in Labour Force,Permanent,1,1,1,1
+Trincomalee,5,23744,A/L,Not in Labour Force,Permanent,1,1,0,1
+Puttalam,3,81423,Primary,Employed,Temporary,1,1,0,0
+Mullaitivu,2,18501,Secondary,Employed,Permanent,1,1,1,0
+Mannar,6,20494,A/L,Not in Labour Force,Semi-Permanent,1,1,1,1
+Jaffna,7,89798,A/L,Not in Labour Force,Permanent,1,1,1,0
+Anuradhapura,7,16319,Primary,Employed,Permanent,1,1,0,0
+Polonnaruwa,4,38035,Secondary,Employed,Temporary,1,0,1,0
+Kurunegala,1,14189,Primary,Employed,Permanent,1,1,1,1
+Ratnapura,5,9613,Primary,Not in Labour Force,Permanent,1,1,1,0
+Kilinochchi,4,32745,Degree+,Employed,Permanent,1,1,0,0
+Gampaha,6,85750,A/L,Self-Employed,Permanent,1,0,0,0
+Kegalle,7,22216,A/L,Not in Labour Force,Permanent,1,0,0,0
+Kurunegala,7,10193,None,Employed,Permanent,1,1,1,1
+Kegalle,7,67350,A/L,Self-Employed,Permanent,1,1,1,0
+Galle,6,40772,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ratnapura,7,23156,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Batticaloa,3,14446,Secondary,Employed,Permanent,1,1,0,0
+Kilinochchi,8,19030,Primary,Self-Employed,Permanent,1,0,0,1
+Kurunegala,6,66305,A/L,Self-Employed,Temporary,1,1,0,0
+Monaragala,5,20957,Secondary,Employed,Temporary,1,1,0,0
+Mannar,8,9172,Primary,Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,4,16661,Primary,Employed,Semi-Permanent,1,1,0,1
+Anuradhapura,5,48439,Primary,Employed,Permanent,1,1,1,0
+Monaragala,8,9291,Primary,Unemployed,Permanent,1,1,1,0
+Vavuniya,2,5897,Secondary,Unemployed,Permanent,1,1,0,1
+Anuradhapura,7,17893,A/L,Self-Employed,Permanent,1,1,1,0
+Ampara,2,10093,None,Self-Employed,Permanent,1,1,0,1
+Kurunegala,1,11240,None,Self-Employed,Permanent,1,1,1,0
+Jaffna,1,12247,Secondary,Unemployed,Temporary,1,1,1,0
+Monaragala,8,35516,A/L,Employed,Semi-Permanent,1,1,1,0
+Matara,2,22186,Secondary,Employed,Permanent,1,1,1,0
+Kurunegala,6,69315,Secondary,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,5,31606,Secondary,Self-Employed,Permanent,1,0,1,0
+Colombo,2,52061,Secondary,Employed,Permanent,1,0,0,0
+Monaragala,1,4798,None,Employed,Permanent,1,1,1,0
+Matara,2,11396,A/L,Employed,Permanent,1,1,1,0
+Nuwara Eliya,6,8583,Secondary,Self-Employed,Permanent,1,1,1,0
+Matale,2,24170,Secondary,Employed,Semi-Permanent,1,0,0,0
+Batticaloa,5,56902,A/L,Employed,Permanent,1,1,0,0
+Badulla,4,10175,A/L,Employed,Permanent,1,1,0,1
+Batticaloa,6,52357,Primary,Employed,Permanent,1,1,1,1
+Gampaha,1,36205,Secondary,Self-Employed,Permanent,1,1,1,0
+Colombo,5,63477,Primary,Employed,Semi-Permanent,1,1,0,0
+Monaragala,2,11114,Primary,Employed,Permanent,1,1,0,1
+Monaragala,2,42648,A/L,Self-Employed,Temporary,1,1,1,0
+Kilinochchi,4,38525,A/L,Employed,Temporary,1,0,1,0
+Jaffna,1,122425,Degree+,Employed,Permanent,1,1,1,0
+Kurunegala,1,12940,Secondary,Not in Labour Force,Permanent,0,0,1,0
+Kurunegala,3,33227,Primary,Employed,Semi-Permanent,1,1,0,0
+Trincomalee,1,43733,Primary,Employed,Temporary,1,1,1,0
+Matara,4,33022,A/L,Employed,Permanent,1,0,1,0
+Batticaloa,7,27717,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Matara,3,9359,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Trincomalee,3,57346,A/L,Self-Employed,Permanent,1,1,0,0
+Mannar,2,105133,A/L,Self-Employed,Permanent,1,1,0,0
+Matara,2,23132,A/L,Employed,Semi-Permanent,1,1,1,0
+Kegalle,1,23101,Primary,Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,3,14486,A/L,Unemployed,Permanent,1,1,1,1
+Kandy,8,21241,A/L,Not in Labour Force,Permanent,1,1,1,1
+Colombo,2,44267,Secondary,Employed,Permanent,1,1,1,0
+Colombo,4,26423,Secondary,Self-Employed,Permanent,1,1,0,0
+Puttalam,8,26290,Secondary,Employed,Temporary,1,1,1,1
+Ampara,2,59572,Degree+,Employed,Permanent,1,1,0,0
+Mullaitivu,6,12510,None,Employed,Permanent,1,1,1,0
+Polonnaruwa,6,17159,Secondary,Employed,Permanent,1,1,1,1
+Ampara,2,17592,Primary,Self-Employed,Permanent,1,1,1,0
+Matale,3,96421,A/L,Self-Employed,Permanent,1,1,1,1
+Hambantota,7,18028,Primary,Employed,Permanent,1,1,1,0
+Gampaha,7,13068,Primary,Employed,Permanent,1,1,1,1
+Kurunegala,3,8157,Secondary,Unemployed,Permanent,1,1,1,1
+Nuwara Eliya,5,31789,Degree+,Employed,Permanent,1,1,1,0
+Hambantota,7,8654,Primary,Self-Employed,Permanent,1,1,1,0
+Colombo,6,30508,Primary,Employed,Temporary,1,1,1,1
+Hambantota,4,25231,A/L,Self-Employed,Permanent,1,0,1,1
+Kegalle,3,23964,Secondary,Employed,Permanent,1,1,1,0
+Ampara,1,68804,Degree+,Employed,Semi-Permanent,1,0,1,0
+Vavuniya,6,8510,Primary,Employed,Permanent,1,1,0,0
+Hambantota,4,11648,Secondary,Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,4,36498,Primary,Employed,Permanent,1,1,1,0
+Vavuniya,3,5586,Primary,Self-Employed,Permanent,1,1,0,0
+Hambantota,4,25805,A/L,Employed,Semi-Permanent,1,0,0,0
+Kilinochchi,3,8880,Secondary,Employed,Temporary,1,1,0,0
+Kandy,7,31142,A/L,Self-Employed,Permanent,1,1,0,0
+Gampaha,2,42254,Secondary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,6,10877,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Mullaitivu,5,85417,Secondary,Self-Employed,Temporary,1,1,0,0
+Kandy,2,114330,Degree+,Self-Employed,Temporary,1,1,0,0
+Nuwara Eliya,6,11631,Secondary,Self-Employed,Permanent,1,0,0,0
+Puttalam,3,6906,Secondary,Not in Labour Force,Permanent,0,1,0,1
+Nuwara Eliya,6,30952,Secondary,Unemployed,Permanent,1,1,1,1
+Gampaha,7,74198,Secondary,Employed,Permanent,1,1,1,0
+Kurunegala,3,50893,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,2,63812,Degree+,Employed,Permanent,1,1,0,0
+Hambantota,1,32522,Secondary,Self-Employed,Permanent,1,0,0,0
+Monaragala,1,12954,A/L,Self-Employed,Temporary,1,1,0,0
+Puttalam,8,21787,Primary,Self-Employed,Temporary,1,1,1,1
+Vavuniya,8,44571,A/L,Employed,Permanent,1,0,1,1
+Kilinochchi,6,25332,Degree+,Self-Employed,Permanent,1,1,0,1
+Colombo,1,5078,Primary,Unemployed,Semi-Permanent,1,1,0,0
+Ratnapura,3,155759,Degree+,Employed,Permanent,1,1,1,0
+Badulla,4,22907,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Galle,3,253677,Degree+,Employed,Permanent,1,1,1,0
+Kegalle,4,7156,A/L,Not in Labour Force,Permanent,1,1,1,1
+Polonnaruwa,2,10619,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Batticaloa,5,6630,Primary,Self-Employed,Permanent,1,1,1,1
+Colombo,4,16170,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Mannar,1,4949,Primary,Not in Labour Force,Permanent,1,1,0,1
+Galle,3,25800,Primary,Self-Employed,Permanent,1,1,1,0
+Batticaloa,2,23628,Primary,Employed,Permanent,1,0,0,0
+Polonnaruwa,1,5798,Secondary,Unemployed,Semi-Permanent,1,1,1,0
+Puttalam,2,12502,A/L,Employed,Permanent,1,1,0,1
+Kegalle,5,59226,Primary,Employed,Permanent,1,1,1,0
+Colombo,7,9851,Primary,Not in Labour Force,Permanent,1,1,1,1
+Trincomalee,3,13754,Secondary,Self-Employed,Permanent,1,0,0,0
+Trincomalee,6,26622,Primary,Employed,Permanent,1,1,0,1
+Kalutara,3,29658,Primary,Employed,Semi-Permanent,1,1,1,0
+Mannar,8,16086,Primary,Employed,Permanent,1,1,0,1
+Nuwara Eliya,5,53357,Degree+,Employed,Permanent,1,1,1,0
+Kilinochchi,3,18305,A/L,Employed,Semi-Permanent,1,1,0,0
+Kalutara,8,49272,Secondary,Self-Employed,Permanent,1,1,1,0
+Matara,6,26836,A/L,Employed,Permanent,1,1,1,0
+Mullaitivu,4,14141,Secondary,Self-Employed,Permanent,1,1,1,1
+Mullaitivu,2,50425,A/L,Employed,Permanent,1,1,1,0
+Jaffna,6,45020,A/L,Not in Labour Force,Semi-Permanent,1,1,1,0
+Gampaha,1,101562,Secondary,Employed,Permanent,1,1,1,0
+Mullaitivu,5,45980,Secondary,Employed,Permanent,1,1,1,0
+Hambantota,4,13633,None,Employed,Semi-Permanent,1,1,1,0
+Kalutara,1,12388,Secondary,Self-Employed,Permanent,1,1,1,0
+Polonnaruwa,1,94500,A/L,Self-Employed,Permanent,1,1,0,0
+Matara,5,79347,Secondary,Employed,Permanent,1,1,0,0
+Ampara,4,29351,A/L,Employed,Permanent,1,1,0,0
+Gampaha,7,136328,Degree+,Employed,Temporary,1,1,0,0
+Nuwara Eliya,1,11663,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,1,100117,A/L,Self-Employed,Permanent,1,1,0,0
+Kegalle,4,35836,A/L,Employed,Permanent,1,0,1,0
+Mannar,3,182841,Degree+,Employed,Permanent,1,1,1,0
+Matale,1,103366,Degree+,Employed,Permanent,1,1,1,1
+Gampaha,2,161451,A/L,Employed,Permanent,0,1,1,0
+Ampara,4,13856,Primary,Self-Employed,Permanent,1,1,0,1
+Matale,1,57567,A/L,Employed,Semi-Permanent,1,1,0,0
+Batticaloa,5,11254,Primary,Employed,Semi-Permanent,1,1,1,0
+Mannar,6,64789,A/L,Employed,Permanent,1,1,0,0
+Kandy,2,51071,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Batticaloa,8,50491,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Kilinochchi,8,34916,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ampara,6,48449,Secondary,Employed,Semi-Permanent,1,1,0,1
+Monaragala,8,20369,Secondary,Employed,Temporary,1,1,0,0
+Nuwara Eliya,6,28141,Secondary,Self-Employed,Permanent,1,1,0,1
+Mullaitivu,1,27201,A/L,Employed,Semi-Permanent,1,1,1,0
+Kurunegala,2,63844,Degree+,Self-Employed,Permanent,1,1,1,0
+Mannar,2,51615,Degree+,Self-Employed,Permanent,1,1,1,0
+Kilinochchi,3,6173,Primary,Not in Labour Force,Permanent,1,1,0,0
+Vavuniya,6,44350,A/L,Employed,Permanent,1,1,1,1
+Polonnaruwa,2,9741,A/L,Unemployed,Permanent,1,1,1,1
+Monaragala,3,5378,Secondary,Unemployed,Permanent,1,1,0,0
+Kilinochchi,4,34920,Primary,Employed,Permanent,0,1,0,0
+Monaragala,3,30017,Secondary,Employed,Permanent,1,1,0,0
+Ampara,5,77281,Degree+,Employed,Permanent,1,1,1,0
+Batticaloa,7,11997,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,1,62926,A/L,Employed,Permanent,1,1,1,0
+Batticaloa,4,32949,Secondary,Self-Employed,Permanent,1,1,0,0
+Kegalle,7,38432,A/L,Employed,Permanent,1,1,1,0
+Kandy,7,26010,None,Not in Labour Force,Temporary,1,0,0,0
+Kilinochchi,4,6620,Secondary,Employed,Permanent,1,1,0,1
+Puttalam,5,22674,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Batticaloa,3,30878,Primary,Employed,Permanent,1,1,1,0
+Kandy,1,17309,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Polonnaruwa,3,27125,Primary,Employed,Semi-Permanent,1,1,0,0
+Vavuniya,2,59428,A/L,Employed,Permanent,1,1,0,0
+Badulla,3,20787,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Puttalam,8,21989,Secondary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,4,27377,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Mullaitivu,1,9109,None,Self-Employed,Semi-Permanent,1,1,0,0
+Kandy,3,30897,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Ampara,1,40207,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Polonnaruwa,1,28990,A/L,Self-Employed,Permanent,1,1,0,0
+Anuradhapura,2,26965,Degree+,Employed,Permanent,1,1,1,0
+Mullaitivu,2,10301,Primary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,4,7420,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,0
+Kalutara,5,97251,A/L,Employed,Permanent,1,1,0,0
+Matara,8,76438,Degree+,Employed,Temporary,1,1,0,0
+Ampara,7,119859,Degree+,Self-Employed,Permanent,1,1,1,0
+Jaffna,1,25123,Secondary,Employed,Permanent,1,0,0,0
+Kandy,5,84528,A/L,Employed,Semi-Permanent,1,1,0,0
+Kurunegala,7,137443,Primary,Employed,Permanent,1,1,0,0
+Gampaha,7,80935,Degree+,Self-Employed,Permanent,1,1,1,0
+Trincomalee,8,108158,Degree+,Employed,Permanent,1,1,0,0
+Vavuniya,4,26977,Primary,Self-Employed,Permanent,1,1,0,0
+Kandy,7,3805,Secondary,Unemployed,Permanent,1,0,1,1
+Kegalle,8,34682,Primary,Employed,Permanent,1,0,0,0
+Kilinochchi,7,26187,Secondary,Self-Employed,Permanent,1,1,1,0
+Galle,1,18271,A/L,Not in Labour Force,Temporary,1,1,1,0
+Mannar,1,13674,Secondary,Self-Employed,Temporary,1,0,1,0
+Jaffna,6,16576,Primary,Not in Labour Force,Permanent,1,1,1,1
+Galle,5,20425,Secondary,Employed,Semi-Permanent,1,1,0,1
+Vavuniya,3,54868,Degree+,Unemployed,Permanent,1,1,0,0
+Galle,8,39201,Secondary,Employed,Permanent,1,1,1,0
+Ratnapura,2,15060,Secondary,Employed,Permanent,0,1,0,1
+Trincomalee,8,16583,Primary,Employed,Temporary,1,0,1,0
+Jaffna,3,63434,Degree+,Employed,Temporary,1,1,0,0
+Jaffna,5,92960,A/L,Not in Labour Force,Permanent,1,1,1,0
+Ratnapura,2,18454,Secondary,Employed,Permanent,1,1,1,0
+Kandy,3,19441,Primary,Self-Employed,Permanent,1,1,1,0
+Anuradhapura,6,13991,Primary,Self-Employed,Permanent,1,1,0,0
+Kandy,2,28125,Primary,Self-Employed,Permanent,1,1,1,0
+Badulla,1,21666,Secondary,Employed,Permanent,1,1,1,0
+Galle,3,30802,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Badulla,8,26356,Secondary,Employed,Permanent,1,1,1,1
+Colombo,2,46900,A/L,Employed,Temporary,1,1,0,0
+Mannar,6,8145,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Ratnapura,8,31793,A/L,Employed,Permanent,1,1,0,1
+Vavuniya,7,86936,A/L,Employed,Semi-Permanent,1,1,1,0
+Jaffna,2,9022,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Batticaloa,2,14564,Secondary,Employed,Permanent,1,1,1,0
+Vavuniya,6,19265,Secondary,Self-Employed,Permanent,1,1,0,1
+Monaragala,7,19539,Primary,Employed,Temporary,1,1,1,1
+Badulla,3,13291,Secondary,Employed,Permanent,1,1,0,0
+Badulla,4,78609,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,3,117344,Degree+,Employed,Permanent,1,1,0,0
+Badulla,7,69895,Secondary,Employed,Semi-Permanent,1,1,1,0
+Hambantota,5,48889,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Hambantota,8,7858,Secondary,Self-Employed,Temporary,1,1,0,1
+Batticaloa,6,42150,A/L,Not in Labour Force,Permanent,1,1,1,1
+Jaffna,3,22322,Secondary,Employed,Permanent,1,1,1,1
+Ratnapura,2,22894,A/L,Self-Employed,Permanent,1,1,1,0
+Kegalle,6,31909,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Jaffna,1,35702,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Matara,7,65588,Secondary,Employed,Permanent,1,1,0,0
+Ratnapura,8,45038,Secondary,Self-Employed,Permanent,1,0,1,1
+Ampara,3,7589,Primary,Not in Labour Force,Permanent,1,1,0,1
+Trincomalee,6,18545,Primary,Employed,Semi-Permanent,1,0,1,0
+Matale,8,8268,None,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kandy,3,46272,A/L,Employed,Temporary,1,0,0,0
+Kurunegala,6,35541,Primary,Self-Employed,Permanent,1,1,0,0
+Ratnapura,2,15059,Primary,Not in Labour Force,Temporary,1,1,0,0
+Puttalam,1,56546,A/L,Self-Employed,Semi-Permanent,0,1,1,0
+Kandy,1,7850,Secondary,Employed,Permanent,1,1,1,1
+Galle,5,39527,Secondary,Employed,Temporary,1,1,1,0
+Jaffna,6,10239,Primary,Not in Labour Force,Permanent,1,1,1,1
+Kegalle,3,64268,Degree+,Self-Employed,Semi-Permanent,1,0,0,1
+Kurunegala,1,31816,A/L,Employed,Semi-Permanent,1,1,1,0
+Puttalam,7,17910,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kandy,1,39317,Secondary,Self-Employed,Permanent,1,1,0,0
+Jaffna,4,42369,A/L,Employed,Permanent,1,0,1,1
+Colombo,4,39619,Primary,Employed,Permanent,1,1,1,0
+Monaragala,1,9032,None,Employed,Permanent,1,1,1,0
+Kurunegala,6,34820,None,Self-Employed,Semi-Permanent,1,1,0,1
+Matale,5,48997,Secondary,Self-Employed,Semi-Permanent,1,1,0,1
+Batticaloa,1,28640,Secondary,Self-Employed,Temporary,1,0,1,0
+Trincomalee,2,7093,Secondary,Unemployed,Permanent,1,1,1,1
+Kalutara,8,13021,None,Not in Labour Force,Semi-Permanent,1,1,1,0
+Mannar,3,29414,Secondary,Self-Employed,Temporary,1,1,0,0
+Gampaha,5,63359,A/L,Employed,Semi-Permanent,1,1,1,0
+Colombo,2,62463,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,5,89025,A/L,Employed,Permanent,1,1,0,0
+Polonnaruwa,2,9592,Primary,Self-Employed,Permanent,1,1,0,1
+Trincomalee,3,20033,A/L,Self-Employed,Permanent,1,1,0,1
+Badulla,3,18555,Secondary,Employed,Permanent,1,1,1,0
+Ampara,4,3715,Primary,Not in Labour Force,Temporary,1,1,0,1
+Matale,6,21739,Primary,Employed,Permanent,1,0,0,1
+Batticaloa,2,34356,Secondary,Self-Employed,Permanent,1,0,1,0
+Kalutara,8,51798,A/L,Employed,Permanent,1,1,0,1
+Galle,4,11070,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Kilinochchi,2,51398,Secondary,Employed,Temporary,1,1,1,0
+Jaffna,4,57085,A/L,Employed,Semi-Permanent,1,1,0,0
+Hambantota,3,56962,A/L,Employed,Permanent,1,1,1,0
+Mullaitivu,5,48778,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,7,28330,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kegalle,4,70004,Primary,Self-Employed,Permanent,1,1,1,0
+Kegalle,2,26648,Secondary,Employed,Permanent,1,1,0,0
+Gampaha,2,130057,Secondary,Employed,Permanent,1,1,0,0
+Kalutara,7,41764,Degree+,Employed,Permanent,1,1,1,0
+Galle,6,12483,Secondary,Unemployed,Semi-Permanent,1,1,0,1
+Polonnaruwa,8,19758,Secondary,Self-Employed,Permanent,1,1,1,1
+Kurunegala,3,58295,Secondary,Self-Employed,Permanent,1,1,0,0
+Kalutara,2,46881,Degree+,Self-Employed,Permanent,1,1,1,0
+Jaffna,1,62473,A/L,Employed,Permanent,1,1,0,0
+Badulla,5,20057,Secondary,Employed,Permanent,1,1,1,1
+Galle,4,89928,A/L,Employed,Semi-Permanent,1,1,0,0
+Hambantota,6,9311,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Trincomalee,8,36893,Secondary,Not in Labour Force,Permanent,1,0,1,1
+Kilinochchi,7,8390,Primary,Self-Employed,Permanent,1,1,0,1
+Galle,5,16327,Secondary,Employed,Permanent,1,1,1,0
+Ratnapura,3,38873,Primary,Employed,Permanent,1,1,1,0
+Mullaitivu,6,34223,Degree+,Employed,Permanent,1,1,0,0
+Puttalam,8,28203,Secondary,Self-Employed,Semi-Permanent,1,0,1,1
+Kandy,4,58904,Degree+,Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,4,4626,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Jaffna,7,35785,Secondary,Employed,Permanent,1,1,0,0
+Galle,1,32579,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Vavuniya,7,9745,Primary,Unemployed,Semi-Permanent,1,0,1,1
+Mullaitivu,3,7011,Secondary,Unemployed,Permanent,1,1,0,0
+Kandy,6,40628,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Matara,6,15384,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Matale,2,22106,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Colombo,1,59312,A/L,Self-Employed,Permanent,1,1,0,0
+Kandy,1,19276,Primary,Self-Employed,Permanent,1,1,1,0
+Kalutara,6,9426,Primary,Not in Labour Force,Permanent,1,1,1,0
+Hambantota,6,13429,Secondary,Self-Employed,Temporary,1,1,0,1
+Matara,5,5000,Degree+,Unemployed,Permanent,1,1,0,0
+Colombo,8,38202,A/L,Not in Labour Force,Permanent,1,1,0,0
+Nuwara Eliya,5,28238,Secondary,Employed,Temporary,1,0,1,1
+Hambantota,5,56901,Secondary,Employed,Temporary,1,1,1,0
+Galle,1,16426,Primary,Self-Employed,Temporary,1,1,0,0
+Kandy,2,38833,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Vavuniya,4,10718,A/L,Unemployed,Temporary,1,1,0,1
+Trincomalee,5,53838,Secondary,Employed,Permanent,1,1,0,0
+Gampaha,2,28446,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Matale,7,30433,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Mannar,3,30497,Degree+,Employed,Permanent,1,0,0,1
+Polonnaruwa,5,18459,Primary,Self-Employed,Permanent,1,1,1,1
+Matara,7,8356,Secondary,Unemployed,Temporary,1,1,1,1
+Nuwara Eliya,4,35655,Primary,Employed,Permanent,1,1,0,0
+Matara,3,46069,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Kurunegala,3,118855,A/L,Self-Employed,Permanent,1,1,1,0
+Kalutara,4,23373,A/L,Employed,Permanent,1,1,1,1
+Badulla,5,32035,Secondary,Employed,Permanent,1,1,1,0
+Mannar,1,18118,A/L,Not in Labour Force,Permanent,1,0,1,1
+Kalutara,4,38058,Primary,Employed,Semi-Permanent,1,1,0,0
+Badulla,4,18190,Secondary,Employed,Permanent,1,1,0,1
+Nuwara Eliya,4,46933,Primary,Employed,Permanent,1,1,0,1
+Gampaha,3,65878,Degree+,Self-Employed,Permanent,1,1,0,0
+Monaragala,8,11727,Secondary,Self-Employed,Permanent,1,1,1,1
+Mannar,2,32227,A/L,Self-Employed,Permanent,1,1,1,0
+Gampaha,7,45503,A/L,Employed,Semi-Permanent,1,1,1,0
+Nuwara Eliya,1,37808,Primary,Not in Labour Force,Permanent,1,1,1,0
+Trincomalee,5,42383,Primary,Employed,Permanent,1,0,1,0
+Kalutara,5,38611,Secondary,Employed,Permanent,1,0,0,0
+Gampaha,7,30561,Secondary,Self-Employed,Permanent,1,1,0,1
+Monaragala,2,33464,Primary,Employed,Permanent,1,1,0,0
+Anuradhapura,4,12563,None,Not in Labour Force,Permanent,1,1,0,0
+Matara,8,3544,A/L,Not in Labour Force,Semi-Permanent,1,1,0,1
+Badulla,1,87168,Degree+,Employed,Temporary,1,1,0,0
+Mannar,5,11817,Secondary,Not in Labour Force,Semi-Permanent,0,1,1,0
+Kandy,7,4067,Secondary,Unemployed,Permanent,1,1,0,0
+Matale,6,11392,None,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,8,164362,A/L,Employed,Permanent,1,1,1,1
+Batticaloa,7,46865,A/L,Self-Employed,Semi-Permanent,1,1,1,1
+Kegalle,8,47228,Primary,Employed,Temporary,1,1,0,1
+Monaragala,5,13957,Primary,Unemployed,Permanent,1,1,0,0
+Ampara,4,26692,A/L,Employed,Permanent,1,1,0,0
+Jaffna,6,10245,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Kegalle,2,25852,None,Employed,Semi-Permanent,1,0,1,0
+Monaragala,1,23288,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ampara,2,11464,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Mannar,2,11088,Secondary,Not in Labour Force,Temporary,1,0,0,0
+Trincomalee,7,58214,A/L,Self-Employed,Permanent,1,1,1,1
+Ampara,8,16738,A/L,Not in Labour Force,Temporary,1,0,1,1
+Mannar,1,17394,Secondary,Employed,Temporary,1,1,0,0
+Matara,1,50812,Degree+,Self-Employed,Semi-Permanent,1,1,1,1
+Anuradhapura,5,27279,Secondary,Self-Employed,Permanent,1,1,0,0
+Kalutara,5,16486,A/L,Employed,Permanent,1,1,1,0
+Ampara,1,24000,Secondary,Self-Employed,Permanent,1,1,0,0
+Vavuniya,6,15885,A/L,Self-Employed,Permanent,1,1,1,1
+Monaragala,3,66871,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Puttalam,5,7771,Primary,Self-Employed,Permanent,1,1,1,1
+Matara,3,106683,Degree+,Self-Employed,Permanent,1,1,0,0
+Badulla,7,32455,A/L,Employed,Semi-Permanent,1,1,1,0
+Matale,6,32594,A/L,Employed,Permanent,0,1,0,0
+Anuradhapura,1,23053,Primary,Self-Employed,Permanent,1,1,0,0
+Matara,6,29028,A/L,Employed,Permanent,1,1,1,1
+Ratnapura,5,51924,A/L,Employed,Permanent,1,1,0,1
+Mannar,2,17975,Secondary,Employed,Permanent,1,1,1,0
+Colombo,7,47845,Degree+,Self-Employed,Semi-Permanent,1,1,1,0
+Kegalle,1,22231,None,Employed,Permanent,1,1,1,0
+Polonnaruwa,4,10270,Primary,Self-Employed,Temporary,1,1,0,0
+Anuradhapura,7,12925,Secondary,Self-Employed,Permanent,1,1,1,0
+Nuwara Eliya,8,28323,Secondary,Employed,Permanent,1,1,1,1
+Badulla,3,7289,Secondary,Unemployed,Permanent,1,1,0,1
+Kurunegala,6,16475,None,Self-Employed,Permanent,1,1,0,0
+Matara,1,70727,Degree+,Self-Employed,Permanent,0,1,1,0
+Galle,7,15786,None,Self-Employed,Permanent,1,1,0,1
+Colombo,6,40421,Primary,Employed,Permanent,1,1,0,0
+Polonnaruwa,1,15400,None,Self-Employed,Permanent,1,1,1,0
+Ampara,5,9409,Secondary,Employed,Permanent,1,1,0,0
+Mannar,7,8143,Degree+,Not in Labour Force,Permanent,1,0,1,0
+Nuwara Eliya,5,27158,A/L,Unemployed,Semi-Permanent,1,1,0,0
+Anuradhapura,7,38641,A/L,Self-Employed,Temporary,1,1,1,0
+Gampaha,5,34681,None,Employed,Permanent,1,1,0,1
+Mullaitivu,8,19832,Secondary,Employed,Permanent,1,0,1,0
+Kandy,6,34511,Secondary,Employed,Temporary,1,1,0,0
+Colombo,4,25453,Secondary,Self-Employed,Permanent,1,1,1,0
+Monaragala,7,83047,Primary,Employed,Temporary,1,1,1,0
+Kurunegala,8,48531,A/L,Self-Employed,Permanent,1,1,1,0
+Vavuniya,7,22130,Secondary,Employed,Semi-Permanent,1,1,0,1
+Gampaha,5,8493,A/L,Not in Labour Force,Permanent,1,1,1,1
+Hambantota,1,108242,Secondary,Employed,Temporary,1,1,1,0
+Polonnaruwa,7,9219,Primary,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,8,25540,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kegalle,5,33988,Primary,Self-Employed,Permanent,1,1,1,0
+Hambantota,2,29270,A/L,Self-Employed,Permanent,1,1,0,0
+Colombo,5,60018,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kilinochchi,6,10614,Primary,Self-Employed,Permanent,1,0,1,1
+Kalutara,4,41373,Degree+,Employed,Temporary,1,1,0,0
+Anuradhapura,2,66606,Secondary,Employed,Permanent,1,1,0,0
+Monaragala,6,14333,Primary,Self-Employed,Semi-Permanent,1,0,1,1
+Kandy,6,40646,Secondary,Self-Employed,Permanent,1,1,1,0
+Kurunegala,6,38105,Secondary,Self-Employed,Temporary,1,1,1,0
+Monaragala,1,55465,A/L,Employed,Temporary,1,1,0,0
+Nuwara Eliya,6,13427,A/L,Employed,Permanent,1,0,1,1
+Kalutara,1,52758,Degree+,Employed,Semi-Permanent,0,1,0,0
+Badulla,6,24391,Secondary,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,3,15876,Secondary,Employed,Permanent,1,1,1,0
+Batticaloa,8,52087,A/L,Employed,Permanent,1,0,1,0
+Badulla,2,42282,Primary,Employed,Permanent,1,1,0,0
+Matale,3,18070,Secondary,Unemployed,Semi-Permanent,1,0,0,0
+Anuradhapura,6,27020,Secondary,Employed,Permanent,1,1,1,0
+Jaffna,2,26047,Primary,Self-Employed,Permanent,1,1,0,0
+Mannar,2,36439,Secondary,Employed,Permanent,1,1,1,0
+Batticaloa,7,24356,A/L,Not in Labour Force,Permanent,1,1,0,1
+Trincomalee,4,22214,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Jaffna,3,78211,Primary,Employed,Temporary,1,0,1,0
+Nuwara Eliya,4,24820,Primary,Self-Employed,Permanent,1,1,0,0
+Kurunegala,2,63288,Secondary,Employed,Permanent,1,0,0,0
+Vavuniya,1,73267,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,2,36145,Primary,Employed,Permanent,1,1,0,0
+Ratnapura,4,9881,A/L,Not in Labour Force,Permanent,1,1,1,0
+Jaffna,3,24135,Primary,Employed,Permanent,1,1,0,0
+Mullaitivu,6,9062,Secondary,Employed,Permanent,1,1,1,0
+Nuwara Eliya,7,26087,Secondary,Self-Employed,Permanent,1,1,0,1
+Kalutara,7,47403,A/L,Employed,Semi-Permanent,1,1,1,1
+Ampara,7,8931,Primary,Not in Labour Force,Permanent,1,1,1,1
+Galle,6,62821,Secondary,Self-Employed,Semi-Permanent,1,1,1,1
+Anuradhapura,7,14686,Primary,Self-Employed,Permanent,1,0,1,1
+Mullaitivu,3,29369,A/L,Employed,Permanent,1,1,1,0
+Hambantota,6,19576,A/L,Not in Labour Force,Semi-Permanent,1,1,1,0
+Batticaloa,7,5562,Primary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,6,41606,A/L,Employed,Permanent,1,1,1,0
+Kalutara,4,8433,Secondary,Employed,Permanent,1,1,0,1
+Gampaha,8,19321,Primary,Employed,Permanent,1,0,0,1
+Gampaha,8,27299,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kalutara,3,34309,Primary,Employed,Permanent,1,1,0,0
+Kurunegala,5,29176,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,1,35012,A/L,Employed,Permanent,1,1,0,0
+Anuradhapura,7,12163,Primary,Employed,Permanent,1,1,1,1
+Kurunegala,1,29736,Secondary,Self-Employed,Temporary,1,1,0,0
+Jaffna,6,126841,A/L,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kegalle,1,175867,Degree+,Self-Employed,Permanent,1,0,1,0
+Gampaha,3,10119,Secondary,Unemployed,Permanent,1,1,1,1
+Kegalle,3,63964,Degree+,Self-Employed,Permanent,1,1,1,0
+Badulla,2,16463,Secondary,Employed,Semi-Permanent,1,1,0,0
+Colombo,8,24781,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kandy,7,51809,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,2,7421,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Colombo,1,28737,Secondary,Not in Labour Force,Semi-Permanent,1,0,0,0
+Mullaitivu,5,62587,Secondary,Employed,Permanent,1,1,0,0
+Ampara,2,53629,A/L,Employed,Permanent,1,1,0,0
+Badulla,2,44098,A/L,Employed,Permanent,1,1,1,0
+Mullaitivu,3,3709,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Anuradhapura,5,21611,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,0
+Kalutara,6,4717,Secondary,Unemployed,Permanent,1,0,1,0
+Kalutara,1,29164,Secondary,Employed,Permanent,1,0,1,0
+Hambantota,2,34359,Primary,Self-Employed,Temporary,1,1,0,0
+Nuwara Eliya,5,52812,A/L,Self-Employed,Permanent,1,1,0,0
+Kegalle,8,26351,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,7,19890,Secondary,Self-Employed,Temporary,1,1,1,0
+Polonnaruwa,5,16041,Primary,Employed,Semi-Permanent,1,1,1,0
+Gampaha,8,13380,Primary,Employed,Permanent,1,0,0,1
+Matara,1,19850,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Polonnaruwa,5,3311,Secondary,Unemployed,Permanent,1,0,1,1
+Gampaha,8,41362,Primary,Employed,Permanent,1,0,1,0
+Kandy,5,37731,Secondary,Self-Employed,Temporary,1,0,1,0
+Kegalle,5,48800,Secondary,Employed,Permanent,1,1,1,1
+Batticaloa,7,6759,None,Self-Employed,Semi-Permanent,1,1,1,1
+Kandy,8,4361,Secondary,Unemployed,Permanent,1,1,1,1
+Vavuniya,8,7875,Secondary,Unemployed,Permanent,1,1,0,0
+Mannar,2,24153,Secondary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,1,27925,Secondary,Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,7,20512,Secondary,Employed,Permanent,1,1,0,0
+Anuradhapura,5,154072,Degree+,Self-Employed,Permanent,1,1,0,0
+Kurunegala,5,46142,Secondary,Employed,Permanent,1,1,1,1
+Nuwara Eliya,2,19902,Secondary,Unemployed,Permanent,1,0,0,0
+Kilinochchi,1,39190,Primary,Employed,Permanent,1,1,1,0
+Gampaha,3,108980,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,7,19852,A/L,Employed,Permanent,1,1,0,0
+Puttalam,2,14152,Primary,Not in Labour Force,Permanent,1,1,0,0
+Puttalam,1,36727,A/L,Employed,Permanent,1,1,1,0
+Matale,7,4952,None,Self-Employed,Permanent,1,1,0,1
+Puttalam,5,83404,Secondary,Employed,Permanent,1,0,0,0
+Gampaha,1,46037,A/L,Employed,Permanent,1,1,1,0
+Jaffna,1,16582,Secondary,Self-Employed,Permanent,1,1,1,0
+Kegalle,6,22654,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Gampaha,1,14189,Primary,Self-Employed,Permanent,1,1,0,0
+Kilinochchi,3,10059,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kurunegala,1,21899,Primary,Employed,Permanent,1,1,0,0
+Ratnapura,3,124092,A/L,Employed,Semi-Permanent,1,0,1,0
+Batticaloa,5,5624,Primary,Not in Labour Force,Semi-Permanent,1,1,1,1
+Hambantota,3,125482,A/L,Employed,Semi-Permanent,1,1,0,0
+Monaragala,7,37468,Secondary,Self-Employed,Permanent,1,1,0,1
+Puttalam,5,15090,A/L,Unemployed,Permanent,1,1,1,1
+Hambantota,5,51883,Secondary,Employed,Temporary,1,1,1,0
+Kalutara,3,62976,Degree+,Self-Employed,Semi-Permanent,1,1,0,0
+Polonnaruwa,8,52792,Primary,Employed,Permanent,1,1,1,0
+Hambantota,2,32578,Primary,Employed,Semi-Permanent,1,1,1,0
+Mullaitivu,4,8988,Secondary,Employed,Semi-Permanent,1,1,0,1
+Puttalam,8,7105,Primary,Unemployed,Permanent,1,1,1,0
+Galle,1,41014,Primary,Employed,Permanent,1,1,1,0
+Ampara,6,43969,Degree+,Self-Employed,Permanent,1,1,1,1
+Ampara,4,28204,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Colombo,1,23130,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Kandy,8,26059,Degree+,Self-Employed,Permanent,1,1,0,0
+Kandy,8,11746,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Galle,1,14555,Secondary,Employed,Temporary,1,1,1,0
+Matara,5,60764,A/L,Self-Employed,Permanent,1,1,1,0
+Trincomalee,1,8443,A/L,Self-Employed,Permanent,1,1,1,0
+Matale,6,18015,Degree+,Not in Labour Force,Semi-Permanent,1,0,0,0
+Galle,8,9634,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Anuradhapura,1,16310,A/L,Not in Labour Force,Semi-Permanent,1,1,0,0
+Anuradhapura,3,3171,Primary,Not in Labour Force,Permanent,1,0,1,0
+Kandy,4,26561,Primary,Self-Employed,Permanent,1,0,1,0
+Nuwara Eliya,3,4736,None,Self-Employed,Permanent,1,1,1,0
+Galle,6,60179,Degree+,Not in Labour Force,Temporary,1,1,0,1
+Kurunegala,1,34450,A/L,Employed,Permanent,1,1,0,0
+Matale,7,17762,A/L,Not in Labour Force,Temporary,1,1,0,0
+Anuradhapura,6,33194,Secondary,Employed,Permanent,1,1,1,0
+Kalutara,5,36160,Secondary,Self-Employed,Temporary,1,0,0,0
+Galle,3,21833,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Badulla,3,9555,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Mullaitivu,2,29981,Secondary,Employed,Permanent,1,1,0,0
+Galle,1,56489,A/L,Self-Employed,Permanent,0,1,1,0
+Matale,5,16980,Secondary,Self-Employed,Permanent,1,1,1,0
+Badulla,7,26790,Primary,Employed,Permanent,1,1,0,1
+Matale,3,8240,None,Unemployed,Permanent,1,1,0,0
+Monaragala,3,24072,Primary,Self-Employed,Permanent,1,1,1,1
+Gampaha,5,57186,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Polonnaruwa,6,77302,Degree+,Employed,Permanent,1,0,0,0
+Badulla,6,14081,Secondary,Self-Employed,Permanent,1,1,1,1
+Nuwara Eliya,1,17515,A/L,Self-Employed,Semi-Permanent,1,0,1,0
+Batticaloa,8,34847,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,2,61379,Secondary,Employed,Temporary,0,1,1,0
+Jaffna,3,58157,Primary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Monaragala,8,56813,A/L,Self-Employed,Permanent,1,1,0,1
+Ratnapura,8,18136,A/L,Self-Employed,Permanent,1,1,0,1
+Galle,2,16170,Primary,Employed,Permanent,0,1,0,0
+Matale,8,126541,Secondary,Employed,Permanent,1,1,1,0
+Colombo,8,35253,Secondary,Employed,Permanent,1,1,0,0
+Vavuniya,6,31387,Secondary,Employed,Permanent,1,1,0,1
+Polonnaruwa,6,32655,Degree+,Self-Employed,Permanent,1,1,1,0
+Kurunegala,4,76161,Secondary,Self-Employed,Permanent,1,1,0,0
+Vavuniya,7,34321,Secondary,Self-Employed,Permanent,1,0,0,1
+Polonnaruwa,1,15332,Primary,Employed,Permanent,1,1,0,0
+Polonnaruwa,8,11202,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Kurunegala,4,30077,Primary,Employed,Permanent,1,1,1,0
+Matale,7,16557,None,Employed,Permanent,1,1,1,0
+Vavuniya,4,29316,A/L,Not in Labour Force,Permanent,1,1,0,0
+Kandy,4,57884,A/L,Self-Employed,Permanent,1,1,0,0
+Trincomalee,1,16051,Primary,Self-Employed,Permanent,1,1,0,0
+Kalutara,1,37861,A/L,Employed,Permanent,1,1,1,0
+Trincomalee,5,8545,Primary,Not in Labour Force,Permanent,1,1,1,0
+Kilinochchi,2,15658,Secondary,Self-Employed,Permanent,1,1,1,1
+Polonnaruwa,2,5642,Primary,Unemployed,Permanent,1,1,0,1
+Anuradhapura,5,33448,Secondary,Employed,Permanent,1,1,1,1
+Monaragala,5,6568,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Polonnaruwa,6,12724,Secondary,Unemployed,Permanent,1,1,1,1
+Kandy,7,11922,Secondary,Not in Labour Force,Semi-Permanent,1,0,1,1
+Gampaha,4,47333,Degree+,Employed,Semi-Permanent,1,1,1,1
+Anuradhapura,8,18774,Primary,Employed,Permanent,1,1,0,0
+Ampara,5,25399,Primary,Employed,Permanent,1,1,0,1
+Kurunegala,3,26291,Primary,Employed,Permanent,1,1,0,0
+Matara,2,18713,Secondary,Not in Labour Force,Semi-Permanent,1,0,0,0
+Kalutara,5,44973,Primary,Employed,Permanent,1,1,1,0
+Hambantota,3,101449,A/L,Employed,Temporary,1,1,1,0
+Anuradhapura,3,39307,Secondary,Employed,Semi-Permanent,1,0,0,0
+Nuwara Eliya,3,12846,Secondary,Employed,Semi-Permanent,1,0,0,0
+Jaffna,6,31889,Secondary,Employed,Permanent,1,1,1,0
+Polonnaruwa,6,3339,Primary,Unemployed,Permanent,1,1,0,0
+Jaffna,8,60513,Primary,Self-Employed,Permanent,1,1,1,1
+Vavuniya,8,100517,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,3,47638,Secondary,Employed,Permanent,1,0,1,0
+Hambantota,7,38804,Primary,Employed,Semi-Permanent,1,1,0,0
+Trincomalee,6,26241,Primary,Employed,Permanent,1,1,1,1
+Ratnapura,4,65138,Degree+,Self-Employed,Permanent,1,1,1,0
+Hambantota,3,5291,None,Self-Employed,Permanent,1,1,1,0
+Hambantota,4,36963,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Colombo,4,27567,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Gampaha,3,46433,Secondary,Employed,Permanent,1,1,1,0
+Ampara,2,8829,Primary,Not in Labour Force,Permanent,1,1,1,1
+Colombo,7,22562,Primary,Unemployed,Permanent,1,0,0,0
+Jaffna,3,37891,A/L,Not in Labour Force,Permanent,0,1,1,0
+Kurunegala,8,42386,Secondary,Employed,Permanent,1,1,1,0
+Matara,3,17326,A/L,Not in Labour Force,Temporary,1,1,1,0
+Polonnaruwa,6,47650,Degree+,Unemployed,Permanent,1,1,0,0
+Kilinochchi,3,14980,A/L,Not in Labour Force,Permanent,1,1,0,1
+Monaragala,2,23077,Primary,Employed,Permanent,1,1,1,0
+Gampaha,6,23466,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Matara,8,15957,A/L,Not in Labour Force,Permanent,1,1,0,1
+Badulla,1,17668,Primary,Self-Employed,Permanent,1,1,0,0
+Matara,1,6266,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Trincomalee,4,7432,A/L,Not in Labour Force,Permanent,1,0,1,0
+Batticaloa,7,35475,Secondary,Employed,Semi-Permanent,1,1,0,1
+Trincomalee,4,137717,Degree+,Self-Employed,Permanent,1,0,0,1
+Monaragala,2,38846,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Ratnapura,5,5939,Primary,Not in Labour Force,Permanent,1,1,1,0
+Vavuniya,8,25670,Degree+,Employed,Permanent,1,1,1,1
+Puttalam,7,45354,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Matale,8,19121,Secondary,Self-Employed,Permanent,1,1,0,0
+Mannar,1,10256,Secondary,Unemployed,Permanent,1,1,1,0
+Colombo,4,29550,Primary,Self-Employed,Permanent,1,1,1,0
+Monaragala,8,14999,Secondary,Not in Labour Force,Permanent,1,1,1,1
+Matale,1,9597,Primary,Not in Labour Force,Permanent,1,1,0,0
+Matara,2,43886,Secondary,Employed,Temporary,1,1,0,0
+Vavuniya,2,28395,Secondary,Employed,Temporary,1,1,0,0
+Matara,5,33338,A/L,Employed,Permanent,1,1,0,0
+Kegalle,8,27379,A/L,Employed,Permanent,1,1,1,0
+Monaragala,5,3767,Primary,Self-Employed,Permanent,1,1,0,0
+Kilinochchi,6,9772,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Colombo,7,41568,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Vavuniya,8,33091,Primary,Employed,Permanent,1,1,0,1
+Puttalam,2,54554,A/L,Employed,Permanent,1,1,1,0
+Ratnapura,4,23566,A/L,Self-Employed,Permanent,1,1,0,0
+Kalutara,1,39771,Primary,Self-Employed,Permanent,0,1,0,0
+Ratnapura,3,29208,Secondary,Employed,Permanent,1,0,0,0
+Trincomalee,5,24198,Primary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Matale,3,7458,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Anuradhapura,8,14782,Primary,Employed,Permanent,1,1,1,1
+Polonnaruwa,4,17474,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Matara,5,20057,A/L,Employed,Permanent,1,1,1,0
+Mullaitivu,3,11590,Secondary,Self-Employed,Permanent,1,1,0,0
+Kandy,7,31681,Secondary,Self-Employed,Permanent,1,1,1,1
+Kilinochchi,4,34109,Degree+,Employed,Temporary,1,1,1,0
+Anuradhapura,1,3000,Secondary,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,7,31964,Primary,Self-Employed,Permanent,1,1,0,0
+Puttalam,4,10312,Secondary,Self-Employed,Permanent,1,1,0,0
+Galle,6,72982,A/L,Employed,Temporary,1,1,1,0
+Puttalam,5,34633,Secondary,Employed,Semi-Permanent,1,1,0,0
+Puttalam,2,169525,A/L,Employed,Semi-Permanent,1,1,1,1
+Kilinochchi,1,55482,A/L,Self-Employed,Permanent,1,1,1,0
+Matale,8,27794,A/L,Self-Employed,Temporary,1,1,1,1
+Matale,7,42324,Degree+,Employed,Permanent,0,1,0,0
+Badulla,7,42586,Primary,Self-Employed,Permanent,1,1,1,0
+Matara,3,11984,Secondary,Self-Employed,Semi-Permanent,1,1,1,0
+Jaffna,5,49029,A/L,Self-Employed,Temporary,1,1,1,0
+Nuwara Eliya,8,26317,A/L,Self-Employed,Permanent,1,1,1,1
+Batticaloa,2,9753,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Ampara,4,22627,Primary,Self-Employed,Permanent,1,1,0,0
+Trincomalee,2,42154,A/L,Self-Employed,Permanent,1,1,1,0
+Matara,5,64221,A/L,Employed,Permanent,1,1,1,0
+Matara,5,26526,Primary,Employed,Temporary,1,1,1,1
+Kegalle,6,44792,Secondary,Employed,Semi-Permanent,1,1,0,0
+Hambantota,6,20433,Primary,Self-Employed,Semi-Permanent,1,1,1,1
+Gampaha,2,26404,Secondary,Employed,Semi-Permanent,1,1,1,0
+Batticaloa,4,14415,None,Employed,Permanent,1,1,1,0
+Kurunegala,2,5819,Secondary,Unemployed,Semi-Permanent,1,1,1,1
+Kalutara,5,23465,Secondary,Employed,Permanent,1,1,1,0
+Trincomalee,5,26357,Secondary,Employed,Permanent,1,1,1,1
+Kandy,3,46568,A/L,Employed,Permanent,1,1,1,0
+Kandy,6,12774,A/L,Unemployed,Permanent,1,1,1,0
+Mullaitivu,8,29603,Primary,Employed,Semi-Permanent,1,1,0,1
+Hambantota,8,14325,Primary,Self-Employed,Temporary,1,1,1,0
+Hambantota,8,43483,A/L,Self-Employed,Permanent,1,1,1,0
+Kegalle,3,21829,Primary,Self-Employed,Semi-Permanent,1,1,0,1
+Monaragala,1,31254,Degree+,Self-Employed,Permanent,1,0,0,0
+Kurunegala,8,13072,A/L,Unemployed,Semi-Permanent,1,1,1,1
+Jaffna,5,68400,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,3,77981,Degree+,Employed,Permanent,1,1,1,0
+Kandy,2,28656,Primary,Employed,Permanent,1,1,0,0
+Mannar,6,18266,Secondary,Employed,Permanent,1,1,0,0
+Matara,6,113606,Secondary,Employed,Permanent,1,1,1,1
+Gampaha,4,26580,Secondary,Employed,Temporary,1,1,1,1
+Badulla,2,18157,Degree+,Self-Employed,Permanent,1,1,1,0
+Vavuniya,4,29814,Primary,Self-Employed,Temporary,1,1,0,0
+Polonnaruwa,3,32542,Secondary,Employed,Semi-Permanent,1,1,0,0
+Ampara,7,21800,Secondary,Self-Employed,Permanent,1,1,0,1
+Gampaha,8,39580,A/L,Employed,Permanent,1,1,1,0
+Kilinochchi,1,80380,Secondary,Employed,Semi-Permanent,1,1,1,0
+Jaffna,2,38635,Secondary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,2,56001,A/L,Employed,Semi-Permanent,1,1,1,0
+Trincomalee,2,24887,Primary,Employed,Permanent,1,1,1,0
+Matara,4,57393,A/L,Employed,Permanent,1,0,1,0
+Kurunegala,3,34460,Secondary,Not in Labour Force,Temporary,1,1,0,0
+Monaragala,2,27117,A/L,Self-Employed,Permanent,1,1,0,1
+Hambantota,7,19345,A/L,Employed,Permanent,1,1,0,0
+Kegalle,2,17117,Primary,Not in Labour Force,Permanent,1,0,1,0
+Matara,6,39139,Secondary,Self-Employed,Semi-Permanent,1,1,0,0
+Mullaitivu,8,30377,A/L,Self-Employed,Semi-Permanent,1,1,0,1
+Kegalle,1,11560,Secondary,Unemployed,Permanent,1,0,1,0
+Kurunegala,8,57214,Degree+,Employed,Permanent,1,1,1,1
+Badulla,6,30003,Secondary,Employed,Permanent,0,1,1,0
+Anuradhapura,6,17851,Primary,Self-Employed,Permanent,1,0,0,1
+Anuradhapura,1,19354,Secondary,Self-Employed,Permanent,1,1,1,0
+Polonnaruwa,7,118599,Degree+,Self-Employed,Temporary,1,1,1,0
+Mannar,3,9960,Secondary,Self-Employed,Permanent,1,1,1,0
+Puttalam,6,81747,A/L,Not in Labour Force,Permanent,1,1,0,0
+Mullaitivu,3,24098,A/L,Not in Labour Force,Semi-Permanent,1,1,1,1
+Trincomalee,6,4623,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Ratnapura,5,4799,Primary,Unemployed,Permanent,1,0,1,1
+Polonnaruwa,1,18380,A/L,Not in Labour Force,Permanent,1,1,1,0
+Kalutara,6,47412,Secondary,Employed,Permanent,1,1,1,0
+Monaragala,5,20892,A/L,Employed,Temporary,0,1,1,1
+Galle,8,31096,Secondary,Self-Employed,Permanent,1,1,0,1
+Trincomalee,4,12494,Secondary,Not in Labour Force,Permanent,1,1,0,0
+Mannar,5,20902,A/L,Self-Employed,Permanent,1,0,0,1
+Hambantota,2,16309,Secondary,Self-Employed,Temporary,1,1,1,1
+Batticaloa,6,49915,Secondary,Employed,Permanent,1,1,0,0
+Kurunegala,5,12912,Secondary,Employed,Permanent,1,1,1,1
+Polonnaruwa,3,38699,Secondary,Self-Employed,Temporary,1,1,1,0
+Vavuniya,4,49224,Secondary,Employed,Permanent,1,1,0,0
+Polonnaruwa,7,42809,A/L,Employed,Semi-Permanent,1,1,0,0
+Matara,6,35975,Secondary,Employed,Permanent,0,1,0,0
+Mullaitivu,2,49050,Secondary,Employed,Semi-Permanent,1,0,0,0
+Matara,7,26646,A/L,Self-Employed,Permanent,1,1,0,1
+Mullaitivu,5,17009,Secondary,Employed,Permanent,1,1,0,1
+Galle,7,22659,Secondary,Self-Employed,Semi-Permanent,1,0,0,0
+Monaragala,7,108730,Degree+,Employed,Permanent,1,1,0,0
+Mannar,4,21196,A/L,Unemployed,Permanent,1,1,1,0
+Kilinochchi,8,11315,Secondary,Employed,Permanent,1,0,1,0
+Badulla,7,45165,Secondary,Self-Employed,Permanent,1,1,0,0
+Badulla,7,20181,None,Self-Employed,Temporary,1,1,1,1
+Kilinochchi,6,66413,Secondary,Employed,Permanent,1,1,1,0
+Kegalle,8,18302,Secondary,Not in Labour Force,Temporary,1,1,1,0
+Badulla,4,24047,Secondary,Self-Employed,Permanent,1,1,1,0
+Vavuniya,2,60644,Secondary,Employed,Permanent,1,1,0,0
+Kurunegala,5,38045,Primary,Employed,Permanent,1,1,0,0
+Gampaha,4,43991,Primary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Polonnaruwa,4,30984,Degree+,Unemployed,Semi-Permanent,1,1,0,0
+Batticaloa,1,31537,Secondary,Employed,Permanent,1,1,0,0
+Anuradhapura,4,16373,Secondary,Employed,Temporary,0,1,1,0
+Kurunegala,8,4413,Primary,Unemployed,Permanent,1,1,0,1
+Batticaloa,1,5063,None,Self-Employed,Permanent,1,1,1,1
+Puttalam,5,10456,A/L,Unemployed,Temporary,1,1,1,0
+Monaragala,7,47095,Secondary,Employed,Semi-Permanent,1,1,1,1
+Ratnapura,6,26089,Secondary,Self-Employed,Temporary,1,1,0,0
+Mannar,6,36040,Primary,Employed,Permanent,1,1,1,1
+Vavuniya,5,52295,A/L,Employed,Permanent,1,0,0,0
+Badulla,5,13572,Primary,Self-Employed,Permanent,1,1,0,0
+Kilinochchi,8,8037,Primary,Not in Labour Force,Permanent,1,1,1,0
+Matale,3,42807,Secondary,Employed,Semi-Permanent,1,1,1,0
+Colombo,7,36321,Secondary,Self-Employed,Permanent,1,1,1,1
+Ratnapura,5,20034,Primary,Self-Employed,Semi-Permanent,1,1,1,0
+Kalutara,4,19687,Secondary,Self-Employed,Permanent,1,1,0,1
+Badulla,8,13331,A/L,Not in Labour Force,Permanent,1,1,0,1
+Puttalam,6,46125,A/L,Unemployed,Semi-Permanent,1,1,0,1
+Monaragala,2,56464,Secondary,Employed,Permanent,1,1,1,1
+Galle,8,4409,Primary,Not in Labour Force,Semi-Permanent,1,0,0,1
+Mannar,6,3000,Secondary,Unemployed,Permanent,1,1,0,1
+Batticaloa,1,25089,Degree+,Not in Labour Force,Semi-Permanent,1,1,0,0
+Kegalle,8,49659,Secondary,Self-Employed,Permanent,1,0,0,0
+Matale,6,13770,A/L,Not in Labour Force,Permanent,1,1,0,1
+Batticaloa,3,26546,None,Employed,Semi-Permanent,1,1,1,0
+Matara,8,36133,Secondary,Employed,Semi-Permanent,1,0,0,0
+Jaffna,8,7080,None,Not in Labour Force,Permanent,1,1,0,1
+Ampara,7,49389,Secondary,Employed,Permanent,1,0,1,0
+Matara,5,50675,Degree+,Employed,Permanent,1,1,1,0
+Colombo,7,16878,Degree+,Unemployed,Permanent,1,1,1,0
+Mannar,8,17372,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,1
+Matale,5,31646,Secondary,Employed,Semi-Permanent,1,1,1,0
+Kalutara,6,98168,Degree+,Not in Labour Force,Permanent,1,1,1,0
+Colombo,2,70925,A/L,Self-Employed,Permanent,1,1,0,0
+Kandy,2,30398,Primary,Self-Employed,Semi-Permanent,1,1,0,0
+Matara,8,14101,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Kalutara,3,44341,Primary,Employed,Permanent,1,1,1,0
+Jaffna,1,30882,Secondary,Employed,Permanent,1,1,1,0
+Gampaha,6,46461,Secondary,Employed,Permanent,1,1,1,0
+Kilinochchi,5,12574,Secondary,Self-Employed,Permanent,1,1,1,0
+Kegalle,8,54204,Secondary,Self-Employed,Semi-Permanent,1,0,1,0
+Jaffna,6,7807,Primary,Unemployed,Permanent,1,1,0,1
+Polonnaruwa,8,28635,Secondary,Unemployed,Permanent,1,1,0,0
+Mullaitivu,3,119614,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Galle,4,20254,A/L,Unemployed,Permanent,1,1,1,0
+Gampaha,4,40864,Secondary,Employed,Permanent,1,1,0,0
+Hambantota,3,37548,Degree+,Employed,Permanent,1,1,1,0
+Ampara,5,44996,Degree+,Not in Labour Force,Permanent,1,0,1,1
+Vavuniya,7,24225,Primary,Employed,Temporary,1,1,0,1
+Hambantota,3,22869,None,Employed,Semi-Permanent,1,0,0,1
+Anuradhapura,8,109087,A/L,Self-Employed,Permanent,1,1,1,0
+Kandy,5,30506,A/L,Employed,Semi-Permanent,1,1,0,0
+Badulla,2,14182,Degree+,Not in Labour Force,Permanent,1,1,0,1
+Jaffna,3,45529,A/L,Employed,Temporary,1,1,0,0
+Badulla,5,48502,Secondary,Employed,Permanent,1,1,1,0
+Mannar,3,38907,Secondary,Employed,Permanent,1,1,0,0
+Trincomalee,3,7850,None,Self-Employed,Permanent,1,0,1,1
+Mullaitivu,7,26896,Primary,Employed,Permanent,1,1,0,1
+Mullaitivu,7,9891,Secondary,Self-Employed,Permanent,1,1,0,1
+Kegalle,8,8787,Secondary,Not in Labour Force,Permanent,1,1,1,0
+Gampaha,5,15248,Secondary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Polonnaruwa,5,35017,A/L,Employed,Permanent,1,1,1,1
+Kegalle,1,49551,Secondary,Self-Employed,Temporary,1,1,1,0
+Anuradhapura,3,32773,Secondary,Self-Employed,Permanent,1,1,1,0
+Kilinochchi,4,21997,Primary,Not in Labour Force,Semi-Permanent,1,1,0,0
+Ampara,3,11271,Secondary,Not in Labour Force,Temporary,1,0,1,0
+Puttalam,3,44223,A/L,Employed,Semi-Permanent,1,1,0,0
+Monaragala,5,65164,A/L,Self-Employed,Semi-Permanent,1,1,0,0
+Nuwara Eliya,3,46216,Degree+,Employed,Semi-Permanent,1,1,0,1
+Ratnapura,6,76896,Secondary,Employed,Permanent,1,1,1,0
+Puttalam,3,47021,Secondary,Employed,Permanent,1,1,0,0
+Matale,6,6550,Secondary,Self-Employed,Permanent,1,1,1,1
+Kandy,7,60360,Secondary,Self-Employed,Permanent,1,1,0,0
+Batticaloa,4,69627,A/L,Employed,Permanent,1,1,0,0
+Kandy,8,73778,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Anuradhapura,5,14731,A/L,Employed,Permanent,1,1,0,0
+Jaffna,3,14686,Primary,Self-Employed,Permanent,1,0,1,0
+Ratnapura,6,30855,A/L,Employed,Permanent,1,1,1,0
+Badulla,6,12522,Primary,Employed,Temporary,1,1,1,1
+Kalutara,7,149212,A/L,Employed,Permanent,1,1,0,0
+Matale,6,32021,Secondary,Employed,Permanent,1,0,0,1
+Nuwara Eliya,8,19895,Secondary,Self-Employed,Permanent,1,1,0,0
+Polonnaruwa,2,48551,Secondary,Employed,Temporary,1,1,0,0
+Badulla,1,69498,Degree+,Self-Employed,Temporary,1,1,1,0
+Matara,8,3000,None,Employed,Semi-Permanent,1,1,0,1
+Galle,4,20698,Secondary,Self-Employed,Semi-Permanent,1,0,1,1
+Polonnaruwa,8,5227,A/L,Unemployed,Permanent,1,0,0,1
+Jaffna,7,47652,Secondary,Employed,Temporary,1,0,0,0
+Nuwara Eliya,7,11970,Primary,Self-Employed,Permanent,1,0,1,1
+Mullaitivu,8,24630,Secondary,Employed,Permanent,1,0,1,1
+Kandy,3,8556,Secondary,Self-Employed,Permanent,1,1,1,1
+Kegalle,2,57896,Degree+,Employed,Permanent,1,1,0,0
+Vavuniya,3,69485,A/L,Self-Employed,Semi-Permanent,1,1,1,1
+Anuradhapura,3,64294,Secondary,Self-Employed,Permanent,1,0,1,0
+Trincomalee,8,41365,Degree+,Not in Labour Force,Temporary,1,1,0,1
+Monaragala,5,10103,Secondary,Self-Employed,Permanent,1,1,1,0
+Galle,5,45461,Primary,Self-Employed,Permanent,1,1,1,1
+Kandy,5,55175,Secondary,Employed,Permanent,1,1,0,0
+Mullaitivu,2,9477,Secondary,Not in Labour Force,Semi-Permanent,1,1,1,0
+Kalutara,3,3000,Primary,Unemployed,Semi-Permanent,1,1,0,1
+Ratnapura,1,111204,Degree+,Employed,Permanent,1,1,1,0
+Matale,4,13186,A/L,Not in Labour Force,Permanent,1,1,1,1
+Ampara,5,38619,Secondary,Employed,Permanent,1,1,0,1
+Monaragala,5,7037,Secondary,Unemployed,Permanent,1,1,1,0
+Anuradhapura,7,29175,A/L,Unemployed,Temporary,1,0,0,0
+Kandy,3,66290,Degree+,Employed,Permanent,0,1,0,0
+Ratnapura,3,36275,A/L,Self-Employed,Semi-Permanent,1,1,1,0
+Ratnapura,2,80901,Secondary,Employed,Permanent,1,1,1,0
