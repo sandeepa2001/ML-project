@@ -34,7 +34,7 @@ PLOTS.mkdir(exist_ok=True)
 MDL.mkdir(exist_ok=True)
 
 # ── Load ───────────────────────────────────────────────────────────────────────
-df = pd.read_csv(DATA)
+df = pd.read_csv(DATA, na_filter=False)
 print(f"Loaded {len(df)} rows | poverty rate: {df.poverty_status.mean():.1%}")
 
 # ── Preprocessing ──────────────────────────────────────────────────────────────

@@ -63,6 +63,9 @@ st.markdown("""
         padding: 0.6rem 2rem; width: 100%;
     }
     .stButton > button:hover { opacity: 0.9; }
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    .stDeployButton {display:none;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -109,8 +112,7 @@ with st.sidebar:
         "🏠 Predict Poverty",
         "📊 Model Performance",
         "🔍 SHAP Explainability",
-        "📋 Dataset Overview",
-        "ℹ️ About"
+        "📋 Dataset Overview"
     ])
     st.markdown("---")
     st.markdown("**Dataset:** HIES-inspired synthetic data")
@@ -396,54 +398,6 @@ elif page == "📋 Dataset Overview":
         ax2.set_title("Top 15 Districts by Poverty Rate"); ax2.set_xlabel("Poverty Rate")
         ax2.grid(axis="x", alpha=0.3); plt.tight_layout(); col2.pyplot(fig2); plt.close()
 
-# ══════════════════════════════════════════════════════════════════════════════
-# PAGE 5: ABOUT
-# ══════════════════════════════════════════════════════════════════════════════
-elif page == "ℹ️ About":
-    st.markdown('<div class="section-header">About This Project</div>', unsafe_allow_html=True)
-    st.markdown("""
-    ### Problem Definition
-    This application predicts whether a Sri Lankan household falls **below the national poverty line**
-    using socio-economic indicators. Accurate poverty targeting supports welfare distribution and
-    government resource allocation.
-
-    ### Dataset
-    - **Source:** Inspired by HIES 2019 (Department of Census and Statistics, Sri Lanka)
-    - **Size:** 3,000 synthetic-realistic household records
-    - **Target:** Binary — Below Poverty Line (1) or Above (0)
-    - **Poverty Line:** LKR 8,688 per person per month (HIES 2019 reference)
-
-    ### Algorithm: Random Forest Classifier
-    - Ensemble of decision trees (n=200)
-    - Handles mixed feature types (categorical + numeric)
-    - Built-in feature importance for interpretability
-    - Robust to noise and imbalanced data (class_weight='balanced')
-    - Preferred over Logistic Regression (captures nonlinear interactions)
-    - Preferred over k-NN (scales better, doesn't require distance metrics)
-
-    ### Explainability: SHAP
-    - **SHapley Additive exPlanations** — game-theoretic approach
-    - Shows which features push prediction toward / away from poverty
-    - Supports both global (population-level) and local (individual) explanations
-    - Critical for trust in automated welfare decisions
-
-    ### Ethical Considerations
-    - ⚠️ **Model must not replace human decision-making** in welfare allocation
-    - ⚠️ Risk of perpetuating regional bias if training data is skewed
-    - ⚠️ Survey data may have collection errors
-    - ✅ No personal identifiers — all data is household-level and anonymized
-    - ✅ Transparency through SHAP explanations for every prediction
-
-    ### Technologies
-    - **ML:** scikit-learn (Random Forest), SHAP
-    - **Frontend:** Streamlit
-    - **Data:** pandas, numpy
-    - **Visualization:** matplotlib, seaborn
-
-    ### Assignment
-    University of Moratuwa | Department of Computer Science & Engineering
-    Machine Learning Module — 3rd Year
-    """)
 
 # ── Footer ─────────────────────────────────────────────────────────────────────
 st.markdown("---")
